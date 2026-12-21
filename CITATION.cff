@@ -3,7 +3,7 @@ message: "If you use this code or data, please cite the article."
 title: "Code and data for trustworthy evaluation of generative super-resolution (TEGSR)"
 version: "1.0.0"
 type: software
-abstract: "Code, derived results and supporting data of the article 'Trustworthy evaluation of generative super-resolution with human agreement, reference flaws and semantic errors'. The study audits 29 image quality metrics and A-FINE on 17 super-resolution models, 5 benchmarks and 4 human-rated datasets with four diagnostics, namely agreement with human opinion, sensitivity to flawed references, sensitivity to semantic errors measured with one-glyph text edits read by OCR, and the fragility of composite scores. Supplementary Data S1 gives the evidence of the article as documented CSV files. Benchmark images, SR outputs, model weights and human opinion scores are not redistributed."
+abstract: "Code, derived results and supporting data of the article 'Trustworthy evaluation of generative super-resolution with human agreement, reference flaws and semantic errors'. The study audits 29 image quality metrics and A-FINE on 17 super-resolution models, 5 benchmarks and 4 human-rated datasets with four diagnostics, namely agreement with human opinion, sensitivity to flawed references, sensitivity to semantic errors measured with one-glyph text edits read by OCR, and the fragility of composite scores. Supplementary Data S1 gives the evidence of the article as documented CSV files."
 keywords:
   - image super-resolution
   - image quality assessment
