@@ -1,5 +1,7 @@
 # Trustworthy evaluation of generative super-resolution (TEGSR)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25502844.svg)](https://doi.org/10.5281/zenodo.25502844)
+
 Code, results and supporting data of the article
 
 > Trustworthy evaluation of generative super-resolution with human agreement, reference flaws and semantic errors.<br>
