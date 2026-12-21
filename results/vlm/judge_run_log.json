@@ -1,0 +1,195 @@
+[
+ {
+  "stage": "start",
+  "judge": {
+   "model": "Qwen/Qwen3.5-9B",
+   "snapshot": "$HOME/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+   "dtype": "torch.bfloat16",
+   "prompt_id": "v3",
+   "question": "Do these two images contain exactly the same text and objects? Answer Yes or No.",
+   "yes_ids": [
+    7179,
+    9175,
+    9405,
+    13602
+   ],
+   "no_ids": [
+    2083,
+    2233,
+    2665,
+    8725
+   ],
+   "min_side": 512,
+   "max_side": null,
+   "load_seconds": 10.1,
+   "linear_attention_kernels": "fla-triton"
+  },
+  "transformers": "5.3.0",
+  "torch": "2.10.0+cu128",
+  "gpu": "NVIDIA H100 PCIe MIG 3g.40gb",
+  "weights_resident_GiB": 17.54,
+  "date": "2026-12-11 03:17:45"
+ },
+ {
+  "stage": "start",
+  "judge": {
+   "model": "Qwen/Qwen3.5-9B",
+   "snapshot": "$HOME/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+   "dtype": "torch.bfloat16",
+   "prompt_id": "v3",
+   "question": "Do these two images contain exactly the same text and objects? Answer Yes or No.",
+   "yes_ids": [
+    7179,
+    9175,
+    9405,
+    13602
+   ],
+   "no_ids": [
+    2083,
+    2233,
+    2665,
+    8725
+   ],
+   "min_side": 512,
+   "max_side": null,
+   "load_seconds": 10.2,
+   "linear_attention_kernels": "fla-triton"
+  },
+  "transformers": "5.3.0",
+  "torch": "2.10.0+cu128",
+  "gpu": "NVIDIA H100 PCIe MIG 3g.40gb",
+  "weights_resident_GiB": 17.54,
+  "date": "2026-12-11 03:27:58"
+ },
+ {
+  "stage": "start",
+  "judge": {
+   "model": "Qwen/Qwen3.5-9B",
+   "snapshot": "$HOME/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+   "dtype": "torch.bfloat16",
+   "prompt_id": "v3",
+   "question": "Do these two images contain exactly the same text and objects? Answer Yes or No.",
+   "yes_ids": [
+    7179,
+    9175,
+    9405,
+    13602
+   ],
+   "no_ids": [
+    2083,
+    2233,
+    2665,
+    8725
+   ],
+   "min_side": 512,
+   "max_side": null,
+   "load_seconds": 9.9,
+   "linear_attention_kernels": "fla-triton"
+  },
+  "transformers": "5.3.0",
+  "torch": "2.10.0+cu128",
+  "gpu": "NVIDIA H100 NVL",
+  "weights_resident_GiB": 17.54,
+  "date": "2026-12-11 03:35:39"
+ },
+ {
+  "stage": "start",
+  "judge": {
+   "model": "Qwen/Qwen3.5-9B",
+   "snapshot": "$HOME/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+   "dtype": "torch.bfloat16",
+   "prompt_id": "v3",
+   "question": "Do these two images contain exactly the same text and objects? Answer Yes or No.",
+   "yes_ids": [
+    7179,
+    9175,
+    9405,
+    13602
+   ],
+   "no_ids": [
+    2083,
+    2233,
+    2665,
+    8725
+   ],
+   "min_side": 512,
+   "max_side": null,
+   "load_seconds": 9.5,
+   "linear_attention_kernels": "fla-triton"
+  },
+  "transformers": "5.3.0",
+  "torch": "2.10.0+cu128",
+  "gpu": "NVIDIA H100 NVL",
+  "weights_resident_GiB": 17.54,
+  "date": "2026-12-11 03:40:18"
+ },
+ {
+  "stage": "start",
+  "judge": {
+   "model": "Qwen/Qwen3.5-9B",
+   "snapshot": "$HOME/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+   "dtype": "torch.bfloat16",
+   "prompt_id": "v3",
+   "question": "Do these two images contain exactly the same text and objects? Answer Yes or No.",
+   "yes_ids": [
+    7179,
+    9175,
+    9405,
+    13602
+   ],
+   "no_ids": [
+    2083,
+    2233,
+    2665,
+    8725
+   ],
+   "min_side": 512,
+   "max_side": null,
+   "load_seconds": 8.2,
+   "linear_attention_kernels": "fla-triton"
+  },
+  "transformers": "5.3.0",
+  "torch": "2.10.0+cu128",
+  "gpu": "NVIDIA H100 NVL MIG 3g.47gb",
+  "weights_resident_GiB": 17.54,
+  "date": "2026-12-11 03:58:06"
+ },
+ {
+  "stage": "textprobe",
+  "pairs_computed_this_run": 6464,
+  "pairs_in_file": 8400,
+  "seconds": 1483.1,
+  "pairs_per_s": 4.358,
+  "peak_alloc_GiB": 18.87,
+  "gpu": "NVIDIA H100 NVL",
+  "date": "2026-12-11 04:05:01"
+ },
+ {
+  "stage": "textprobe[B]",
+  "pairs_computed_this_run": 1800,
+  "pairs_in_file": 1800,
+  "seconds": 470.4,
+  "pairs_per_s": 3.827,
+  "peak_alloc_GiB": 18.87,
+  "gpu": "NVIDIA H100 NVL MIG 3g.47gb",
+  "date": "2026-12-11 04:05:56"
+ },
+ {
+  "stage": "sriqa_bench",
+  "pairs_computed_this_run": 1000,
+  "pairs_total": 1000,
+  "seconds": 206.7,
+  "pairs_per_s": 4.837,
+  "peak_alloc_GiB": 18.87,
+  "date": "2026-12-11 04:08:28"
+ },
+ {
+  "stage": "bench",
+  "pairs_computed_this_run": 2363,
+  "pairs_total": 2363,
+  "seconds": 421.1,
+  "pairs_per_s": 5.612,
+  "peak_alloc_GiB": 19.51,
+  "date": "2026-12-11 04:15:29"
+ }
+]

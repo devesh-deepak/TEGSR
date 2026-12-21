@@ -1,0 +1,327 @@
+analysis,setting,subject,quantity,value
+dirichlet_flat_prior,raw/arith,esrgan,p_winner_changes,0.4209
+dirichlet_flat_prior,raw/arith,all models,tau_mean,0.918878676470588
+dirichlet_flat_prior,raw/arith,all models,tau_p05,0.8382352941176471
+dirichlet_flat_prior,raw/arith,all models,n_distinct_winners,3.0
+dirichlet_flat_prior,raw/arith,all models,max_rank_range,13.0
+dirichlet_flat_prior,raw/arith,all models,median_rank_range,3.0
+dirichlet_flat_prior,raw/geo,seesr,p_winner_changes,0.4707
+dirichlet_flat_prior,raw/geo,all models,tau_mean,0.9011588235294116
+dirichlet_flat_prior,raw/geo,all models,tau_p05,0.8382352941176471
+dirichlet_flat_prior,raw/geo,all models,n_distinct_winners,3.0
+dirichlet_flat_prior,raw/geo,all models,max_rank_range,13.0
+dirichlet_flat_prior,raw/geo,all models,median_rank_range,3.0
+dirichlet_flat_prior,raw/harm,seesr,p_winner_changes,0.376
+dirichlet_flat_prior,raw/harm,all models,tau_mean,0.8965970588235294
+dirichlet_flat_prior,raw/harm,all models,tau_p05,0.8088235294117646
+dirichlet_flat_prior,raw/harm,all models,n_distinct_winners,3.0
+dirichlet_flat_prior,raw/harm,all models,max_rank_range,13.0
+dirichlet_flat_prior,raw/harm,all models,median_rank_range,3.0
+dirichlet_flat_prior,minmax/arith,esrgan,p_winner_changes,0.33385
+dirichlet_flat_prior,minmax/arith,all models,tau_mean,0.9234139705882352
+dirichlet_flat_prior,minmax/arith,all models,tau_p05,0.8529411764705882
+dirichlet_flat_prior,minmax/arith,all models,n_distinct_winners,3.0
+dirichlet_flat_prior,minmax/arith,all models,max_rank_range,13.0
+dirichlet_flat_prior,minmax/arith,all models,median_rank_range,4.0
+dirichlet_flat_prior,minmax/geo,esrgan,p_winner_changes,0.3260999999999999
+dirichlet_flat_prior,minmax/geo,all models,tau_mean,0.918025
+dirichlet_flat_prior,minmax/geo,all models,tau_p05,0.8235294117647057
+dirichlet_flat_prior,minmax/geo,all models,n_distinct_winners,3.0
+dirichlet_flat_prior,minmax/geo,all models,max_rank_range,13.0
+dirichlet_flat_prior,minmax/geo,all models,median_rank_range,4.0
+dirichlet_flat_prior,minmax/harm,esrgan,p_winner_changes,0.3185
+dirichlet_flat_prior,minmax/harm,all models,tau_mean,0.9194220588235292
+dirichlet_flat_prior,minmax/harm,all models,tau_p05,0.8382352941176471
+dirichlet_flat_prior,minmax/harm,all models,n_distinct_winners,3.0
+dirichlet_flat_prior,minmax/harm,all models,max_rank_range,13.0
+dirichlet_flat_prior,minmax/harm,all models,median_rank_range,4.0
+dirichlet_flat_prior,zscore01/arith,esrgan,p_winner_changes,0.3569
+dirichlet_flat_prior,zscore01/arith,all models,tau_mean,0.9248625
+dirichlet_flat_prior,zscore01/arith,all models,tau_p05,0.8529411764705882
+dirichlet_flat_prior,zscore01/arith,all models,n_distinct_winners,3.0
+dirichlet_flat_prior,zscore01/arith,all models,max_rank_range,13.0
+dirichlet_flat_prior,zscore01/arith,all models,median_rank_range,3.0
+dirichlet_flat_prior,zscore01/geo,esrgan,p_winner_changes,0.35005
+dirichlet_flat_prior,zscore01/geo,all models,tau_mean,0.9264375
+dirichlet_flat_prior,zscore01/geo,all models,tau_p05,0.8382352941176471
+dirichlet_flat_prior,zscore01/geo,all models,n_distinct_winners,3.0
+dirichlet_flat_prior,zscore01/geo,all models,max_rank_range,13.0
+dirichlet_flat_prior,zscore01/geo,all models,median_rank_range,4.0
+dirichlet_flat_prior,zscore01/harm,esrgan,p_winner_changes,0.3453
+dirichlet_flat_prior,zscore01/harm,all models,tau_mean,0.9277029411764708
+dirichlet_flat_prior,zscore01/harm,all models,tau_p05,0.8382352941176471
+dirichlet_flat_prior,zscore01/harm,all models,n_distinct_winners,3.0
+dirichlet_flat_prior,zscore01/harm,all models,max_rank_range,13.0
+dirichlet_flat_prior,zscore01/harm,all models,median_rank_range,4.0
+dirichlet_flat_prior,raw/arith,esrgan,p_win,0.5791
+dirichlet_flat_prior,raw/arith,seesr,p_win,0.42025
+dirichlet_flat_prior,raw/arith,resshift,p_win,0.00065
+dirichlet_flat_prior,raw/geo,seesr,p_win,0.5293
+dirichlet_flat_prior,raw/geo,esrgan,p_win,0.47035
+dirichlet_flat_prior,raw/geo,resshift,p_win,0.00035
+dirichlet_flat_prior,raw/harm,seesr,p_win,0.624
+dirichlet_flat_prior,raw/harm,esrgan,p_win,0.3759
+dirichlet_flat_prior,raw/harm,resshift,p_win,0.0001
+dirichlet_flat_prior,minmax/arith,esrgan,p_win,0.66615
+dirichlet_flat_prior,minmax/arith,seesr,p_win,0.33255
+dirichlet_flat_prior,minmax/arith,resshift,p_win,0.0013
+dirichlet_flat_prior,minmax/geo,esrgan,p_win,0.6739
+dirichlet_flat_prior,minmax/geo,seesr,p_win,0.32505
+dirichlet_flat_prior,minmax/geo,resshift,p_win,0.00105
+dirichlet_flat_prior,minmax/harm,esrgan,p_win,0.6815
+dirichlet_flat_prior,minmax/harm,seesr,p_win,0.31785
+dirichlet_flat_prior,minmax/harm,resshift,p_win,0.00065
+dirichlet_flat_prior,zscore01/arith,esrgan,p_win,0.6431
+dirichlet_flat_prior,zscore01/arith,seesr,p_win,0.3563
+dirichlet_flat_prior,zscore01/arith,resshift,p_win,0.0006
+dirichlet_flat_prior,zscore01/geo,esrgan,p_win,0.64995
+dirichlet_flat_prior,zscore01/geo,seesr,p_win,0.3495
+dirichlet_flat_prior,zscore01/geo,resshift,p_win,0.00055
+dirichlet_flat_prior,zscore01/harm,esrgan,p_win,0.6547
+dirichlet_flat_prior,zscore01/harm,seesr,p_win,0.3449
+dirichlet_flat_prior,zscore01/harm,resshift,p_win,0.0004
+dirichlet_flat_prior,raw/arith,bicubic,rank_min,15.0
+dirichlet_flat_prior,raw/arith,bicubic,rank_max,17.0
+dirichlet_flat_prior,raw/arith,bicubic,rank_mean,16.97125
+dirichlet_flat_prior,raw/arith,bicubic,rank_base,17.0
+dirichlet_flat_prior,raw/arith,edsr,rank_min,12.0
+dirichlet_flat_prior,raw/arith,edsr,rank_max,14.0
+dirichlet_flat_prior,raw/arith,edsr,rank_mean,13.55725
+dirichlet_flat_prior,raw/arith,edsr,rank_base,14.0
+dirichlet_flat_prior,raw/arith,rrdb_psnr,rank_min,12.0
+dirichlet_flat_prior,raw/arith,rrdb_psnr,rank_max,14.0
+dirichlet_flat_prior,raw/arith,rrdb_psnr,rank_mean,12.75495
+dirichlet_flat_prior,raw/arith,rrdb_psnr,rank_base,13.0
+dirichlet_flat_prior,raw/arith,swinir_cls,rank_min,10.0
+dirichlet_flat_prior,raw/arith,swinir_cls,rank_max,12.0
+dirichlet_flat_prior,raw/arith,swinir_cls,rank_mean,10.59755
+dirichlet_flat_prior,raw/arith,swinir_cls,rank_base,11.0
+dirichlet_flat_prior,raw/arith,swin2sr_cls,rank_min,9.0
+dirichlet_flat_prior,raw/arith,swin2sr_cls,rank_max,13.0
+dirichlet_flat_prior,raw/arith,swin2sr_cls,rank_mean,11.50775
+dirichlet_flat_prior,raw/arith,swin2sr_cls,rank_base,12.0
+dirichlet_flat_prior,raw/arith,hat_l,rank_min,7.0
+dirichlet_flat_prior,raw/arith,hat_l,rank_max,10.0
+dirichlet_flat_prior,raw/arith,hat_l,rank_mean,9.4041
+dirichlet_flat_prior,raw/arith,hat_l,rank_base,9.0
+dirichlet_flat_prior,raw/arith,bsrnet,rank_min,14.0
+dirichlet_flat_prior,raw/arith,bsrnet,rank_max,17.0
+dirichlet_flat_prior,raw/arith,bsrnet,rank_mean,15.71785
+dirichlet_flat_prior,raw/arith,bsrnet,rank_base,16.0
+dirichlet_flat_prior,raw/arith,realesrnet,rank_min,15.0
+dirichlet_flat_prior,raw/arith,realesrnet,rank_max,16.0
+dirichlet_flat_prior,raw/arith,realesrnet,rank_mean,15.28935
+dirichlet_flat_prior,raw/arith,realesrnet,rank_base,15.0
+dirichlet_flat_prior,raw/arith,esrgan,rank_min,1.0
+dirichlet_flat_prior,raw/arith,esrgan,rank_max,4.0
+dirichlet_flat_prior,raw/arith,esrgan,rank_mean,1.5863
+dirichlet_flat_prior,raw/arith,esrgan,rank_base,1.0
+dirichlet_flat_prior,raw/arith,bsrgan,rank_min,4.0
+dirichlet_flat_prior,raw/arith,bsrgan,rank_max,9.0
+dirichlet_flat_prior,raw/arith,bsrgan,rank_mean,5.7839
+dirichlet_flat_prior,raw/arith,bsrgan,rank_base,6.0
+dirichlet_flat_prior,raw/arith,realesrgan,rank_min,4.0
+dirichlet_flat_prior,raw/arith,realesrgan,rank_max,9.0
+dirichlet_flat_prior,raw/arith,realesrgan,rank_mean,7.6124
+dirichlet_flat_prior,raw/arith,realesrgan,rank_base,8.0
+dirichlet_flat_prior,raw/arith,swinir_gan,rank_min,4.0
+dirichlet_flat_prior,raw/arith,swinir_gan,rank_max,8.0
+dirichlet_flat_prior,raw/arith,swinir_gan,rank_mean,6.4193
+dirichlet_flat_prior,raw/arith,swinir_gan,rank_base,7.0
+dirichlet_flat_prior,raw/arith,ldm_sr,rank_min,4.0
+dirichlet_flat_prior,raw/arith,ldm_sr,rank_max,8.0
+dirichlet_flat_prior,raw/arith,ldm_sr,rank_mean,5.03525
+dirichlet_flat_prior,raw/arith,ldm_sr,rank_base,5.0
+dirichlet_flat_prior,raw/arith,sd_x4,rank_min,7.0
+dirichlet_flat_prior,raw/arith,sd_x4,rank_max,16.0
+dirichlet_flat_prior,raw/arith,sd_x4,rank_mean,11.0883
+dirichlet_flat_prior,raw/arith,sd_x4,rank_base,10.0
+dirichlet_flat_prior,raw/arith,resshift,rank_min,1.0
+dirichlet_flat_prior,raw/arith,resshift,rank_max,14.0
+dirichlet_flat_prior,raw/arith,resshift,rank_mean,4.8949
+dirichlet_flat_prior,raw/arith,resshift,rank_base,4.0
+dirichlet_flat_prior,raw/arith,osediff,rank_min,2.0
+dirichlet_flat_prior,raw/arith,osediff,rank_max,6.0
+dirichlet_flat_prior,raw/arith,osediff,rank_mean,3.08765
+dirichlet_flat_prior,raw/arith,osediff,rank_base,3.0
+dirichlet_flat_prior,raw/arith,seesr,rank_min,1.0
+dirichlet_flat_prior,raw/arith,seesr,rank_max,3.0
+dirichlet_flat_prior,raw/arith,seesr,rank_mean,1.69195
+dirichlet_flat_prior,raw/arith,seesr,rank_base,2.0
+dirichlet_flat_prior,minmax/arith,bicubic,rank_min,15.0
+dirichlet_flat_prior,minmax/arith,bicubic,rank_max,17.0
+dirichlet_flat_prior,minmax/arith,bicubic,rank_mean,16.96785
+dirichlet_flat_prior,minmax/arith,bicubic,rank_base,17.0
+dirichlet_flat_prior,minmax/arith,edsr,rank_min,12.0
+dirichlet_flat_prior,minmax/arith,edsr,rank_max,14.0
+dirichlet_flat_prior,minmax/arith,edsr,rank_mean,13.5028
+dirichlet_flat_prior,minmax/arith,edsr,rank_base,14.0
+dirichlet_flat_prior,minmax/arith,rrdb_psnr,rank_min,12.0
+dirichlet_flat_prior,minmax/arith,rrdb_psnr,rank_max,14.0
+dirichlet_flat_prior,minmax/arith,rrdb_psnr,rank_mean,12.755
+dirichlet_flat_prior,minmax/arith,rrdb_psnr,rank_base,13.0
+dirichlet_flat_prior,minmax/arith,swinir_cls,rank_min,9.0
+dirichlet_flat_prior,minmax/arith,swinir_cls,rank_max,12.0
+dirichlet_flat_prior,minmax/arith,swinir_cls,rank_mean,10.54765
+dirichlet_flat_prior,minmax/arith,swinir_cls,rank_base,11.0
+dirichlet_flat_prior,minmax/arith,swin2sr_cls,rank_min,9.0
+dirichlet_flat_prior,minmax/arith,swin2sr_cls,rank_max,13.0
+dirichlet_flat_prior,minmax/arith,swin2sr_cls,rank_mean,11.4828
+dirichlet_flat_prior,minmax/arith,swin2sr_cls,rank_base,12.0
+dirichlet_flat_prior,minmax/arith,hat_l,rank_min,6.0
+dirichlet_flat_prior,minmax/arith,hat_l,rank_max,10.0
+dirichlet_flat_prior,minmax/arith,hat_l,rank_mean,9.3014
+dirichlet_flat_prior,minmax/arith,hat_l,rank_base,9.0
+dirichlet_flat_prior,minmax/arith,bsrnet,rank_min,14.0
+dirichlet_flat_prior,minmax/arith,bsrnet,rank_max,17.0
+dirichlet_flat_prior,minmax/arith,bsrnet,rank_mean,15.83555
+dirichlet_flat_prior,minmax/arith,bsrnet,rank_base,16.0
+dirichlet_flat_prior,minmax/arith,realesrnet,rank_min,15.0
+dirichlet_flat_prior,minmax/arith,realesrnet,rank_max,16.0
+dirichlet_flat_prior,minmax/arith,realesrnet,rank_mean,15.1767
+dirichlet_flat_prior,minmax/arith,realesrnet,rank_base,15.0
+dirichlet_flat_prior,minmax/arith,esrgan,rank_min,1.0
+dirichlet_flat_prior,minmax/arith,esrgan,rank_max,4.0
+dirichlet_flat_prior,minmax/arith,esrgan,rank_mean,1.4449
+dirichlet_flat_prior,minmax/arith,esrgan,rank_base,1.0
+dirichlet_flat_prior,minmax/arith,bsrgan,rank_min,4.0
+dirichlet_flat_prior,minmax/arith,bsrgan,rank_max,11.0
+dirichlet_flat_prior,minmax/arith,bsrgan,rank_mean,6.26055
+dirichlet_flat_prior,minmax/arith,bsrgan,rank_base,6.0
+dirichlet_flat_prior,minmax/arith,realesrgan,rank_min,4.0
+dirichlet_flat_prior,minmax/arith,realesrgan,rank_max,9.0
+dirichlet_flat_prior,minmax/arith,realesrgan,rank_mean,7.73725
+dirichlet_flat_prior,minmax/arith,realesrgan,rank_base,8.0
+dirichlet_flat_prior,minmax/arith,swinir_gan,rank_min,4.0
+dirichlet_flat_prior,minmax/arith,swinir_gan,rank_max,8.0
+dirichlet_flat_prior,minmax/arith,swinir_gan,rank_mean,6.3706
+dirichlet_flat_prior,minmax/arith,swinir_gan,rank_base,7.0
+dirichlet_flat_prior,minmax/arith,ldm_sr,rank_min,4.0
+dirichlet_flat_prior,minmax/arith,ldm_sr,rank_max,8.0
+dirichlet_flat_prior,minmax/arith,ldm_sr,rank_mean,4.9484
+dirichlet_flat_prior,minmax/arith,ldm_sr,rank_base,5.0
+dirichlet_flat_prior,minmax/arith,sd_x4,rank_min,7.0
+dirichlet_flat_prior,minmax/arith,sd_x4,rank_max,16.0
+dirichlet_flat_prior,minmax/arith,sd_x4,rank_mean,11.3213
+dirichlet_flat_prior,minmax/arith,sd_x4,rank_base,10.0
+dirichlet_flat_prior,minmax/arith,resshift,rank_min,1.0
+dirichlet_flat_prior,minmax/arith,resshift,rank_max,14.0
+dirichlet_flat_prior,minmax/arith,resshift,rank_mean,4.1167
+dirichlet_flat_prior,minmax/arith,resshift,rank_base,4.0
+dirichlet_flat_prior,minmax/arith,osediff,rank_min,2.0
+dirichlet_flat_prior,minmax/arith,osediff,rank_max,6.0
+dirichlet_flat_prior,minmax/arith,osediff,rank_mean,3.33435
+dirichlet_flat_prior,minmax/arith,osediff,rank_base,3.0
+dirichlet_flat_prior,minmax/arith,seesr,rank_min,1.0
+dirichlet_flat_prior,minmax/arith,seesr,rank_max,3.0
+dirichlet_flat_prior,minmax/arith,seesr,rank_mean,1.8962
+dirichlet_flat_prior,minmax/arith,seesr,rank_base,2.0
+dirichlet_flat_prior,zscore01/arith,bicubic,rank_min,15.0
+dirichlet_flat_prior,zscore01/arith,bicubic,rank_max,17.0
+dirichlet_flat_prior,zscore01/arith,bicubic,rank_mean,16.98495
+dirichlet_flat_prior,zscore01/arith,bicubic,rank_base,17.0
+dirichlet_flat_prior,zscore01/arith,edsr,rank_min,12.0
+dirichlet_flat_prior,zscore01/arith,edsr,rank_max,14.0
+dirichlet_flat_prior,zscore01/arith,edsr,rank_mean,13.46615
+dirichlet_flat_prior,zscore01/arith,edsr,rank_base,14.0
+dirichlet_flat_prior,zscore01/arith,rrdb_psnr,rank_min,12.0
+dirichlet_flat_prior,zscore01/arith,rrdb_psnr,rank_max,14.0
+dirichlet_flat_prior,zscore01/arith,rrdb_psnr,rank_mean,12.59445
+dirichlet_flat_prior,zscore01/arith,rrdb_psnr,rank_base,13.0
+dirichlet_flat_prior,zscore01/arith,swinir_cls,rank_min,9.0
+dirichlet_flat_prior,zscore01/arith,swinir_cls,rank_max,12.0
+dirichlet_flat_prior,zscore01/arith,swinir_cls,rank_mean,10.43145
+dirichlet_flat_prior,zscore01/arith,swinir_cls,rank_base,10.0
+dirichlet_flat_prior,zscore01/arith,swin2sr_cls,rank_min,9.0
+dirichlet_flat_prior,zscore01/arith,swin2sr_cls,rank_max,13.0
+dirichlet_flat_prior,zscore01/arith,swin2sr_cls,rank_mean,11.3839
+dirichlet_flat_prior,zscore01/arith,swin2sr_cls,rank_base,11.0
+dirichlet_flat_prior,zscore01/arith,hat_l,rank_min,6.0
+dirichlet_flat_prior,zscore01/arith,hat_l,rank_max,10.0
+dirichlet_flat_prior,zscore01/arith,hat_l,rank_mean,9.19295
+dirichlet_flat_prior,zscore01/arith,hat_l,rank_base,9.0
+dirichlet_flat_prior,zscore01/arith,bsrnet,rank_min,14.0
+dirichlet_flat_prior,zscore01/arith,bsrnet,rank_max,17.0
+dirichlet_flat_prior,zscore01/arith,bsrnet,rank_mean,15.76065
+dirichlet_flat_prior,zscore01/arith,bsrnet,rank_base,16.0
+dirichlet_flat_prior,zscore01/arith,realesrnet,rank_min,15.0
+dirichlet_flat_prior,zscore01/arith,realesrnet,rank_max,16.0
+dirichlet_flat_prior,zscore01/arith,realesrnet,rank_mean,15.22365
+dirichlet_flat_prior,zscore01/arith,realesrnet,rank_base,15.0
+dirichlet_flat_prior,zscore01/arith,esrgan,rank_min,1.0
+dirichlet_flat_prior,zscore01/arith,esrgan,rank_max,4.0
+dirichlet_flat_prior,zscore01/arith,esrgan,rank_mean,1.4774
+dirichlet_flat_prior,zscore01/arith,esrgan,rank_base,1.0
+dirichlet_flat_prior,zscore01/arith,bsrgan,rank_min,4.0
+dirichlet_flat_prior,zscore01/arith,bsrgan,rank_max,11.0
+dirichlet_flat_prior,zscore01/arith,bsrgan,rank_mean,6.2726
+dirichlet_flat_prior,zscore01/arith,bsrgan,rank_base,6.0
+dirichlet_flat_prior,zscore01/arith,realesrgan,rank_min,4.0
+dirichlet_flat_prior,zscore01/arith,realesrgan,rank_max,9.0
+dirichlet_flat_prior,zscore01/arith,realesrgan,rank_mean,7.77735
+dirichlet_flat_prior,zscore01/arith,realesrgan,rank_base,8.0
+dirichlet_flat_prior,zscore01/arith,swinir_gan,rank_min,4.0
+dirichlet_flat_prior,zscore01/arith,swinir_gan,rank_max,8.0
+dirichlet_flat_prior,zscore01/arith,swinir_gan,rank_mean,6.39845
+dirichlet_flat_prior,zscore01/arith,swinir_gan,rank_base,7.0
+dirichlet_flat_prior,zscore01/arith,ldm_sr,rank_min,4.0
+dirichlet_flat_prior,zscore01/arith,ldm_sr,rank_max,7.0
+dirichlet_flat_prior,zscore01/arith,ldm_sr,rank_mean,4.9546
+dirichlet_flat_prior,zscore01/arith,ldm_sr,rank_base,5.0
+dirichlet_flat_prior,zscore01/arith,sd_x4,rank_min,8.0
+dirichlet_flat_prior,zscore01/arith,sd_x4,rank_max,16.0
+dirichlet_flat_prior,zscore01/arith,sd_x4,rank_mean,11.8492
+dirichlet_flat_prior,zscore01/arith,sd_x4,rank_base,12.0
+dirichlet_flat_prior,zscore01/arith,resshift,rank_min,1.0
+dirichlet_flat_prior,zscore01/arith,resshift,rank_max,14.0
+dirichlet_flat_prior,zscore01/arith,resshift,rank_mean,4.01535
+dirichlet_flat_prior,zscore01/arith,resshift,rank_base,4.0
+dirichlet_flat_prior,zscore01/arith,osediff,rank_min,2.0
+dirichlet_flat_prior,zscore01/arith,osediff,rank_max,6.0
+dirichlet_flat_prior,zscore01/arith,osediff,rank_mean,3.33955
+dirichlet_flat_prior,zscore01/arith,osediff,rank_base,3.0
+dirichlet_flat_prior,zscore01/arith,seesr,rank_min,1.0
+dirichlet_flat_prior,zscore01/arith,seesr,rank_max,3.0
+dirichlet_flat_prior,zscore01/arith,seesr,rank_mean,1.87735
+dirichlet_flat_prior,zscore01/arith,seesr,rank_base,2.0
+prior_and_bootstrap,dirichlet_alpha=1,esrgan,p_winner_changes,0.4209
+prior_and_bootstrap,dirichlet_alpha=1,all terms,weight_sd_around_equal,0.1415157407480547
+prior_and_bootstrap,dirichlet_alpha=5,esrgan,p_winner_changes,0.34735
+prior_and_bootstrap,dirichlet_alpha=5,all terms,weight_sd_around_equal,0.0669011351351801
+prior_and_bootstrap,dirichlet_alpha=10,esrgan,p_winner_changes,0.29285
+prior_and_bootstrap,dirichlet_alpha=10,all terms,weight_sd_around_equal,0.0477565807734047
+prior_and_bootstrap,dirichlet_alpha=30,esrgan,p_winner_changes,0.1724
+prior_and_bootstrap,dirichlet_alpha=30,all terms,weight_sd_around_equal,0.0277077487792298
+prior_and_bootstrap,image_bootstrap_equal_weights,esrgan,p_winner_changes,0.126
+prior_and_bootstrap,image_bootstrap_equal_weights,all terms,weight_sd_around_equal,0.0
+prior_and_bootstrap,gap_top2 (esrgan vs seesr),esrgan,score_gap,0.0256812101436967
+leave_one_term_out,without t_lpips,all models,tau_vs_full,0.9411764705882352
+leave_one_term_out,without t_lpips,all models,max_rank_shift,2.0
+leave_one_term_out,without t_lpips,seesr,winner,
+leave_one_term_out,without t_dists,all models,tau_vs_full,0.9705882352941176
+leave_one_term_out,without t_dists,all models,max_rank_shift,1.0
+leave_one_term_out,without t_dists,seesr,winner,
+leave_one_term_out,without t_clipiqa,all models,tau_vs_full,0.926470588235294
+leave_one_term_out,without t_clipiqa,all models,max_rank_shift,3.0
+leave_one_term_out,without t_clipiqa,esrgan,winner,
+leave_one_term_out,without t_maniqa,all models,tau_vs_full,0.9852941176470588
+leave_one_term_out,without t_maniqa,all models,max_rank_shift,1.0
+leave_one_term_out,without t_maniqa,esrgan,winner,
+leave_one_term_out,without t_musiq,all models,tau_vs_full,0.9705882352941176
+leave_one_term_out,without t_musiq,all models,max_rank_shift,1.0
+leave_one_term_out,without t_musiq,esrgan,winner,
+leave_one_term_out,without t_niqe,all models,tau_vs_full,0.9117647058823528
+leave_one_term_out,without t_niqe,all models,max_rank_shift,4.0
+leave_one_term_out,without t_niqe,seesr,winner,
+variance_share,"raw scale, equal weights",t_lpips,share_of_score_variance,0.1733783295381157
+variance_share,"raw scale, equal weights",t_lpips,between_model_var,0.0064121942742578
+variance_share,"raw scale, equal weights",t_dists,share_of_score_variance,0.0775934047341698
+variance_share,"raw scale, equal weights",t_dists,between_model_var,0.0014317801691965
+variance_share,"raw scale, equal weights",t_clipiqa,share_of_score_variance,0.207478309182397
+variance_share,"raw scale, equal weights",t_clipiqa,between_model_var,0.010323104811089
+variance_share,"raw scale, equal weights",t_maniqa,share_of_score_variance,0.1389843561682228
+variance_share,"raw scale, equal weights",t_maniqa,between_model_var,0.0046705750561922
+variance_share,"raw scale, equal weights",t_musiq,share_of_score_variance,0.178915573227158
+variance_share,"raw scale, equal weights",t_musiq,between_model_var,0.0072975286993427
+variance_share,"raw scale, equal weights",t_niqe,share_of_score_variance,0.2236500271499361
+variance_share,"raw scale, equal weights",t_niqe,between_model_var,0.0119010732314603

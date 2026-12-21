@@ -1,0 +1,9 @@
+split,pool,n_models,n_images,models,random_cer,oracle_cer,images_with_correct_and_wrong_output,mean_cer_of_pool
+test,all17,17,290,bicubic;edsr;rrdb_psnr;swinir_cls;swin2sr_cls;hat_l;bsrnet;realesrnet;esrgan;bsrgan;realesrgan;swinir_gan;ldm_sr;sd_x4;resshift;osediff;seesr,0.05535074374577417,0.0,127,0.05535074374577417
+test,matched10,10,290,bicubic;edsr;rrdb_psnr;swinir_cls;swin2sr_cls;hat_l;esrgan;ldm_sr;sd_x4;resshift,0.02575964696223317,0.00028735632183908035,56,0.02575964696223317
+test,matched_gen4,4,290,esrgan;ldm_sr;sd_x4;resshift,0.03873614532019704,0.005016420361247947,36,0.03873614532019704
+test,generative_all,9,290,esrgan;bsrgan;realesrgan;swinir_gan;ldm_sr;sd_x4;resshift;osediff;seesr,0.07093459222769567,0.0020689655172413794,118,0.07093459222769567
+all,all17,17,566,bicubic;edsr;rrdb_psnr;swinir_cls;swin2sr_cls;hat_l;bsrnet;realesrnet;esrgan;bsrgan;realesrgan;swinir_gan;ldm_sr;sd_x4;resshift;osediff;seesr,0.061475005196424855,0.0003996298165909472,252,0.061475005196424855
+all,matched10,10,566,bicubic;edsr;rrdb_psnr;swinir_cls;swin2sr_cls;hat_l;esrgan;ldm_sr;sd_x4;resshift,0.03108657243816254,0.0005468618542823488,125,0.03108657243816254
+all,matched_gen4,4,566,esrgan;ldm_sr;sd_x4;resshift,0.045313551657412084,0.006891511021369678,78,0.045313551657412084
+all,generative_all,9,566,esrgan;bsrgan;realesrgan;swinir_gan;ldm_sr;sd_x4;resshift;osediff;seesr,0.07750808607699068,0.0029930169947837786,235,0.07750808607699068

@@ -1,0 +1,6 @@
+subtype,n,srcc,krcc
+gan_sr,4800,0.2952,0.2014
+psnr_oriented_sr,3200,0.5482,0.3767
+sr_kernel_mismatch,2000,0.2549,0.1703
+traditional_sr,2400,0.4839,0.3284
+ALL_SR(0-3),12400,0.4144,0.2840

@@ -1,0 +1,1703 @@
+{
+ "IEEE Access": {
+  "issn": "2169-3536",
+  "total_articles_2024_2026": 39177,
+  "sr_title_count": 131,
+  "sr_by_year": {
+   "2024": 53,
+   "2025": 47,
+   "2026": 31
+  },
+  "srqa_title_count": 13,
+  "iqa_title_count": 76,
+  "total_returned_sr_query": 354,
+  "crossref_total_for_query": 354,
+  "srqa_examples": [
+   {
+    "doi": "10.1109/access.2026.3713281",
+    "title": "3D Diffusion Modeling for Volumetric Medical Image Super-Resolution",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/access.2024.3357134",
+    "title": "Photometric Stereo Super Resolution via Complex Surface Structure Estimation",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/access.2026.3679554",
+    "title": "VSRQAD: Video Super-Resolution Quality Assessment Dataset and Benchmark",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/access.2026.3694682",
+    "title": "Benchmarking Microscopy Super-Resolution (\u00d74) Deep Learning Models With Point Spread Degradation",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/access.2025.3582604",
+    "title": "Efficient Image Super-Resolution Using Dynamic Quality Control With Recursive Model Structures",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/access.2025.3559443",
+    "title": "Performance Evaluation of Image Super-Resolution for Cavity Detection in Irradiated Materials",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/access.2026.3667892",
+    "title": "Identity-Preserving Face Super-Resolution for Forensic and Biometric Applications: A Systematic Literature Review",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/access.2024.3491592",
+    "title": "Volumetric Patch-Based Super-Resolution Reconstruction of Hyperpolarized <sup>13</sup>C Cardiac MRI",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/access.2025.3634526",
+    "title": "Evaluating Super-Resolution Effects on Generative Design Images: A User-Centered Study in Sneaker Visualization",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/access.2025.3613598",
+    "title": "Subjective and Objective Quality Evaluation of Super-Resolution Enhanced Broadcast Images on a Novel SR-IQA Dataset",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/access.2025.3624580",
+    "title": "DRDB: A Dense Residual Dense Block With AdIN and CAB-SE for High-Fidelity Image Super-Resolution",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/access.2024.3450571",
+    "title": "Enhancing Face Image Quality: Strategic Patch Selection With Deep Reinforcement Learning and Super-Resolution Boost via RRDB",
+    "year": 2024
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1109/access.2025.3583029",
+    "title": "Comparing Blind Image Quality Metrics for Reliable Image Assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/access.2026.3706247",
+    "title": "iFIQA: Interpretable Face Image Quality Assessment via Image Degradations",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/access.2024.3378092",
+    "title": "Swin Transformer Fusion Network for Image Quality Assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/access.2023.3340266",
+    "title": "VRL-IQA: Visual Representation Learning for Image Quality Assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/access.2024.3383028",
+    "title": "No Reference Image Quality Assessment Based on DCT and SOM Clustering",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/access.2025.3528882",
+    "title": "Sparse Representation-Based LDCT Image Quality Assessment Using the JND Model",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/access.2025.3531416",
+    "title": "Image Quality Assessment Based on Multi-Scale Representation and Shifting Transformer",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/access.2025.3645212",
+    "title": "MCTINet: Blind Image Quality Assessment Using Meta-Learning Convolution Transformer Integration Network",
+    "year": 2025
+   }
+  ]
+ },
+ "IEEE OJ Signal Processing": {
+  "issn": "2644-1322",
+  "total_articles_2024_2026": 287,
+  "sr_title_count": 3,
+  "sr_by_year": {
+   "2024": 1,
+   "2025": 1,
+   "2026": 1
+  },
+  "srqa_title_count": 1,
+  "iqa_title_count": 3,
+  "total_returned_sr_query": 7,
+  "crossref_total_for_query": 7,
+  "srqa_examples": [
+   {
+    "doi": "10.1109/ojsp.2025.3602742",
+    "title": "Test-Time Cost-and-Quality Controllable Arbitrary-Scale Super-Resolution With Variable Fourier Components",
+    "year": 2025
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1109/ojsp.2025.3577089",
+    "title": "Mask Optimization for Image Inpainting Using No-Reference Image Quality Assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/ojsp.2025.3571674",
+    "title": "A Multi-Level Patch Dataset for JPEG Image Quality Assessment by Absolute Binary Decision",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/ojsp.2026.3702522",
+    "title": "QANet: A Neural Framework for Quality Assessment of Instance Segmentation in Microscopy Imaging",
+    "year": 2026
+   }
+  ]
+ },
+ "IEEE Signal Processing Letters": {
+  "issn": "1070-9908",
+  "total_articles_2024_2026": 2503,
+  "sr_title_count": 43,
+  "sr_by_year": {
+   "2024": 10,
+   "2025": 21,
+   "2026": 12
+  },
+  "srqa_title_count": 3,
+  "iqa_title_count": 30,
+  "total_returned_sr_query": 62,
+  "crossref_total_for_query": 62,
+  "srqa_examples": [
+   {
+    "doi": "10.1109/lsp.2026.3669939",
+    "title": "Quality-Assisted Domain Transfer for Fast Face Super-Resolution",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/lsp.2025.3553432",
+    "title": "Dual-Branch Network for No-Reference Super-Resolution Image Quality Assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/lsp.2024.3358101",
+    "title": "Super-Resolution Neural Radiance Field via Learning High Frequency Details for High-Fidelity Novel View Synthesis",
+    "year": 2024
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1109/lsp.2026.3672387",
+    "title": "Degradation-Aware Contrastive Learning for Blind Image Quality Assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/lsp.2025.3569458",
+    "title": "Towards Scalable and Efficient Full-Reference Omnidirectional Image Quality Assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/lsp.2025.3605075",
+    "title": "Zero-Shot Sonar Image Quality Assessment via Contour Semantic Shift",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/lsp.2026.3725501",
+    "title": "No-Reference Image Quality Assessment via Perception-Guided Distortion Representation Refinement",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/lsp.2026.3702589",
+    "title": "Degradation-Aware Blind Light-Field Image Quality Assessment With Linear Attention",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/lsp.2024.3392671",
+    "title": "Channel Attention for No-Reference Image Quality Assessment in DCT Domain",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/lsp.2026.3745021",
+    "title": "Conformal No-Reference Image Quality Assessment With Entropy-Adaptive Prediction Intervals",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/lsp.2025.3553432",
+    "title": "Dual-Branch Network for No-Reference Super-Resolution Image Quality Assessment",
+    "year": 2025
+   }
+  ]
+ },
+ "IEEE Trans. Multimedia": {
+  "issn": "1520-9210",
+  "total_articles_2024_2026": 3276,
+  "sr_title_count": 70,
+  "sr_by_year": {
+   "2024": 18,
+   "2025": 15,
+   "2026": 37
+  },
+  "srqa_title_count": 5,
+  "iqa_title_count": 87,
+  "total_returned_sr_query": 87,
+  "crossref_total_for_query": 87,
+  "srqa_examples": [
+   {
+    "doi": "10.1109/tmm.2024.3352400",
+    "title": "RISTRA: Recursive Image Super-Resolution Transformer With Relativistic Assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tmm.2024.3349929",
+    "title": "Perception-and-Cognition-Inspired Quality Assessment for Sonar Image Super-Resolution",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tmm.2024.3521759",
+    "title": "Scene Text Image Super-Resolution Via Semantic Distillation and Text Perceptual Loss",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tmm.2024.3521713",
+    "title": "WHANet:Wavelet-Based Hybrid Asymmetric Network for Spectral Super-Resolution From RGB Inputs",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tmm.2026.3716082",
+    "title": "Toward Real-World RAW Blind Super-Resolution: A Novel Metadata-Integrated Approach and Benchmark",
+    "year": 2026
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1109/tmm.2026.3716095",
+    "title": "Study of Emotion in Image Quality Assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tmm.2026.3668530",
+    "title": "Prompt-Image-Caption Consistency for AI-Generated Image Quality Assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tmm.2025.3535280",
+    "title": "Debiased Mapping for Full-Reference Image Quality Assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tmm.2024.3397051",
+    "title": "Blind Image Quality Assessment Based on Perceptual Comparison",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tmm.2026.3739488",
+    "title": "IOPNet: Profiling Individual Opinions in Image Quality Assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tmm.2025.3599072",
+    "title": "Visual-Language Multi-Task Blind Image Quality Assessment With Local Quality Weighting",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tmm.2024.3371218",
+    "title": "Underwater Image Quality Assessment: Benchmark Database and Objective Method",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tmm.2026.3678061",
+    "title": "Weakly-Correlated Knowledge Distillation for Blind Image Quality Assessment",
+    "year": 2026
+   }
+  ]
+ },
+ "IEEE TCSVT": {
+  "issn": "1051-8215",
+  "total_articles_2024_2026": 3781,
+  "sr_title_count": 73,
+  "sr_by_year": {
+   "2024": 16,
+   "2025": 16,
+   "2026": 41
+  },
+  "srqa_title_count": 9,
+  "iqa_title_count": 100,
+  "total_returned_sr_query": 102,
+  "crossref_total_for_query": 102,
+  "srqa_examples": [
+   {
+    "doi": "10.1109/tcsvt.2024.3424478",
+    "title": "EgoVSR: Toward High-Quality Egocentric Video Super-Resolution",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tcsvt.2025.3525900",
+    "title": "Geometric Distortion Guided Transformer for Omnidirectional Image Super-Resolution",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tcsvt.2024.3405827",
+    "title": "Real-Time Lightweight Video Super-Resolution With RRED-Based Perceptual Constraint",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tcsvt.2023.3341626",
+    "title": "Perception-Driven Similarity-Clarity Tradeoff for Image Super-Resolution Quality Assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tcsvt.2026.3709223",
+    "title": "CDC-VSR: Unifying Cross-Domain Continuity for High-Quality Video Super-Resolution",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tcsvt.2025.3541103",
+    "title": "Scene-Modulated High-Order Statistical Representation Learning for No-Reference Super-Resolution Image Quality Assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tcsvt.2023.3331883",
+    "title": "Dynamic Degradation Intensity Estimation for Adaptive Blind Super-Resolution: A Novel Approach and Benchmark Dataset",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tcsvt.2023.3327766",
+    "title": "A<sup>2</sup> GSTran: Depth Map Super-Resolution via Asymmetric Attention With Guidance Selection",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tcsvt.2026.3683119",
+    "title": "Dual Guidance of Visual and Semantic Information for Real-World Scene Text Image Super-Resolution: A Novel Approach and Benchmark Dataset",
+    "year": 2026
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1109/tcsvt.2024.3504854",
+    "title": "Image Manipulation Quality Assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tcsvt.2024.3485684",
+    "title": "No-Reference Image Quality Assessment: Obtain MOS From Image Quality Score Distribution",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tcsvt.2026.3705308",
+    "title": "Embodied Image Quality Assessment for Robotic Intelligence",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tcsvt.2024.3466925",
+    "title": "Toward Dimension-Enriched Underwater Image Quality Assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tcsvt.2025.3574860",
+    "title": "Perception-Aware Underwater Image Quality Assessment: Dataset, Perceptual Quality Scores, and Assessment Network",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tcsvt.2024.3405789",
+    "title": "Blind Image Quality Assessment via Adaptive Graph Attention",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tcsvt.2026.3720284",
+    "title": "Rethinking Objective Image Quality Assessment With Federated Learning",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tcsvt.2026.3670111",
+    "title": "Boosting the No-Reference Image Quality Assessment via Low-Quality Pseudo References",
+    "year": 2026
+   }
+  ]
+ },
+ "IEEE Trans. Image Processing": {
+  "issn": "1057-7149",
+  "total_articles_2024_2026": 2003,
+  "sr_title_count": 68,
+  "sr_by_year": {
+   "2024": 21,
+   "2025": 17,
+   "2026": 30
+  },
+  "srqa_title_count": 3,
+  "iqa_title_count": 52,
+  "total_returned_sr_query": 86,
+  "crossref_total_for_query": 86,
+  "srqa_examples": [
+   {
+    "doi": "10.1109/tip.2025.3633145",
+    "title": "Perception-Oriented Bidirectional Attention Network for Image Super-Resolution Quality Assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tip.2026.3663926",
+    "title": "High-Fidelity Seismic Super-Resolution Using Prior-Informed Deep Learning With 3D Awareness",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tip.2025.3599946",
+    "title": "A Real-World Animation Super-Resolution Benchmark With Color Degradation and Multi-Scale Multi-Frequency Alignment",
+    "year": 2025
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1109/tip.2026.3744699",
+    "title": "ThemeIQA: Theme-Oriented Generated Image Quality Assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tip.2026.3680564",
+    "title": "Perception-Inspired Network for Stereo Image Quality Assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tip.2025.3610238",
+    "title": "No-Reference Image Quality Assessment Leveraging GenAI Images",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tip.2026.3734467",
+    "title": "Towards Region-Level No-Reference Image Quality Assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tip.2025.3586512",
+    "title": "Blind Image Quality Assessment by Gaussian Mixture Distribution",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tip.2025.3539477",
+    "title": "Deep Underwater Image Quality Assessment With Explicit Degradation Awareness Embedding",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tip.2026.3728608",
+    "title": "Bridging Adversarial and Collaborative Learning for AI-Generated Image Quality Assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tip.2024.3390565",
+    "title": "Graph-Represented Distribution Similarity Index for Full-Reference Image Quality Assessment",
+    "year": 2024
+   }
+  ]
+ },
+ "IEEE MultiMedia": {
+  "issn": "1070-986X",
+  "total_articles_2024_2026": 286,
+  "sr_title_count": 2,
+  "sr_by_year": {
+   "2024": 0,
+   "2025": 0,
+   "2026": 2
+  },
+  "srqa_title_count": 1,
+  "iqa_title_count": 2,
+  "total_returned_sr_query": 4,
+  "crossref_total_for_query": 4,
+  "srqa_examples": [
+   {
+    "doi": "10.1109/mmul.2026.3667049",
+    "title": "Depth and Detail-Aware Super-Resolution: Plug-and-Play Modules for Enhanced Structural Fidelity and Detail Recovery",
+    "year": 2026
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1109/mmul.2025.3538862",
+    "title": "Quality Assessment for Text-to-Image Generation: A Survey",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/mmul.2025.3555532",
+    "title": "A Comparative Study of Feature Impact on a Perceptual Quality Evaluation in Smoky Laparoscopic Videos Using Artificial Neural Networks",
+    "year": 2025
+   }
+  ]
+ },
+ "IT Professional": {
+  "error": "no results"
+ },
+ "IEEE OJ Computer Society": {
+  "issn": "2644-1268",
+  "total_articles_2024_2026": 382,
+  "sr_title_count": 1,
+  "sr_by_year": {
+   "2024": 0,
+   "2025": 1,
+   "2026": 0
+  },
+  "srqa_title_count": 0,
+  "iqa_title_count": 0,
+  "total_returned_sr_query": 3,
+  "crossref_total_for_query": 3,
+  "srqa_examples": [],
+  "iqa_examples": []
+ },
+ "IEEE Trans. Broadcasting": {
+  "issn": "0018-9316",
+  "total_articles_2024_2026": 343,
+  "sr_title_count": 15,
+  "sr_by_year": {
+   "2024": 7,
+   "2025": 3,
+   "2026": 5
+  },
+  "srqa_title_count": 2,
+  "iqa_title_count": 48,
+  "total_returned_sr_query": 17,
+  "crossref_total_for_query": 17,
+  "srqa_examples": [
+   {
+    "doi": "10.1109/tbc.2024.3475820",
+    "title": "Perception- and Fidelity-Aware Reduced-Reference Super-Resolution Image Quality Assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tbc.2024.3382949",
+    "title": "A Database and Model for the Visual Quality Assessment of Super-Resolution Videos",
+    "year": 2024
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1109/tbc.2024.3503435",
+    "title": "Omnidirectional Image Quality Assessment With Mutual Distillation",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tbc.2024.3450320",
+    "title": "SGIQA: Semantic-Guided No-Reference Image Quality Assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tbc.2025.3549985",
+    "title": "No-Reference Image Quality Assessment via Inter-Level Adaptive Knowledge Distillation",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tbc.2026.3743643",
+    "title": "Kernel Space Distribution Measurement for Image Quality Assessment Toward Broadcast Applications",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tbc.2024.3475820",
+    "title": "Perception- and Fidelity-Aware Reduced-Reference Super-Resolution Image Quality Assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tbc.2024.3353573",
+    "title": "HDIQA: A Hyper Debiasing Framework for Full Reference Image Quality Assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tbc.2024.3511962",
+    "title": "Generalizable Underwater Image Quality Assessment With Curriculum Learning-Inspired Domain Adaption",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tbc.2024.3447454",
+    "title": "Retouched Face Image Quality Assessment Based on Differential Perception and Textual Prompt",
+    "year": 2025
+   }
+  ]
+ },
+ "IEEE Trans. Computational Imaging": {
+  "issn": "2573-0436",
+  "total_articles_2024_2026": 419,
+  "sr_title_count": 35,
+  "sr_by_year": {
+   "2024": 17,
+   "2025": 8,
+   "2026": 10
+  },
+  "srqa_title_count": 2,
+  "iqa_title_count": 1,
+  "total_returned_sr_query": 51,
+  "crossref_total_for_query": 51,
+  "srqa_examples": [
+   {
+    "doi": "10.1109/tci.2026.3719483",
+    "title": "Multi-View Large Kernel Attention Network for Multi-Contrast MRI Volumetric Super-Resolution",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tci.2026.3725880",
+    "title": "Real-World Light Field Image Spatial Super-Resolution Based on Multi-View High-Dimensional Geometric Consistency Constraints",
+    "year": 2026
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1109/tci.2025.3567817",
+    "title": "BSoNet: Deep Learning Solution for Optimizing Image Quality of Portable Backscatter Imaging Systems",
+    "year": 2025
+   }
+  ]
+ },
+ "IEEE CG&A": {
+  "error": "no results"
+ },
+ "Signal Processing: Image Communication": {
+  "issn": "0923-5965",
+  "total_articles_2024_2026": 457,
+  "sr_title_count": 18,
+  "sr_by_year": {
+   "2024": 7,
+   "2025": 5,
+   "2026": 6
+  },
+  "srqa_title_count": 1,
+  "iqa_title_count": 24,
+  "total_returned_sr_query": 20,
+  "crossref_total_for_query": 20,
+  "srqa_examples": [
+   {
+    "doi": "10.1016/j.image.2025.117376",
+    "title": "360-degree video super resolution and quality enhancement challenge: Methods and results",
+    "year": 2025
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1016/j.image.2024.117212",
+    "title": "Full-reference calibration-free image quality assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.image.2025.117409",
+    "title": "Global and local collaborative learning for no-reference omnidirectional image quality assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.image.2026.117695",
+    "title": "DGIQA: Depth-guided feature attention and refinement for generalizable image quality assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.image.2026.117479",
+    "title": "UIQA-MSST: Multi-Scale Staircase-Transformer Fusion for Underwater Image Quality Assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.image.2025.117285",
+    "title": "Underwater image quality assessment method via the fusion of visual and structural information",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.image.2025.117282",
+    "title": "No-reference image quality assessment based on improved vision transformer and transfer learning",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.image.2026.117541",
+    "title": "DW-HF2Net: A Dual-weight Hierarchical Feature Fusion Network for No-Reference Image Quality Assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.image.2026.117638",
+    "title": "SpineQFormer: ROI-driven feature fusion and multi-angular regression transformer for spinal image quality assessment",
+    "year": 2026
+   }
+  ]
+ },
+ "J. Visual Commun. Image Repr.": {
+  "issn": "1047-3203",
+  "total_articles_2024_2026": 858,
+  "sr_title_count": 17,
+  "sr_by_year": {
+   "2024": 6,
+   "2025": 2,
+   "2026": 9
+  },
+  "srqa_title_count": 2,
+  "iqa_title_count": 27,
+  "total_returned_sr_query": 19,
+  "crossref_total_for_query": 19,
+  "srqa_examples": [
+   {
+    "doi": "10.1016/j.jvcir.2024.104290",
+    "title": "SR4KVQA: Video quality assessment database and metric for 4K super-resolution",
+    "year": 2024
+   },
+   {
+    "doi": "10.1016/j.jvcir.2026.104726",
+    "title": "Human-in-the-loop dual-branch architecture for image super-resolution",
+    "year": 2026
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1016/j.jvcir.2024.104100",
+    "title": "Blind image quality assessment with semi-supervised learning",
+    "year": 2024
+   },
+   {
+    "doi": "10.1016/j.jvcir.2024.104189",
+    "title": "Learning degradation priors for reliable no-reference image quality assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1016/j.jvcir.2023.104030",
+    "title": "Feature rectification and enhancement for no-reference image quality assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1016/j.jvcir.2024.104241",
+    "title": "Blind omnidirectional image quality assessment based on semantic information replenishment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1016/j.jvcir.2024.104216",
+    "title": "Dual-stream mutually adaptive quality assessment for authentic distortion image",
+    "year": 2024
+   },
+   {
+    "doi": "10.1016/j.jvcir.2025.104519",
+    "title": "Self-supervised panoramic stitched image quality assessment based on contrastive learning",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.jvcir.2025.104571",
+    "title": "Taylor expansion-based Kolmogorov\u2013Arnold network for blind image quality assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.jvcir.2026.104868",
+    "title": "QaMatch: Adaptive semi-supervised learning for no-reference image quality assessment",
+    "year": 2026
+   }
+  ]
+ },
+ "Pattern Recognition Letters": {
+  "issn": "0167-8655",
+  "total_articles_2024_2026": 1050,
+  "sr_title_count": 11,
+  "sr_by_year": {
+   "2024": 1,
+   "2025": 7,
+   "2026": 3
+  },
+  "srqa_title_count": 1,
+  "iqa_title_count": 5,
+  "total_returned_sr_query": 14,
+  "crossref_total_for_query": 14,
+  "srqa_examples": [
+   {
+    "doi": "10.1016/j.patrec.2026.05.001",
+    "title": "Post-processing ensemble framework for balancing fidelity and perception in super-resolution",
+    "year": 2026
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1016/j.patrec.2025.04.035",
+    "title": "From a perceptual perspective: No-Reference Image Quality Assessment using Dual Perception Hybrid Network",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.patrec.2026.02.023",
+    "title": "Multi-dimensional AI-generated image quality assessment viajoint text template and multi-granularity similarity",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.patrec.2025.01.017",
+    "title": "Generalized portrait quality assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.patrec.2024.11.032",
+    "title": "Industrial product quality assessment using deep learning with defect attributes",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.patrec.2024.10.012",
+    "title": "ClarityDiffuseNet: Enhancing fundus image quality under black shadows with diffusion model-based research",
+    "year": 2024
+   }
+  ]
+ },
+ "Displays": {
+  "issn": "0141-9382",
+  "total_articles_2024_2026": 950,
+  "sr_title_count": 28,
+  "sr_by_year": {
+   "2024": 10,
+   "2025": 9,
+   "2026": 9
+  },
+  "srqa_title_count": 3,
+  "iqa_title_count": 59,
+  "total_returned_sr_query": 31,
+  "crossref_total_for_query": 31,
+  "srqa_examples": [
+   {
+    "doi": "10.1016/j.displa.2025.103332",
+    "title": "Perceptually robust super-resolution through global feature awareness",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.displa.2023.102620",
+    "title": "A brain-inspired quality assessment model for sonar image super-resolution",
+    "year": 2024
+   },
+   {
+    "doi": "10.1016/j.displa.2026.103489",
+    "title": "A dual-stream network with attention-guided feature fusion for blind super-resolution image quality assessment",
+    "year": 2026
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1016/j.displa.2023.102586",
+    "title": "No-reference quality assessment of underwater image enhancement",
+    "year": 2024
+   },
+   {
+    "doi": "10.1016/j.displa.2025.103173",
+    "title": "Omnidirectional image quality assessment with gated dual-projection fusion",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.displa.2025.103302",
+    "title": "Omnidirectional image quality assessment via multi-perceptual feature fusion",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.displa.2025.103046",
+    "title": "Causal perception inspired representation learning for trustworthy image quality assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.displa.2024.102955",
+    "title": "Scoring structure regularized gradient boosting network for blind image quality assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.displa.2026.103553",
+    "title": "Single-number reference infrared image quality assessment via graph convolutional networks",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.displa.2023.102620",
+    "title": "A brain-inspired quality assessment model for sonar image super-resolution",
+    "year": 2024
+   },
+   {
+    "doi": "10.1016/j.displa.2025.103317",
+    "title": "SRINet: Saliency region interaction network for no-reference image quality assessment",
+    "year": 2026
+   }
+  ]
+ },
+ "Image and Vision Computing": {
+  "issn": "0262-8856",
+  "total_articles_2024_2026": 1109,
+  "sr_title_count": 39,
+  "sr_by_year": {
+   "2024": 8,
+   "2025": 19,
+   "2026": 12
+  },
+  "srqa_title_count": 3,
+  "iqa_title_count": 10,
+  "total_returned_sr_query": 42,
+  "crossref_total_for_query": 42,
+  "srqa_examples": [
+   {
+    "doi": "10.1016/j.imavis.2026.106108",
+    "title": "Edge-guided perceptual optimization for infrared video space\u2013time super-resolution",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.imavis.2025.105519",
+    "title": "Towards trustworthy image super-resolution via symmetrical and recursive artificial neural network",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.imavis.2024.105364",
+    "title": "CLBSR: A deep curriculum learning-based blind image super resolution network using geometrical prior",
+    "year": 2025
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1016/j.imavis.2024.105151",
+    "title": "Omnidirectional image quality assessment with local\u2013global vision transformers",
+    "year": 2024
+   },
+   {
+    "doi": "10.1016/j.imavis.2026.106033",
+    "title": "Preference-guided debiasing for no-reference enhancement image quality assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.imavis.2026.105975",
+    "title": "Pseudo-4D-DCT representation learning for no-reference light field image quality assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.imavis.2024.105076",
+    "title": "AM-BQA: Enhancing blind image quality assessment using attention retractable features and multi-dimensional learning",
+    "year": 2024
+   },
+   {
+    "doi": "10.1016/j.imavis.2026.106246",
+    "title": "Assessing invariance to affine transformations in image quality metrics",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.imavis.2024.104995",
+    "title": "Underwater image quality optimization: Researches, challenges, and future trends",
+    "year": 2024
+   },
+   {
+    "doi": "10.1016/j.imavis.2024.105389",
+    "title": "Exploring underwater image quality: A review of current methodologies and emerging trends",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.imavis.2025.105891",
+    "title": "MSTVQA: A multi-path dynamic perception method for video quality assessment",
+    "year": 2026
+   }
+  ]
+ },
+ "Neurocomputing": {
+  "issn": "0925-2312",
+  "total_articles_2024_2026": 7019,
+  "sr_title_count": 74,
+  "sr_by_year": {
+   "2024": 14,
+   "2025": 31,
+   "2026": 29
+  },
+  "srqa_title_count": 5,
+  "iqa_title_count": 20,
+  "total_returned_sr_query": 101,
+  "crossref_total_for_query": 101,
+  "srqa_examples": [
+   {
+    "doi": "10.1016/j.neucom.2024.129279",
+    "title": "A survey of super-resolution image quality assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.neucom.2026.134559",
+    "title": "A generalizable neural representation framework for arbitrary-scale volumetric CT super-resolution",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.neucom.2024.129309",
+    "title": "HiREN: Towards higher supervision quality for better scene text image super-resolution",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.neucom.2026.134394",
+    "title": "Dynamic feature arbitration and synergistic attention for high-fidelity brain MRI super-resolution",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.neucom.2025.131050",
+    "title": "Joint super-resolution and inverse tone-mapping: A feature decomposition aggregation network and a new benchmark",
+    "year": 2025
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1016/j.neucom.2024.129279",
+    "title": "A survey of super-resolution image quality assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.neucom.2024.127621",
+    "title": "Blind image quality assessment based on hierarchical dependency learning and quality aggregation",
+    "year": 2024
+   },
+   {
+    "doi": "10.1016/j.neucom.2024.128292",
+    "title": "RAD-IQMRI: A benchmark for MRI image quality assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1016/j.neucom.2026.134622",
+    "title": "Multimodal prompt-based image quality assessment for object detection",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.neucom.2025.131761",
+    "title": "No-reference image quality assessment via bidirectional feature fusion and regional distortion extraction",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.neucom.2025.130731",
+    "title": "Multi-granular embedding optimization with spatial-channel adaptive tuning for perceptual image quality assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.neucom.2025.130003",
+    "title": "Texture dominated no-reference quality assessment for high resolution image by multi-scale mechanism",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.neucom.2024.127471",
+    "title": "Non-intrusive speech quality assessment: A survey",
+    "year": 2024
+   }
+  ]
+ },
+ "EURASIP/J. Image Video Process.": {
+  "issn": "1687-5281",
+  "total_articles_2024_2026": 65,
+  "sr_title_count": 1,
+  "sr_by_year": {
+   "2024": 0,
+   "2025": 1,
+   "2026": 0
+  },
+  "srqa_title_count": 0,
+  "iqa_title_count": 4,
+  "total_returned_sr_query": 1,
+  "crossref_total_for_query": 1,
+  "srqa_examples": [],
+  "iqa_examples": [
+   {
+    "doi": "10.1186/s13640-024-00660-1",
+    "title": "Task-aware image quality estimators for face detection",
+    "year": 2024
+   },
+   {
+    "doi": "10.1186/s13640-024-00626-3",
+    "title": "PointPCA: point cloud objective quality assessment using PCA-based descriptors",
+    "year": 2024
+   },
+   {
+    "doi": "10.1186/s13640-024-00655-y",
+    "title": "Analyzing the applicability of psychometric QoE modeling for projection-based point cloud video quality assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1186/s13640-024-00644-1",
+    "title": "Utility-based performance evaluation of biometric sample quality measures",
+    "year": 2024
+   }
+  ]
+ },
+ "IET Image Processing": {
+  "issn": "1751-9659",
+  "total_articles_2024_2026": 812,
+  "sr_title_count": 24,
+  "sr_by_year": {
+   "2024": 11,
+   "2025": 7,
+   "2026": 6
+  },
+  "srqa_title_count": 2,
+  "iqa_title_count": 12,
+  "total_returned_sr_query": 33,
+  "crossref_total_for_query": 33,
+  "srqa_examples": [
+   {
+    "doi": "10.1049/ipr2.13050",
+    "title": "Self\u2010attention residual network\u2010based spatial super\u2010resolution synthesis for time\u2010varying volumetric data",
+    "year": 2024
+   },
+   {
+    "doi": "10.1049/ipr2.70206",
+    "title": "Optimization of Module Transferability in Single Image Super\u2010Resolution: Universality Assessment and Cycle Residual Blocks",
+    "year": 2025
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1049/ipr2.70296",
+    "title": "A Novel Distance\u2010Based Metric for Quality Assessment in Image Segmentation",
+    "year": 2026
+   },
+   {
+    "doi": "10.1049/ipr2.13057",
+    "title": "No\u2010reference image quality assessment via a dual\u2010branch residual network",
+    "year": 2024
+   },
+   {
+    "doi": "10.1049/ipr2.70221",
+    "title": "No\u2010Reference Image Quality Assessment via Semantic\u2010Guided Multi\u2010Scale Feature Extraction",
+    "year": 2025
+   },
+   {
+    "doi": "10.1049/ipr2.70486",
+    "title": "Adaptive Spectral Reweighting via Distortion Prior for No\u2010Reference Image Quality Assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1049/ipr2.70491",
+    "title": "Relational Quality Assessment of AI\u2010Generated Face\u2010Swapped Images via Multi\u2010Image Vision\u2010Language Reasoning",
+    "year": 2026
+   },
+   {
+    "doi": "10.1049/ipr2.70068",
+    "title": "Underwater Image Quality Evaluation: A Comprehensive Review",
+    "year": 2025
+   },
+   {
+    "doi": "10.1049/ipr2.70198",
+    "title": "Visual Perception\u2010Based Quality Assessment for Stitched Panoramic Images",
+    "year": 2025
+   },
+   {
+    "doi": "10.1049/ipr2.13236",
+    "title": "Multi\u2010domain pseudo\u2010reference quality evaluation for infrared and visible image fusion",
+    "year": 2024
+   }
+  ]
+ },
+ "MDPI J. Imaging": {
+  "issn": "2313-433X",
+  "total_articles_2024_2026": 1405,
+  "sr_title_count": 16,
+  "sr_by_year": {
+   "2024": 3,
+   "2025": 4,
+   "2026": 9
+  },
+  "srqa_title_count": 1,
+  "iqa_title_count": 22,
+  "total_returned_sr_query": 35,
+  "crossref_total_for_query": 35,
+  "srqa_examples": [
+   {
+    "doi": "10.3390/jimaging11040104",
+    "title": "Evaluating Super-Resolution Models in Biomedical Imaging: Applications and Performance in Segmentation and Classification",
+    "year": 2025
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.3390/jimaging11090307",
+    "title": "Research Progress on Color Image Quality Assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.3390/jimaging10100243",
+    "title": "Overview of High-Dynamic-Range Image Quality Assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.3390/jimaging11040100",
+    "title": "A Systematic Review of Medical Image Quality Assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.3390/jimaging10050113",
+    "title": "Review of Image Quality Assessment Methods for Compressed Images",
+    "year": 2024
+   },
+   {
+    "doi": "10.3390/jimaging10050115",
+    "title": "Image Quality Assessment Tool for Conventional and Dynamic Magnetic Resonance Imaging Acquisitions",
+    "year": 2024
+   },
+   {
+    "doi": "10.3390/jimaging12110588",
+    "title": "CSAG-Net: A Simple Dual-Branch Architecture for No-Reference Image Quality Assessment Method",
+    "year": 2026
+   },
+   {
+    "doi": "10.3390/jimaging11110417",
+    "title": "Explainable Radiomics-Based Model for Automatic Image Quality Assessment in Breast Cancer DCE MRI Data",
+    "year": 2025
+   },
+   {
+    "doi": "10.3390/jimaging12030137",
+    "title": "Efficient Two-Stage Autofocus for Micro-Assembly Based on Joint Spatial-Frequency Image Quality Assessment",
+    "year": 2026
+   }
+  ]
+ },
+ "ACM TOMM": {
+  "issn": "1551-6857",
+  "total_articles_2024_2026": 1086,
+  "sr_title_count": 16,
+  "sr_by_year": {
+   "2024": 7,
+   "2025": 4,
+   "2026": 5
+  },
+  "srqa_title_count": 2,
+  "iqa_title_count": 24,
+  "total_returned_sr_query": 20,
+  "crossref_total_for_query": 20,
+  "srqa_examples": [
+   {
+    "doi": "10.1145/3799233",
+    "title": "SITFFormer: A Blind Super-Resolution Framework Preserving Structural Integrity and Texture Fidelity",
+    "year": 2026
+   },
+   {
+    "doi": "10.1145/3711928",
+    "title": "EVASR: Edge-Based Salience-Aware Super-Resolution for Enhanced Video Quality and Power Efficiency",
+    "year": 2025
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1145/3872846",
+    "title": "Dual-Branch Network for Portrait Image Quality Assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1145/3664198",
+    "title": "Multiple Image Distortion DNN Modeling Individual Subject Quality Assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1145/3635716",
+    "title": "Auxiliary Information Guided Self-attention for Image Quality Assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1145/3649899",
+    "title": "Joint Distortion Restoration and Quality Feature Learning for No-reference Image Quality Assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1145/3840393",
+    "title": "Blind Image Quality Assessment via a Hierarchical Perceptual Modulation Network",
+    "year": 2026
+   },
+   {
+    "doi": "10.1145/3720547",
+    "title": "Computational Analysis of Degradation Modeling in Blind Panoramic Image Quality Assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1145/3815779",
+    "title": "Global\u2013Local Progressive Integration and Semantic-Aligned Quality Transfer for No-Reference Image Quality Assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1145/3723165",
+    "title": "Viewport-Unaware Blind Omnidirectional Image Quality Assessment: A Flexible and Effective Paradigm",
+    "year": 2025
+   }
+  ]
+ },
+ "Computer Vision and Image Understanding": {
+  "issn": "1077-3142",
+  "total_articles_2024_2026": 863,
+  "sr_title_count": 20,
+  "sr_by_year": {
+   "2024": 7,
+   "2025": 8,
+   "2026": 5
+  },
+  "srqa_title_count": 1,
+  "iqa_title_count": 6,
+  "total_returned_sr_query": 25,
+  "crossref_total_for_query": 25,
+  "srqa_examples": [
+   {
+    "doi": "10.1016/j.cviu.2026.105060",
+    "title": "Diffusion-guided blind image super-resolution via spatial-prior-oriented asymmetric disentanglement",
+    "year": 2026
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1016/j.cviu.2025.104447",
+    "title": "Stochastic BIQA: Median randomized smoothing for certified blind image quality assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.cviu.2025.104516",
+    "title": "Synergistic dual and efficient additive attention network for No-Reference Image Quality Assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.cviu.2026.104656",
+    "title": "STAR Block: Adaptive spatio-temporal recalibration for action quality assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.cviu.2023.103913",
+    "title": "Towards adversarial robustness verification of no-reference image- and video-quality metrics",
+    "year": 2024
+   },
+   {
+    "doi": "10.1016/j.cviu.2025.104380",
+    "title": "Underwater image quality evaluation via deep meta-learning: Dataset and objective method",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.cviu.2026.104634",
+    "title": "Interaction-aware representation learning for action quality assessment in freestyle skiing big air",
+    "year": 2026
+   }
+  ]
+ },
+ "Signal Processing (Elsevier)": {
+  "issn": "0165-1684",
+  "total_articles_2024_2026": 1299,
+  "sr_title_count": 17,
+  "sr_by_year": {
+   "2024": 6,
+   "2025": 7,
+   "2026": 4
+  },
+  "srqa_title_count": 0,
+  "iqa_title_count": 4,
+  "total_returned_sr_query": 33,
+  "crossref_total_for_query": 33,
+  "srqa_examples": [],
+  "iqa_examples": [
+   {
+    "doi": "10.1016/j.sigpro.2024.109546",
+    "title": "Medical steganography: Enhanced security and image quality, and new S-Q assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1016/j.sigpro.2025.110091",
+    "title": "Focus-aware compression and image quality metric for 3D displays",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.sigpro.2024.109769",
+    "title": "A new method for judging thermal image quality with applications",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.sigpro.2024.109819",
+    "title": "A no-reference video quality assessment method with bidirectional hierarchical semantic representation",
+    "year": 2025
+   }
+  ]
+ },
+ "Multimedia Tools and Applications": {
+  "issn": "1573-7721",
+  "total_articles_2024_2026": 4062,
+  "sr_title_count": 36,
+  "sr_by_year": {
+   "2024": 28,
+   "2025": 3,
+   "2026": 5
+  },
+  "srqa_title_count": 6,
+  "iqa_title_count": 19,
+  "total_returned_sr_query": 48,
+  "crossref_total_for_query": 48,
+  "srqa_examples": [
+   {
+    "doi": "10.1007/s11042-024-19202-y",
+    "title": "Learning-based and quality preserving super-resolution of noisy images",
+    "year": 2024
+   },
+   {
+    "doi": "10.1007/s11042-026-21172-2",
+    "title": "CSRD: concurrent super-resolution and denoising via data fidelity and prior terms",
+    "year": 2026
+   },
+   {
+    "doi": "10.1007/s11042-026-21502-4",
+    "title": "Improving video codec quality with AI-based super-resolution and directional-mode enhancement",
+    "year": 2026
+   },
+   {
+    "doi": "10.1007/s11042-024-18805-9",
+    "title": "Downsampling consistency correction-based quality enhancement for CNN-based light field image super-resolution",
+    "year": 2024
+   },
+   {
+    "doi": "10.1007/s11042-026-21754-0",
+    "title": "Evaluating the impact of super-resolution on land use and land cover classification using sentinel-2 imagery",
+    "year": 2026
+   },
+   {
+    "doi": "10.1007/s11042-024-18574-5",
+    "title": "Evaluating the effect of super-resolution for automatic plant disease detection: application to potato late blight detection",
+    "year": 2024
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1007/s11042-025-20830-1",
+    "title": "Physiological biometric image quality assessment -a review",
+    "year": 2025
+   },
+   {
+    "doi": "10.1007/s11042-024-18542-z",
+    "title": "Multi-dataset learning with channel modulation loss for blind image quality assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1007/s11042-026-21697-6",
+    "title": "Deep self-supervised learning algorithm applied to tone-mapped image quality assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1007/s11042-024-19709-4",
+    "title": "Morlet wavelet transformation based deep similarity structured neural learning for image quality assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1007/s11042-025-21120-6",
+    "title": "Image quality assessment: the integral CTS index for holistic similarity evaluation of images (ISII)",
+    "year": 2025
+   },
+   {
+    "doi": "10.1007/s11042-024-19207-7",
+    "title": "No reference retinal image quality assessment using support vector machine classifier in wavelet domain",
+    "year": 2024
+   },
+   {
+    "doi": "10.1007/s11042-023-18068-w",
+    "title": "Feature Maps Correlation-based Video Quality Assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1007/s11042-024-18366-x",
+    "title": "Screen content image quality measurement based on multiple features",
+    "year": 2024
+   }
+  ]
+ },
+ "The Visual Computer": {
+  "issn": "0178-2789",
+  "total_articles_2024_2026": 1631,
+  "sr_title_count": 58,
+  "sr_by_year": {
+   "2024": 17,
+   "2025": 26,
+   "2026": 15
+  },
+  "srqa_title_count": 1,
+  "iqa_title_count": 17,
+  "total_returned_sr_query": 69,
+  "crossref_total_for_query": 69,
+  "srqa_examples": [
+   {
+    "doi": "10.1007/s00371-024-03428-w",
+    "title": "Joint super-resolution-based fast face image coding for human and machine vision",
+    "year": 2024
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1007/s00371-024-03267-9",
+    "title": "Multi-scale gradient wavelet-based image quality assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1007/s00371-026-04682-w",
+    "title": "MP-IQA: a multidimensional perceptual fusion framework for AIGC image quality assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1007/s00371-024-03351-0",
+    "title": "A new multi-focus image fusion quality assessment method with convolutional sparse representation",
+    "year": 2024
+   },
+   {
+    "doi": "10.1007/s00371-026-04506-x",
+    "title": "DTIQA: a dual-path transformer framework for robust No-Reference Image Quality Assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1007/s00371-026-04737-y",
+    "title": "Mamba-UIQA: physics-guided state-space modeling for no-reference underwater image quality assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1007/s00371-026-04633-5",
+    "title": "Degradation-aware contrastive learning with frequency-spatial fusion: a two-stage framework for no-reference image quality assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1007/s00371-025-04135-w",
+    "title": "An automated image quality assessment method for dairy applications by multi-threshold analysis with parallel computing and computer vision",
+    "year": 2025
+   },
+   {
+    "doi": "10.1007/s00371-024-03352-z",
+    "title": "SISIM: statistical information similarity-based point cloud quality assessment",
+    "year": 2024
+   }
+  ]
+ },
+ "Journal of Electronic Imaging": {
+  "issn": "1017-9909",
+  "total_articles_2024_2026": 880,
+  "sr_title_count": 27,
+  "sr_by_year": {
+   "2024": 12,
+   "2025": 11,
+   "2026": 4
+  },
+  "srqa_title_count": 1,
+  "iqa_title_count": 13,
+  "total_returned_sr_query": 39,
+  "crossref_total_for_query": 39,
+  "srqa_examples": [
+   {
+    "doi": "10.1117/1.jei.33.1.013014",
+    "title": "City scene super-resolution via geometric error minimization",
+    "year": 2024
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1117/1.jei.34.4.043010",
+    "title": "Adaptive multimodal deep prompt learning for blind image quality assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1117/1.jei.33.2.023061",
+    "title": "Dual-band color fusion image quality assessment based on color descriptors",
+    "year": 2024
+   },
+   {
+    "doi": "10.1117/1.jei.34.5.053041",
+    "title": "No-reference underwater image quality assessment based on a convolutional neural network",
+    "year": 2025
+   },
+   {
+    "doi": "10.1117/1.jei.34.6.063014",
+    "title": "Contrastive-ranking-based no-reference image quality assessment with attention-aware learning",
+    "year": 2025
+   },
+   {
+    "doi": "10.1117/1.jei.34.1.013008",
+    "title": "Full-reference light field image quality assessment based on multi-feature interactive fusion network",
+    "year": 2025
+   },
+   {
+    "doi": "10.1117/1.jei.33.6.063001",
+    "title": "Saliency-guided convolution neural network\u2013transformer fusion network for no-reference image quality assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1117/1.jei.33.5.053051",
+    "title": "Image quality and object detection performance",
+    "year": 2024
+   },
+   {
+    "doi": "10.1117/1.jei.33.4.043029",
+    "title": "No-reference video quality assessment based on human visual perception",
+    "year": 2024
+   }
+  ]
+ },
+ "Quality and User Experience": {
+  "error": "no results"
+ },
+ "IEEE Trans. Artificial Intelligence": {
+  "issn": "2691-4581",
+  "total_articles_2024_2026": 1501,
+  "sr_title_count": 7,
+  "sr_by_year": {
+   "2024": 4,
+   "2025": 1,
+   "2026": 2
+  },
+  "srqa_title_count": 1,
+  "iqa_title_count": 4,
+  "total_returned_sr_query": 11,
+  "crossref_total_for_query": 11,
+  "srqa_examples": [
+   {
+    "doi": "10.1109/tai.2025.3620778",
+    "title": "Real-World Video Quality Assessment via Test-Time Adaptation and its application in Real-World Video Super-Resolution",
+    "year": 2025
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1109/tai.2026.3734020",
+    "title": "ReMMI: Dual-Stream MLLM Representation Learning for Blind CT Image Quality Assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tai.2023.3262623",
+    "title": "Hierarchical Patch Selection: An Improved Patch Sampling for No Reference Image Quality Assessment",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tai.2025.3590692",
+    "title": "Contrastive Learning Feature Enhancement and High\u2013Low Frequency Texture Interaction Networks for DIBR-Synthesized View Quality Assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tai.2025.3620778",
+    "title": "Real-World Video Quality Assessment via Test-Time Adaptation and its application in Real-World Video Super-Resolution",
+    "year": 2025
+   }
+  ]
+ },
+ "Pattern Recognition": {
+  "issn": "0031-3203",
+  "total_articles_2024_2026": 4396,
+  "sr_title_count": 81,
+  "sr_by_year": {
+   "2024": 10,
+   "2025": 19,
+   "2026": 52
+  },
+  "srqa_title_count": 1,
+  "iqa_title_count": 20,
+  "total_returned_sr_query": 110,
+  "crossref_total_for_query": 110,
+  "srqa_examples": [
+   {
+    "doi": "10.1016/j.patcog.2024.110352",
+    "title": "Prior based Pyramid Residual Clique Network for human body image super-resolution",
+    "year": 2024
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1016/j.patcog.2026.113269",
+    "title": "Sentimental image generation with image quality assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.patcog.2025.112882",
+    "title": "Omnidirectional image quality assessment using frequency-domain information",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.patcog.2025.111749",
+    "title": "Opinion-unaware blind stereoscopic image quality assessment: A comprehensive study",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.patcog.2025.111429",
+    "title": "Max360IQ: Blind omnidirectional image quality assessment with multi-axis attention",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.patcog.2025.111492",
+    "title": "A perturbed match filtering approach for face image quality assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1016/j.patcog.2026.114354",
+    "title": "CPL-IQA: Blind image quality assessment via convolutional prototype learning",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.patcog.2025.112890",
+    "title": "A comprehensive approach for image quality assessment using quality-centric embedding and ranking networks",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.patcog.2025.111693",
+    "title": "Cross-Modality Interactive Attention Network for AI-generated image quality assessment",
+    "year": 2025
+   }
+  ]
+ }
+}

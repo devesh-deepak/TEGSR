@@ -1,0 +1,152 @@
+{
+ "engine_version": "1.0",
+ "date": "2026-12-11T03:22:56",
+ "argv": [
+  "lead_gtflaw_eval.py"
+ ],
+ "sr_dir": "$SRQ_SCR/data_flaw/set5/blur1.5",
+ "hr_dir": null,
+ "lr_dir": null,
+ "metrics": [
+  "niqe",
+  "brisque",
+  "musiq",
+  "maniqa",
+  "clipiqa",
+  "liqe",
+  "topiq_nr",
+  "arniqa",
+  "qualiclip"
+ ],
+ "n_images": 5,
+ "seconds_total": 14.7,
+ "versions": {
+  "python": "3.12.7",
+  "torch": "2.10.0",
+  "torchvision": "0.25.0",
+  "pyiqa": "0.1.14.1",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "scipy": "1.17.1",
+  "timm": "1.0.25",
+  "lpips": "0.1.4",
+  "openai-clip": "1.0.1",
+  "scikit-image": "0.26.0",
+  "pillow": "12.2.0",
+  "cuda": "12.8",
+  "gpu": "NVIDIA H100 PCIe MIG 3g.40gb"
+ },
+ "mean_seconds_per_metric": {
+  "niqe": 0.0922,
+  "brisque": 0.0711,
+  "musiq": 0.0428,
+  "maniqa": 1.0624,
+  "clipiqa": 0.0486,
+  "liqe": 0.0449,
+  "topiq_nr": 0.0361,
+  "arniqa": 0.0298,
+  "qualiclip": 0.0286
+ },
+ "nan_counts": {
+  "niqe": 0,
+  "brisque": 0,
+  "musiq": 0,
+  "maniqa": 0,
+  "clipiqa": 0,
+  "liqe": 0,
+  "topiq_nr": 0,
+  "arniqa": 0,
+  "qualiclip": 0
+ },
+ "last_error_per_metric": {},
+ "weights": {
+  "niqe": [
+   {
+    "name": "niqe_modelparameters.mat",
+    "sha256": "fa2aa4d12dd9595c3fb6bf8b4e1a15c79d5d1469238d0901c88dead195be578d"
+   }
+  ],
+  "brisque": [
+   {
+    "name": "brisque_svm_weights.pth",
+    "sha256": "e5b048ef5325bae6c57965cf077fadfa5834fcefb02e13611b4ea2d36cf3c52c"
+   }
+  ],
+  "musiq": [
+   {
+    "name": "musiq_koniq_ckpt-e95806b9.pth",
+    "sha256": "e95806b9eae5f3814c410f574ba8e552362bd5bc63d758ed5b97860f5d6185aa"
+   }
+  ],
+  "maniqa": [
+   {
+    "name": "45333d3cd3366ed0f57e94b93655eeb8895b4610ddf2a5a7ca7b2410874ea0c9",
+    "sha256": "45333d3cd3366ed0f57e94b93655eeb8895b4610ddf2a5a7ca7b2410874ea0c9"
+   },
+   {
+    "name": "ckpt_koniq10k.pt",
+    "sha256": "a207f8ab57322e6be38ff5c8d019301dc032b454bef21c3c9f9dbf7974eebff6"
+   }
+  ],
+  "clipiqa": [
+   {
+    "name": "RN50.pt",
+    "sha256": "afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762"
+   }
+  ],
+  "liqe": [
+   {
+    "name": "ViT-B-32.pt",
+    "sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+   },
+   {
+    "name": "liqe_koniq.pt",
+    "sha256": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3"
+   },
+   {
+    "name": "liqe_text_feat.pt",
+    "sha256": "bb6699c7610d1cf33d5db16b619a9c5e858f316cc7307e6bf073069b39ed1e06"
+   }
+  ],
+  "topiq_nr": [
+   {
+    "name": "773525d5821de224f8f30c33377b7a795d7863e08522698200d3217d3f2a41bb",
+    "sha256": "773525d5821de224f8f30c33377b7a795d7863e08522698200d3217d3f2a41bb"
+   },
+   {
+    "name": "cfanet_nr_koniq_res50-9a73138b.pth",
+    "sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+   }
+  ],
+  "arniqa": [
+   {
+    "name": "ARNIQA.pth",
+    "sha256": "ad2022e59b1040d5bab24f9325c10d0215956a2061248a36c15edaec3e60fcd1"
+   },
+   {
+    "name": "regressor_koniq10k.pth",
+    "sha256": "af8f127aca38a8e1082e066b5ee93e533bf5f33aaf9c76b3c31526ef901919e1"
+   },
+   {
+    "name": "resnet50-0676ba61.pth",
+    "sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a"
+   }
+  ],
+  "qualiclip": [
+   {
+    "name": "RN50.pt",
+    "sha256": "afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762"
+   },
+   {
+    "name": "QualiCLIP.pth",
+    "sha256": "5818e085ac4b3d297cdd183fd2b1d8a4ddb2242e5bb7fd24b2cd66d7d132bc7e"
+   }
+  ]
+ },
+ "weights_only_fallbacks": {
+  "arniqa": [
+   "$SRQ_SCR/work/metrics/cache/torch/hub/checkpoints/regressor_koniq10k.pth"
+  ]
+ },
+ "psnr_cap_db": 100.0
+}

@@ -1,0 +1,146 @@
+{
+ "what": "numerical check of the transformers-4.56 re-implementation (vlm_iqa.QAlignScorer) against the UNMODIFIED official remote code run under transformers==4.36.1 (eager attention, fp16, model.score())",
+ "official_stack": {
+  "transformers": "4.36.1",
+  "torch": "2.10.0+cu128",
+  "attn": "eager",
+  "dtype": "float16"
+ },
+ "token_ids_identical": true,
+ "official_input_ids": [
+  1,
+  3148,
+  1001,
+  29901,
+  1128,
+  723,
+  366,
+  6554,
+  278,
+  11029,
+  310,
+  445,
+  1967,
+  29973,
+  13,
+  -200,
+  29871,
+  13,
+  22933,
+  9047,
+  13566,
+  29901,
+  450,
+  11029,
+  310,
+  278,
+  1967,
+  338
+ ],
+ "level_token_ids": [
+  15129,
+  1781,
+  6534,
+  6460,
+  4319
+ ],
+ "set1_10_images": {
+  "n": 10,
+  "max_abs_dscore": 0.001995563507080078,
+  "mean_abs_dscore": 0.0010049581527709962,
+  "max_abs_dlogit_fp16": 0.015625,
+  "per_image": [
+   {
+    "image": "baby_blur6.png",
+    "oracle": 1.1005859375,
+    "port": 1.1006959676742554,
+    "max_abs_dlogit": 0.0078125,
+    "batch_vs_single": 0.0
+   },
+   {
+    "image": "bsd_land.png",
+    "oracle": 4.40234375,
+    "port": 4.40054988861084,
+    "max_abs_dlogit": 0.0078125,
+    "batch_vs_single": 0.0078125
+   },
+   {
+    "image": "bsd_port.png",
+    "oracle": 4.109375,
+    "port": 4.110008716583252,
+    "max_abs_dlogit": 0.0078125,
+    "batch_vs_single": 0.0
+   },
+   {
+    "image": "div2k_0801.png",
+    "oracle": 3.994140625,
+    "port": 3.9928622245788574,
+    "max_abs_dlogit": 0.015625,
+    "batch_vs_single": 0.015625
+   },
+   {
+    "image": "set14_comic.png",
+    "oracle": 4.046875,
+    "port": 4.0480828285217285,
+    "max_abs_dlogit": 0.0,
+    "batch_vs_single": 0.0
+   },
+   {
+    "image": "set5_baby.png",
+    "oracle": 4.00390625,
+    "port": 4.002673149108887,
+    "max_abs_dlogit": 0.015625,
+    "batch_vs_single": 0.0
+   },
+   {
+    "image": "urban_001.png",
+    "oracle": 4.4140625,
+    "port": 4.41605806350708,
+    "max_abs_dlogit": 0.015625,
+    "batch_vs_single": 0.0
+   },
+   {
+    "image": "urban_noise25.png",
+    "oracle": 2.810546875,
+    "port": 2.8098390102386475,
+    "max_abs_dlogit": 0.0078125,
+    "batch_vs_single": 0.0
+   },
+   {
+    "image": "bsd_jpeg10.jpg",
+    "oracle": 2.587890625,
+    "port": 2.588670253753662,
+    "max_abs_dlogit": 0.0078125,
+    "batch_vs_single": 0.0
+   },
+   {
+    "image": "flyer.jpg",
+    "oracle": 1.8505859375,
+    "port": 1.8502763509750366,
+    "max_abs_dlogit": 0.015625,
+    "batch_vs_single": 0.0
+   }
+  ]
+ },
+ "set2_30_images_orig_jpeg90_noise4": {
+  "n": 30,
+  "max_abs_dscore": 0.005236148834228516,
+  "mean_abs_dscore": 0.001828463872273763,
+  "srcc": 1.0,
+  "orig_oracle_mean": 4.0423828125,
+  "orig_port_mean": 4.041272044181824,
+  "jpeg90_oracle_mean": 4.2630859375,
+  "jpeg90_port_mean": 4.263312959671021,
+  "noise4_oracle_mean": 4.092578125,
+  "noise4_port_mean": 4.091856789588928,
+  "jpeg90_gt_orig_oracle": 8,
+  "jpeg90_gt_orig_port": 8
+ },
+ "model_card_example_singapore_flyer": {
+  "model_card_value": 1.911,
+  "official_code_eager_4.36.1": 1.8505859375,
+  "official_code_sdpa_4.36.1": 1.8515625,
+  "port_fp16": 1.8502763509750366,
+  "note": "the model-card value 1.911 is NOT reproduced by the official code itself (1.851 eager / 1.852 sdpa); port matches the official code to 3e-4"
+ }
+}

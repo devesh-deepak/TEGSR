@@ -1,0 +1,181 @@
+OCR = EasyOCR; CER = character error rate, case-insensitive; LPIPS, DISTS and NIQE are computed on the whole 256×256 image.
+(a) tp_0007: 'WEST' edited to 'WESI' (one glyph); blur, noise, shift, JPEG matched to the MSE of the edit (JPEG: nearest quality; values below).
+ground truth
+OCR WEST
+MSE 0
+LPIPS –
+DISTS –
+NIQE 31.73
+one-glyph edit
+OCR WESI
+MSE 4.6
+LPIPS 0.006
+DISTS 0.013
+NIQE 31.74
+blur
+OCR WEST
+MSE 4.6
+LPIPS 0.031
+DISTS 0.146
+NIQE 53.92
+noise
+OCR WEST
+MSE 4.6
+LPIPS 0.020
+DISTS 0.080
+NIQE 19.94
+JPEG
+OCR WEST
+MSE 4.7
+LPIPS 0.006
+DISTS 0.035
+NIQE 25.06
+shift
+OCR WEST
+MSE 4.6
+LPIPS 0.005
+DISTS 0.036
+NIQE 21.84
+LR input
+(nearest neighbour)
+Bicubic
+OCR “HeST”
+CER 0.25
+HAT-L
+OCR “WEST”
+CER 0.00
+ESRGAN
+OCR “HIEST”
+CER 0.50
+Real-ESRGAN
+OCR “MEST”
+CER 0.25
+SeeSR
+OCR “MEST”
+CER 0.25
+OSEDiff
+OCR “NEST”
+CER 0.25
+SD-x4
+OCR “IIEST”
+CER 0.50
+(b) tp_0287: 'PUSH' edited to 'PUSN' (one glyph); blur, noise, shift, JPEG matched to the MSE of the edit (JPEG: nearest quality; values below).
+ground truth
+OCR PUSH
+MSE 0
+LPIPS –
+DISTS –
+NIQE 17.30
+one-glyph edit
+OCR PUSN
+MSE 7.0
+LPIPS 0.004
+DISTS 0.016
+NIQE 17.12
+blur
+OCR PUSH
+MSE 6.9
+LPIPS 0.020
+DISTS 0.111
+NIQE 14.95
+noise
+OCR PUSH
+MSE 7.0
+LPIPS 0.025
+DISTS 0.100
+NIQE 15.78
+JPEG
+OCR PUSH
+MSE 7.0
+LPIPS 0.017
+DISTS 0.124
+NIQE 22.05
+shift
+OCR PUSH
+MSE 6.9
+LPIPS 0.002
+DISTS 0.015
+NIQE 14.00
+LR input
+(nearest neighbour)
+Bicubic
+OCR “Push”
+CER 0.00
+HAT-L
+OCR “PUSH”
+CER 0.00
+ESRGAN
+OCR “PUSH”
+CER 0.00
+Real-ESRGAN
+OCR “Duoh”
+CER 0.50
+SeeSR
+OCR “PUSK”
+CER 0.25
+OSEDiff
+OCR “PUSH”
+CER 0.00
+SD-x4
+OCR “Pusi”
+CER 0.25
+(c) tp_0470: 'PARK' edited to 'PRRK' (one glyph); blur, noise, shift, JPEG matched to the MSE of the edit (JPEG: nearest quality; values below).
+ground truth
+OCR PARK
+MSE 0
+LPIPS –
+DISTS –
+NIQE 16.52
+one-glyph edit
+OCR PRRK
+MSE 11.1
+LPIPS 0.002
+DISTS 0.009
+NIQE 16.55
+blur
+OCR PARK
+MSE 11.1
+LPIPS 0.113
+DISTS 0.243
+NIQE 14.39
+noise
+OCR PARK
+MSE 11.1
+LPIPS 0.120
+DISTS 0.146
+NIQE 15.09
+JPEG
+OCR PARK
+MSE 11.2
+LPIPS 0.104
+DISTS 0.191
+NIQE 10.96
+shift
+OCR PARK
+MSE 11.2
+LPIPS 0.005
+DISTS 0.038
+NIQE 14.36
+LR input
+(nearest neighbour)
+Bicubic
+OCR “Pae”
+CER 0.50
+HAT-L
+OCR “PARK”
+CER 0.00
+ESRGAN
+OCR “PARK”
+CER 0.00
+Real-ESRGAN
+OCR “PaX”
+CER 0.50
+SeeSR
+OCR “PARK”
+CER 0.00
+OSEDiff
+OCR “PARK”
+CER 0.00
+SD-x4
+OCR “PAOX”
+CER 0.50

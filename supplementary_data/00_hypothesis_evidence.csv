@@ -1,0 +1,43 @@
+hypothesis,role,evidence,result,outcome,claim_ids,files
+H1,statement,PSNR and SSIM rank PSNR-oriented models above GAN and diffusion models whereas NR metrics rank them the other way,,,,
+H1,pre-specified criterion,"Kendall tau between the PSNR ranking and each NR ranking negative with an interval excluding zero for the majority of the NR metrics, images resampled",9 of 10 NR metrics,met,C328,H1_03_rank_correlations.csv
+H1,"robustness, exploratory",the same criterion with the models resampled,3 of 10 NR metrics,not met,C331;C332,H1_03_rank_correlations.csv
+H1,"robustness, exploratory",negative point estimate on the nine matched models,5 of 10 NR metrics,not met,C333;C334,H1_03_rank_correlations.csv
+H1,robustness,second sampling seed of the five diffusion models,Kendall tau of at least 0.985 between the rankings of seven metrics,rankings stable,C335,H1_04_seed_stability_per_image.csv
+H1,verdict,,,supported for the NR block under the full set of 17 models and not robust to model selection,,
+H2,statement,"flaws in the reference change FR model rankings, NR metrics are unaffected, and ground truths of low NR quality shift FR scores",,,,
+H2,evidence,"mixture flaw, reversal rate of LPIPS and DISTS against the noise floor",0.549 and 0.449 against floors of 0.093 and 0.119,above the floor,C007;C129;C006;C130,D2_04_reversal_rates.csv
+H2,evidence,flaws for which LPIPS lies above its noise floor on the same 18 pairs,5 of 7 flaws,most flaws,C140,D2_04_reversal_rates.csv
+H2,evidence,flaws for which DISTS lies above its noise floor on the same 18 pairs,6 of 7 flaws,most flaws,C141,D2_04_reversal_rates.csv
+H2,evidence,flaws for which PSNR lies above its noise floor on the same 18 pairs,1 of 7 flaws,few flaws,C142,D2_04_reversal_rates.csv
+H2,evidence,flaws for which SSIM lies above its noise floor on the same 18 pairs,2 of 7 flaws,few flaws,C143,D2_04_reversal_rates.csv
+H2,evidence,flaws for which NTIRE-25 score (S0) lies above its noise floor on the same 18 pairs,0 of 7 flaws,no flaw,C144,D2_04_reversal_rates.csv
+H2,evidence,flaws for which A-FINE lies above its noise floor on the same 18 pairs,0 of 7 flaws,no flaw,C145,D2_04_reversal_rates.csv
+H2,evidence,NR metrics under flawed references,the naturalness block flips no comparison,unaffected by construction,C154,D2_04_reversal_rates.csv
+H2,evidence,natural variation of the NR quality of the ground truth,mean Spearman correlation with the LPIPS and DISTS scores of -0.063 and 0.046,no visible effect on LPIPS and DISTS,C165;C166;C167;C168;C169;C170;C171,D2_08_natural_strata.csv
+H2,evidence,ground truth not best-rated in human data,6.0 to 45.2 percent of the contents of the RQI study and 40 percent on SRIQA-Bench,reference bias depends on the data,C121;C123;C124;C125,D2_07_human_ground_truth_evidence.csv
+H2,qualification,realism of the flaws,no flaw lies inside the natural range of clean ground truths for all three NR metrics,the flaws are harsher than typical defects,C162;C163;C164,D2_09_flaw_realism.csv
+H2,verdict,,,supported in part,,
+H3,statement,"LPIPS, DISTS, NR metrics and CLIP-IQA do not track semantic correctness",,,,
+H3,pre-specified criterion,NR metrics have a semantic sensitivity index and a pairwise accuracy not significantly above 0.5,6 of 10 NR metrics have a pairwise-accuracy interval above 0.5,not met,C237,D3_08_selection_pools.csv
+H3,evidence,FR and similarity metrics against the one-glyph edit at matched pixel error,"indices of 0.009 to 0.089 for SSIM, FSIM, DINOv2, LPIPS-VGG, LPIPS and DISTS",the edit is rated better than the corruption,C250;C251;C253;C392;C445;C252;C393;C446,D3_04_sensitivity_index.csv
+H3,evidence,"NR metrics that select worse than random, nine generative models",arniqa;brisque;niqe;qualiclip,4 of 10,C206;C458,D3_08_selection_pools.csv
+H3,evidence,"NR metrics that select worse than random, four matched generative models",musiq;niqe,2 of 10,C197;C459,D3_08_selection_pools.csv
+H3,evidence,"NR metrics that select worse than random, ten matched models",arniqa;brisque;musiq;niqe;qualiclip;topiq_nr,6 of 10,C212,D3_08_selection_pools.csv
+H3,evidence,MANIQA selects better than random,"in the pools of all 17 models, the nine generative models and the four matched generative models",three of four pools,C228;C230;C232,D3_08_selection_pools.csv
+H3,qualification,comparison with the unedited text,indices of the NR metrics from 0.468 to 0.555,"a weak control, without weight in the verdict",C261;C262,D3_04_sensitivity_index.csv
+H3,verdict,,,partially supported,,
+H4,statement,"the equal-weight NTIRE-style composite changes its ranking under re-weighting and re-normalisation, and arithmetic composites let naturalness offset semantic errors",,,,
+H4,evidence,gap between the two best models of the NTIRE-25 score,0.027,near-tie,C284,D4_01_ntire_terms.csv
+H4,evidence,winner changes under Dirichlet weight draws,"17.2 to 42.1 percent of the draws, depending on the prior",the ranking is sensitive,C018;C019;C288;C294;C295;C296;C462;C463,D4_03_fragility_results.csv
+H4,evidence,winner changes under an image bootstrap at equal weights,12.6 percent of the resamples,the ranking is sensitive,C286,D4_03_fragility_results.csv
+H4,"evidence, exploratory",smallest shift of weight between terms that makes SeeSR the winner,2.4 percent of the total weight,small,,D4_04_winner_margin.csv
+H4,evidence on compensation,selection CER of the composite against random selection and PSNR,0.034 against 0.055 and 0.001,compensation not tested directly,C305,H5_02_candidates_textprobe.csv
+H4,verdict,,,"supported for ranking sensitivity, compensation not tested",,
+H5,statement,a non-compensatory trust-gated score improves hallucination detection or human alignment over the arithmetic composite,,,,
+H5,criterion 1,"S4 loses no more human agreement than the half-width of the interval of S0, SRIQA-Bench test split",SRCC 0.175 against 0.663,not met,C418;C419,H5_01_candidates_human.csv
+H5,criterion 2,"S4 selects with a lower CER than S0, paired interval excluding zero",0.029 with an interval from 0.016 to 0.045,met,C407;C408;C409,D3_10_paired_selection_differences.csv
+H5,criterion 3,lower weight fragility than S0,the harmonic mean has no weights,met by construction,,
+H5,criterion 4,smaller reversal rate under flawed references than the FR terms,S4 was not run against flawed references,not assessed,,
+H5,qualification,the trust term is not special,"PSNR alone selects with 0.001 and CLIP-sim with 0.004, and CLIP-sim as trust term gives the same loss of agreement",,C410;C411;C430;C431;C432,H5_01_candidates_human.csv;H5_02_candidates_textprobe.csv
+H5,verdict,,,not supported as a scalar score,,

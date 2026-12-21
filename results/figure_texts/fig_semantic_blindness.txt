@@ -1,0 +1,73 @@
+← edit rated better
+edit rated worse →
+Semantic sensitivity index (SSI)
+0
+0.25
+0.5 / blind
+0.75
+1
+VLM judge AUROC
+CLIP-sim
+NIQE
+MSE (control)
+TOPIQ-FR
+CLIP-IQA
+MS-SSIM
+QualiCLIP
+BRISQUE
+CLIP-IQA+
+ARNIQA
+TOPIQ-NR
+MANIQA
+MUSIQ
+LIQE
+LPIPS
+DISTS
+FSIM
+SSIM
+DINO-dense
+LPIPS-VGG
+DINO-sim
+oracle
+random
+worse than random →
+CER of the selected output (lower is safer)
+0
+0.025
+0.05
+0.075
+0.10
+PSNR
+SSIM
+LR-cons.
+CLIP-sim
+DINO-dense
+LPIPS
+VLM-judge
+DISTS
+DINO-sim
+Q-Align
+MANIQA
+NTIRE-25 score
+LIQE
+TOPIQ-NR
+CLIP-IQA
+CLIP-IQA+
+MUSIQ
+ARNIQA
+BRISQUE
+NIQE
+QualiCLIP
+(a)
+Sensitivity to a one-glyph edit
+against matched-MSE blur, noise, shift, JPEG / 530 OCR-verified pairs, 95% CI
+(b)
+OCR error of the selected output
+290 test images, 17 candidates each, 95% CI
+D3
+Semantic-error sensitivity
+Pixel / structural FR
+Deep FR / embedding similarity
+No-reference (NR)
+VLM-based (Q-Align, VLM judge)
+Composite (NTIRE-25)

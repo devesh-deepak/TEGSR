@@ -1,0 +1,6 @@
+dataset,n_rows,n_contents,pooled_srcc,ci_lo,ci_hi,mean_within_content_srcc,n_contents_used_within,pooled_srcc_sr_rows_only,gt_rows_mean_qalign,sr_rows_mean_qalign
+sriqa_bench,1100,100,0.5916,0.5442,0.6413,0.6963,100,0.6014,3.9055,3.5699
+disrqad,2722,1400,0.6600,0.6335,0.6863,0.6823,40,,,
+ma2017,1620,30,0.8440,0.8192,0.8662,0.8692,30,,,
+pipal,6200,100,0.3278,0.2790,0.3745,0.4428,100,,,
+"sriqa_bench[judge p_same, SR rows]",1000,100,-0.1148,-0.1974,-0.0318,-0.2479,100,,,

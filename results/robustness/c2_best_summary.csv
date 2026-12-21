@@ -1,0 +1,5 @@
+dataset,n_metrics,best_metric,srcc_best,n_not_distinguishable,not_distinguishable,n_significantly_worse,best_survives_all
+sriqa_bench,27,clipiqa_plus,0.6286051297885336,7,ntire25_img;topiq_nr;qalign;qualiclip;liqe;maniqa;clipiqa,19,False
+disrqad,13,qalign,0.660042156152475,0,,12,True
+pipal,24,topiq_fr,0.7335184989033584,1,pieapp,22,False
+ma2017,11,qualiclip,0.8609617934732166,1,qalign,9,False

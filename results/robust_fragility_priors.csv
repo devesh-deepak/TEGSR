@@ -1,0 +1,7 @@
+analysis,p_winner_changes,weight_sd_around_equal
+dirichlet_alpha=1,0.4209,0.14151574074805476
+dirichlet_alpha=5,0.34735,0.06690113513518012
+dirichlet_alpha=10,0.29285,0.047756580773404785
+dirichlet_alpha=30,0.1724,0.027707748779229897
+image_bootstrap_equal_weights,0.126,0.0
+gap_top2 (esrgan vs seesr),0.02568121014369673,

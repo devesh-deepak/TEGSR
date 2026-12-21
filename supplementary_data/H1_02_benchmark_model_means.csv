@@ -1,0 +1,494 @@
+metric,metric_name,model,family,mean_raw,lo,hi,n_images,B,seed,source,rank
+psnr_y,PSNR,bicubic,interpolation,25.580521779764343,24.958752928627774,26.20644198992204,139,2000,0,results/bench_model_means_ci.csv,10.0
+psnr_y,PSNR,bsrgan,gan,25.246049660348262,24.67621595895406,25.82971465642511,139,2000,0,results/bench_model_means_ci.csv,12.0
+psnr_y,PSNR,bsrnet,regression,26.659252138025327,26.02008735905321,27.289126050962903,139,2000,0,results/bench_model_means_ci.csv,7.0
+psnr_y,PSNR,edsr,regression,28.074369931484814,27.381278366951012,28.751360368354987,139,2000,0,results/bench_model_means_ci.csv,5.0
+psnr_y,PSNR,esrgan,gan,25.713796799761045,25.01285974886156,26.39323016199649,139,2000,0,results/bench_model_means_ci.csv,9.0
+psnr_y,PSNR,hat_l,regression,29.139647171359623,28.433744153865312,29.814020172726103,139,2000,0,results/bench_model_means_ci.csv,1.0
+psnr_y,PSNR,ldm_sr,diffusion,25.28942997004042,24.69266997792484,25.89435897390087,139,2000,0,results/bench_model_means_ci.csv,11.0
+psnr_y,PSNR,osediff,diffusion,23.55516423895735,23.09358235364497,24.01154621675636,139,2000,0,results/bench_model_means_ci.csv,17.0
+psnr_y,PSNR,realesrgan,gan,24.614520558009605,24.002314482899138,25.20635888860876,139,2000,0,results/bench_model_means_ci.csv,14.0
+psnr_y,PSNR,realesrnet,regression,26.40092944933106,25.77712105893085,27.02197409185856,139,2000,0,results/bench_model_means_ci.csv,8.0
+psnr_y,PSNR,resshift,diffusion,26.888752623857524,26.243103180862583,27.516994996386213,139,2000,0,results/bench_model_means_ci.csv,6.0
+psnr_y,PSNR,rrdb_psnr,regression,28.289045404895887,27.5949539543733,28.9674292852875,139,2000,0,results/bench_model_means_ci.csv,4.0
+psnr_y,PSNR,sd_x4,diffusion,24.39079103107425,23.87124681308165,24.91244869936623,139,2000,0,results/bench_model_means_ci.csv,16.0
+psnr_y,PSNR,seesr,diffusion,24.50878978077929,23.953411382834048,25.065577327377035,139,2000,0,results/bench_model_means_ci.csv,15.0
+psnr_y,PSNR,swin2sr_cls,regression,28.483406163239035,27.79850753869632,29.16487809973708,139,2000,0,results/bench_model_means_ci.csv,3.0
+psnr_y,PSNR,swinir_cls,regression,28.50142987900297,27.814339320664583,29.193661271394845,139,2000,0,results/bench_model_means_ci.csv,2.0
+psnr_y,PSNR,swinir_gan,gan,24.77232937960412,24.173044687803344,25.361971795111256,139,2000,0,results/bench_model_means_ci.csv,13.0
+ssim_y,SSIM,bicubic,interpolation,0.6890600782314321,0.6674100650615821,0.7103708075726235,139,2000,0,results/bench_model_means_ci.csv,12.0
+ssim_y,SSIM,bsrgan,gan,0.687480001446578,0.6651125484074696,0.7091998710302035,139,2000,0,results/bench_model_means_ci.csv,13.0
+ssim_y,SSIM,bsrnet,regression,0.7361076025734886,0.7145267759724455,0.7568451232388126,139,2000,0,results/bench_model_means_ci.csv,8.0
+ssim_y,SSIM,edsr,regression,0.788266381634917,0.7684846962359488,0.8076387105111139,139,2000,0,results/bench_model_means_ci.csv,5.0
+ssim_y,SSIM,esrgan,gan,0.7083761495958512,0.6830541636692711,0.7326850713557185,139,2000,0,results/bench_model_means_ci.csv,9.0
+ssim_y,SSIM,hat_l,regression,0.8138261081143946,0.7941786367299234,0.8320223078752418,139,2000,0,results/bench_model_means_ci.csv,1.0
+ssim_y,SSIM,ldm_sr,diffusion,0.6953610781178535,0.6725784647400618,0.7176060561944455,139,2000,0,results/bench_model_means_ci.csv,11.0
+ssim_y,SSIM,osediff,diffusion,0.6574561947265526,0.6352164145728905,0.6791390593503234,139,2000,0,results/bench_model_means_ci.csv,16.0
+ssim_y,SSIM,realesrgan,gan,0.686220263400329,0.6638993188764106,0.7081284539156311,139,2000,0,results/bench_model_means_ci.csv,14.0
+ssim_y,SSIM,realesrnet,regression,0.7415794539397471,0.7213723964381222,0.7611655899607159,139,2000,0,results/bench_model_means_ci.csv,7.0
+ssim_y,SSIM,resshift,diffusion,0.7436615267131655,0.721364038143779,0.7651766653540127,139,2000,0,results/bench_model_means_ci.csv,6.0
+ssim_y,SSIM,rrdb_psnr,regression,0.7946226003027241,0.7753776646002586,0.8132705772000344,139,2000,0,results/bench_model_means_ci.csv,4.0
+ssim_y,SSIM,sd_x4,diffusion,0.6444306952227778,0.6237537990960133,0.6653789917498965,139,2000,0,results/bench_model_means_ci.csv,17.0
+ssim_y,SSIM,seesr,diffusion,0.667205809488125,0.6441963955237764,0.6893915807019928,139,2000,0,results/bench_model_means_ci.csv,15.0
+ssim_y,SSIM,swin2sr_cls,regression,0.8008994911262162,0.7815331456224061,0.8193345461736812,139,2000,0,results/bench_model_means_ci.csv,3.0
+ssim_y,SSIM,swinir_cls,regression,0.801104568635689,0.7818608569524576,0.8196437821713898,139,2000,0,results/bench_model_means_ci.csv,2.0
+ssim_y,SSIM,swinir_gan,gan,0.6969820776095791,0.6760440700658206,0.7185980180398112,139,2000,0,results/bench_model_means_ci.csv,10.0
+ms_ssim,MS-SSIM,bicubic,interpolation,0.9222350285059476,0.9153777670465556,0.9284378437947132,139,2000,0,results/bench_model_means_ci.csv,10.0
+ms_ssim,MS-SSIM,bsrgan,gan,0.9125528800038252,0.9050484243754116,0.9195636006650256,139,2000,0,results/bench_model_means_ci.csv,13.0
+ms_ssim,MS-SSIM,bsrnet,regression,0.935616563826724,0.929387968985546,0.9414800802227852,139,2000,0,results/bench_model_means_ci.csv,8.0
+ms_ssim,MS-SSIM,edsr,regression,0.9573302433060158,0.9524866488995076,0.9618756307426126,139,2000,0,results/bench_model_means_ci.csv,5.0
+ms_ssim,MS-SSIM,esrgan,gan,0.9332372276572056,0.9258644659731088,0.9402237800541574,139,2000,0,results/bench_model_means_ci.csv,9.0
+ms_ssim,MS-SSIM,hat_l,regression,0.9635382312598784,0.9589903269906508,0.9677025433246071,139,2000,0,results/bench_model_means_ci.csv,1.0
+ms_ssim,MS-SSIM,ldm_sr,diffusion,0.92104672280711,0.9140592532256095,0.9275873868284814,139,2000,0,results/bench_model_means_ci.csv,11.0
+ms_ssim,MS-SSIM,osediff,diffusion,0.8855722397215612,0.8771588200724811,0.8932415062917336,139,2000,0,results/bench_model_means_ci.csv,17.0
+ms_ssim,MS-SSIM,realesrgan,gan,0.9095796149933848,0.9021784328788996,0.9165925505490372,139,2000,0,results/bench_model_means_ci.csv,14.0
+ms_ssim,MS-SSIM,realesrnet,regression,0.93728721254555,0.9314131692312668,0.9427516170562328,139,2000,0,results/bench_model_means_ci.csv,7.0
+ms_ssim,MS-SSIM,resshift,diffusion,0.9443684939017116,0.9383986675826274,0.950090813469254,139,2000,0,results/bench_model_means_ci.csv,6.0
+ms_ssim,MS-SSIM,rrdb_psnr,regression,0.958957937911407,0.954269477471816,0.9632841564158916,139,2000,0,results/bench_model_means_ci.csv,4.0
+ms_ssim,MS-SSIM,sd_x4,diffusion,0.8885449601510684,0.881068372842617,0.8959442783062361,139,2000,0,results/bench_model_means_ci.csv,16.0
+ms_ssim,MS-SSIM,seesr,diffusion,0.9020064792096464,0.8934113620761476,0.9101180750515822,139,2000,0,results/bench_model_means_ci.csv,15.0
+ms_ssim,MS-SSIM,swin2sr_cls,regression,0.9605334558250664,0.9559338466174632,0.9648574022270804,139,2000,0,results/bench_model_means_ci.csv,3.0
+ms_ssim,MS-SSIM,swinir_cls,regression,0.9605766735396823,0.9559041013047463,0.96487237516319,139,2000,0,results/bench_model_means_ci.csv,2.0
+ms_ssim,MS-SSIM,swinir_gan,gan,0.9164511140437612,0.9099098801348586,0.9228436924906254,139,2000,0,results/bench_model_means_ci.csv,12.0
+fsim,FSIM,bicubic,interpolation,0.8482067563550936,0.8359277960207823,0.8602255958661759,139,2000,0,results/bench_model_means_ci.csv,16.0
+fsim,FSIM,bsrgan,gan,0.8598321706271,0.8487094240758917,0.8700377696066451,139,2000,0,results/bench_model_means_ci.csv,13.0
+fsim,FSIM,bsrnet,regression,0.8734999766452707,0.859725503269717,0.8861840542379043,139,2000,0,results/bench_model_means_ci.csv,10.0
+fsim,FSIM,edsr,regression,0.9186972010907508,0.9072043539594404,0.9293259757671424,139,2000,0,results/bench_model_means_ci.csv,5.0
+fsim,FSIM,esrgan,gan,0.9080452438738706,0.8981456975713908,0.9172588023243192,139,2000,0,results/bench_model_means_ci.csv,7.0
+fsim,FSIM,hat_l,regression,0.9287126651770776,0.9172371774161462,0.93907135133263,139,2000,0,results/bench_model_means_ci.csv,1.0
+fsim,FSIM,ldm_sr,diffusion,0.8785952839919989,0.8685277253174953,0.8878316009216172,139,2000,0,results/bench_model_means_ci.csv,9.0
+fsim,FSIM,osediff,diffusion,0.8414440613856419,0.833439771273582,0.8491568625187702,139,2000,0,results/bench_model_means_ci.csv,17.0
+fsim,FSIM,realesrgan,gan,0.8581148253070364,0.8473806582230458,0.868228032188021,139,2000,0,results/bench_model_means_ci.csv,14.0
+fsim,FSIM,realesrnet,regression,0.8792864967593186,0.8666298872168116,0.8908716961205435,139,2000,0,results/bench_model_means_ci.csv,8.0
+fsim,FSIM,resshift,diffusion,0.9135701553427058,0.903830051132672,0.922756259207674,139,2000,0,results/bench_model_means_ci.csv,6.0
+fsim,FSIM,rrdb_psnr,regression,0.920631178849035,0.908998252955272,0.9312831538937076,139,2000,0,results/bench_model_means_ci.csv,4.0
+fsim,FSIM,sd_x4,diffusion,0.8514846524746298,0.8411893313415616,0.861063028207357,139,2000,0,results/bench_model_means_ci.csv,15.0
+fsim,FSIM,seesr,diffusion,0.8605144251164772,0.8510887308944044,0.8693026594549632,139,2000,0,results/bench_model_means_ci.csv,12.0
+fsim,FSIM,swin2sr_cls,regression,0.9232856275366365,0.9116662877926724,0.9338528092709376,139,2000,0,results/bench_model_means_ci.csv,3.0
+fsim,FSIM,swinir_cls,regression,0.923720064780695,0.9121436355997332,0.9342389825651114,139,2000,0,results/bench_model_means_ci.csv,2.0
+fsim,FSIM,swinir_gan,gan,0.870136279425175,0.8608372859603209,0.8790428860689239,139,2000,0,results/bench_model_means_ci.csv,11.0
+lpips_alex,LPIPS,bicubic,interpolation,0.4852173379856905,0.4658821375544766,0.5045817460489573,139,2000,0,results/bench_model_means_ci.csv,17.0
+lpips_alex,LPIPS,bsrgan,gan,0.2544727082357561,0.2398650486136136,0.270233574773607,139,2000,0,results/bench_model_means_ci.csv,9.0
+lpips_alex,LPIPS,bsrnet,regression,0.3595830058451179,0.338360103034823,0.3811172835957661,139,2000,0,results/bench_model_means_ci.csv,16.0
+lpips_alex,LPIPS,edsr,regression,0.2745460352237276,0.2534294935566433,0.2964950536759637,139,2000,0,results/bench_model_means_ci.csv,13.0
+lpips_alex,LPIPS,esrgan,gan,0.1375044860856996,0.1275674419705387,0.1480836798296236,139,2000,0,results/bench_model_means_ci.csv,1.0
+lpips_alex,LPIPS,hat_l,regression,0.246400689652605,0.2238459053285178,0.2687888445188592,139,2000,0,results/bench_model_means_ci.csv,7.0
+lpips_alex,LPIPS,ldm_sr,diffusion,0.2211151997284066,0.2087010453582453,0.2347457964844304,139,2000,0,results/bench_model_means_ci.csv,4.0
+lpips_alex,LPIPS,osediff,diffusion,0.2382581604899262,0.2260664751498604,0.2514574312102451,139,2000,0,results/bench_model_means_ci.csv,6.0
+lpips_alex,LPIPS,realesrgan,gan,0.2483447842139134,0.2340037693544257,0.2636251119508159,139,2000,0,results/bench_model_means_ci.csv,8.0
+lpips_alex,LPIPS,realesrnet,regression,0.3546220837629956,0.3333131177029271,0.3760444515780043,139,2000,0,results/bench_model_means_ci.csv,15.0
+lpips_alex,LPIPS,resshift,diffusion,0.1465281639382136,0.1350044316632284,0.1588557842710196,139,2000,0,results/bench_model_means_ci.csv,2.0
+lpips_alex,LPIPS,rrdb_psnr,regression,0.2691614483650639,0.247838124040541,0.2912129146810754,139,2000,0,results/bench_model_means_ci.csv,12.0
+lpips_alex,LPIPS,sd_x4,diffusion,0.2846357500810417,0.2694175649916739,0.3014499752480777,139,2000,0,results/bench_model_means_ci.csv,14.0
+lpips_alex,LPIPS,seesr,diffusion,0.2209260188471928,0.207233519917823,0.2354547121582164,139,2000,0,results/bench_model_means_ci.csv,3.0
+lpips_alex,LPIPS,swin2sr_cls,regression,0.2619981918242767,0.2404131281249922,0.2843196094471613,139,2000,0,results/bench_model_means_ci.csv,11.0
+lpips_alex,LPIPS,swinir_cls,regression,0.2614877334387182,0.2396716829329032,0.2837805348381453,139,2000,0,results/bench_model_means_ci.csv,10.0
+lpips_alex,LPIPS,swinir_gan,gan,0.2333708432295339,0.2204994834812103,0.2473554529665078,139,2000,0,results/bench_model_means_ci.csv,5.0
+lpips_vgg,LPIPS-VGG,bicubic,interpolation,0.3759284854578457,0.3639878866483839,0.3879903627492541,139,2000,0,results/bench_model_means_ci.csv,15.0
+lpips_vgg,LPIPS-VGG,bsrgan,gan,0.3441965052549787,0.333542184295843,0.3555546324351709,139,2000,0,results/bench_model_means_ci.csv,13.0
+lpips_vgg,LPIPS-VGG,bsrnet,regression,0.3976120643264098,0.3838645383126015,0.4114725224486143,139,2000,0,results/bench_model_means_ci.csv,17.0
+lpips_vgg,LPIPS-VGG,edsr,regression,0.2943979759010479,0.2801672001442999,0.3086133384876114,139,2000,0,results/bench_model_means_ci.csv,7.0
+lpips_vgg,LPIPS-VGG,esrgan,gan,0.2365856489046014,0.2258143590079794,0.2475191690550326,139,2000,0,results/bench_model_means_ci.csv,2.0
+lpips_vgg,LPIPS-VGG,hat_l,regression,0.2694188437337498,0.2545984087257291,0.2848614977712896,139,2000,0,results/bench_model_means_ci.csv,3.0
+lpips_vgg,LPIPS-VGG,ldm_sr,diffusion,0.3106985676417247,0.3003944375960947,0.3220556351751518,139,2000,0,results/bench_model_means_ci.csv,8.0
+lpips_vgg,LPIPS-VGG,osediff,diffusion,0.3175542731936887,0.3077653878643144,0.3277555619292765,139,2000,0,results/bench_model_means_ci.csv,10.0
+lpips_vgg,LPIPS-VGG,realesrgan,gan,0.3320579373364826,0.3214578701437806,0.3432238438012574,139,2000,0,results/bench_model_means_ci.csv,12.0
+lpips_vgg,LPIPS-VGG,realesrnet,regression,0.3802083894717608,0.3666823437745622,0.3934191085371397,139,2000,0,results/bench_model_means_ci.csv,16.0
+lpips_vgg,LPIPS-VGG,resshift,diffusion,0.2299366904784449,0.2200562916736272,0.240100069850576,139,2000,0,results/bench_model_means_ci.csv,1.0
+lpips_vgg,LPIPS-VGG,rrdb_psnr,regression,0.2914973765397243,0.277064885243291,0.3059375075073979,139,2000,0,results/bench_model_means_ci.csv,6.0
+lpips_vgg,LPIPS-VGG,sd_x4,diffusion,0.3714103240975373,0.3610253540624817,0.3825031864557334,139,2000,0,results/bench_model_means_ci.csv,14.0
+lpips_vgg,LPIPS-VGG,seesr,diffusion,0.3171670530125391,0.3057276855671792,0.3293845762264171,139,2000,0,results/bench_model_means_ci.csv,9.0
+lpips_vgg,LPIPS-VGG,swin2sr_cls,regression,0.2844648947604268,0.2696854814994249,0.2995025749861014,139,2000,0,results/bench_model_means_ci.csv,5.0
+lpips_vgg,LPIPS-VGG,swinir_cls,regression,0.2836790600483366,0.2691136897360678,0.2984340907255415,139,2000,0,results/bench_model_means_ci.csv,4.0
+lpips_vgg,LPIPS-VGG,swinir_gan,gan,0.3230149805974617,0.3131914440730064,0.3336273529653926,139,2000,0,results/bench_model_means_ci.csv,11.0
+dists,DISTS,bicubic,interpolation,0.2465679148118273,0.2397966659004739,0.2535180535676667,139,2000,0,results/bench_model_means_ci.csv,17.0
+dists,DISTS,bsrgan,gan,0.1825547111120155,0.1768276580482078,0.18858689733332,139,2000,0,results/bench_model_means_ci.csv,14.0
+dists,DISTS,bsrnet,regression,0.241912736309518,0.2347172902427989,0.2491538203127092,139,2000,0,results/bench_model_means_ci.csv,16.0
+dists,DISTS,edsr,regression,0.1800989298511752,0.1729548059457497,0.1878462782866663,139,2000,0,results/bench_model_means_ci.csv,11.0
+dists,DISTS,esrgan,gan,0.1056561572946232,0.1008430212092914,0.1106229367337638,139,2000,0,results/bench_model_means_ci.csv,1.0
+dists,DISTS,hat_l,regression,0.168965924558022,0.1613885138961051,0.176846021081475,139,2000,0,results/bench_model_means_ci.csv,7.0
+dists,DISTS,ldm_sr,diffusion,0.1547795709946172,0.1493263855683717,0.1605155487283528,139,2000,0,results/bench_model_means_ci.csv,3.0
+dists,DISTS,osediff,diffusion,0.1653526982815145,0.1596000774837226,0.1710345752162041,139,2000,0,results/bench_model_means_ci.csv,5.0
+dists,DISTS,realesrgan,gan,0.175289043848463,0.1693077057921629,0.1814112793412997,139,2000,0,results/bench_model_means_ci.csv,8.0
+dists,DISTS,realesrnet,regression,0.2306360362245024,0.2236734129006056,0.2377355454636992,139,2000,0,results/bench_model_means_ci.csv,15.0
+dists,DISTS,resshift,diffusion,0.1095549434209041,0.1047402919732409,0.1146014409635564,139,2000,0,results/bench_model_means_ci.csv,2.0
+dists,DISTS,rrdb_psnr,regression,0.1808008817460039,0.1734881074094086,0.1885303118246064,139,2000,0,results/bench_model_means_ci.csv,13.0
+dists,DISTS,sd_x4,diffusion,0.1804903496941216,0.1742954323403269,0.1871221800931066,139,2000,0,results/bench_model_means_ci.csv,12.0
+dists,DISTS,seesr,diffusion,0.1556115244789946,0.149441037364572,0.1622256886187217,139,2000,0,results/bench_model_means_ci.csv,4.0
+dists,DISTS,swin2sr_cls,regression,0.1772688198432647,0.169726652271456,0.1851469355735847,139,2000,0,results/bench_model_means_ci.csv,9.0
+dists,DISTS,swinir_cls,regression,0.1773531355446191,0.1698281377017927,0.1852558338813644,139,2000,0,results/bench_model_means_ci.csv,10.0
+dists,DISTS,swinir_gan,gan,0.1658616597703892,0.1606138475936093,0.1712690172328365,139,2000,0,results/bench_model_means_ci.csv,6.0
+topiq_fr,TOPIQ-FR,bicubic,interpolation,0.421884089493923,0.410511239291095,0.4335070765329351,139,2000,0,results/bench_model_means_ci.csv,17.0
+topiq_fr,TOPIQ-FR,bsrgan,gan,0.5531315499072452,0.5399275736575075,0.5663680815814639,139,2000,0,results/bench_model_means_ci.csv,13.0
+topiq_fr,TOPIQ-FR,bsrnet,regression,0.5140124209921995,0.4989407566704338,0.5293514353122643,139,2000,0,results/bench_model_means_ci.csv,16.0
+topiq_fr,TOPIQ-FR,edsr,regression,0.6423284049085576,0.6214270085203562,0.6618474379932281,139,2000,0,results/bench_model_means_ci.csv,7.0
+topiq_fr,TOPIQ-FR,esrgan,gan,0.7359174719388536,0.72015977906023,0.7513722855570933,139,2000,0,results/bench_model_means_ci.csv,1.0
+topiq_fr,TOPIQ-FR,hat_l,regression,0.6910902272454269,0.668516891910661,0.7126336883512332,139,2000,0,results/bench_model_means_ci.csv,3.0
+topiq_fr,TOPIQ-FR,ldm_sr,diffusion,0.6118598074364148,0.596328348977317,0.6260266517134879,139,2000,0,results/bench_model_means_ci.csv,8.0
+topiq_fr,TOPIQ-FR,osediff,diffusion,0.5642412673655174,0.5518292709863444,0.5764281758783961,139,2000,0,results/bench_model_means_ci.csv,12.0
+topiq_fr,TOPIQ-FR,realesrgan,gan,0.5665150572070115,0.5535910924239983,0.5797600657712642,139,2000,0,results/bench_model_means_ci.csv,11.0
+topiq_fr,TOPIQ-FR,realesrnet,regression,0.5313367476995042,0.5164341014280593,0.5461135557229571,139,2000,0,results/bench_model_means_ci.csv,14.0
+topiq_fr,TOPIQ-FR,resshift,diffusion,0.7243533447492037,0.7076965575917162,0.7405581022338044,139,2000,0,results/bench_model_means_ci.csv,2.0
+topiq_fr,TOPIQ-FR,rrdb_psnr,regression,0.6530505052144578,0.6318738381103646,0.6727718578128934,139,2000,0,results/bench_model_means_ci.csv,6.0
+topiq_fr,TOPIQ-FR,sd_x4,diffusion,0.5236908289597189,0.5109123991976539,0.5360196114819256,139,2000,0,results/bench_model_means_ci.csv,15.0
+topiq_fr,TOPIQ-FR,seesr,diffusion,0.6032304956758623,0.5883930296670619,0.618001723096525,139,2000,0,results/bench_model_means_ci.csv,9.0
+topiq_fr,TOPIQ-FR,swin2sr_cls,regression,0.6638192916087967,0.6423911683261394,0.6837270418624226,139,2000,0,results/bench_model_means_ci.csv,5.0
+topiq_fr,TOPIQ-FR,swinir_cls,regression,0.6654293980958651,0.6437997820566027,0.6856784025810176,139,2000,0,results/bench_model_means_ci.csv,4.0
+topiq_fr,TOPIQ-FR,swinir_gan,gan,0.5746248557413225,0.5611423996069449,0.5878093109392433,139,2000,0,results/bench_model_means_ci.csv,10.0
+pieapp,PieAPP,bicubic,interpolation,3.6348443708831457,3.460483324399098,3.824233742304843,139,2000,0,results/bench_model_means_ci.csv,17.0
+pieapp,PieAPP,bsrgan,gan,1.2933271825849582,1.1928649593466265,1.4058826620737424,139,2000,0,results/bench_model_means_ci.csv,12.0
+pieapp,PieAPP,bsrnet,regression,1.877018308039192,1.7644211483301877,1.995592072177276,139,2000,0,results/bench_model_means_ci.csv,16.0
+pieapp,PieAPP,edsr,regression,1.2990060407909558,1.2175229719538485,1.3870621799725853,139,2000,0,results/bench_model_means_ci.csv,13.0
+pieapp,PieAPP,esrgan,gan,0.8721114555708795,0.8229555382038192,0.9328818666473996,139,2000,0,results/bench_model_means_ci.csv,1.0
+pieapp,PieAPP,hat_l,regression,1.1139725669682454,1.0416205264949543,1.1896565431152746,139,2000,0,results/bench_model_means_ci.csv,4.0
+pieapp,PieAPP,ldm_sr,diffusion,1.2576344484905544,1.1811847567183078,1.343496001040121,139,2000,0,results/bench_model_means_ci.csv,9.0
+pieapp,PieAPP,osediff,diffusion,1.1468702181637715,1.0581605409787929,1.240054605057021,139,2000,0,results/bench_model_means_ci.csv,6.0
+pieapp,PieAPP,realesrgan,gan,1.1415624887072782,1.0490346429829331,1.2412359238300712,139,2000,0,results/bench_model_means_ci.csv,5.0
+pieapp,PieAPP,realesrnet,regression,1.7014721707045604,1.5956047647558955,1.8139453408100616,139,2000,0,results/bench_model_means_ci.csv,15.0
+pieapp,PieAPP,resshift,diffusion,1.0792705161537195,1.0240393701431565,1.1392139576482687,139,2000,0,results/bench_model_means_ci.csv,2.0
+pieapp,PieAPP,rrdb_psnr,regression,1.2596100459424713,1.17997001547822,1.34354494753823,139,2000,0,results/bench_model_means_ci.csv,10.0
+pieapp,PieAPP,sd_x4,diffusion,1.5657944702844826,1.4751606679005589,1.674837127756729,139,2000,0,results/bench_model_means_ci.csv,14.0
+pieapp,PieAPP,seesr,diffusion,1.2635651104313006,1.1779548187746849,1.3540623752386878,139,2000,0,results/bench_model_means_ci.csv,11.0
+pieapp,PieAPP,swin2sr_cls,regression,1.2090701992563206,1.133256369598692,1.2879611697610762,139,2000,0,results/bench_model_means_ci.csv,8.0
+pieapp,PieAPP,swinir_cls,regression,1.1989389074792107,1.1215452687131415,1.281820591844672,139,2000,0,results/bench_model_means_ci.csv,7.0
+pieapp,PieAPP,swinir_gan,gan,1.1023725680738905,1.018451015608345,1.1959919335065985,139,2000,0,results/bench_model_means_ci.csv,3.0
+niqe,NIQE,bicubic,interpolation,7.886898149835376,7.802848024653019,7.977451242858641,139,2000,0,results/bench_model_means_ci.csv,17.0
+niqe,NIQE,bsrgan,gan,4.808656137869637,4.573205303261244,5.043720860917067,139,2000,0,results/bench_model_means_ci.csv,5.0
+niqe,NIQE,bsrnet,regression,7.082384565846633,6.906430866878589,7.2705667769454845,139,2000,0,results/bench_model_means_ci.csv,15.0
+niqe,NIQE,edsr,regression,6.281496735414495,6.0721627756364445,6.5026882629288005,139,2000,0,results/bench_model_means_ci.csv,12.0
+niqe,NIQE,esrgan,gan,4.082845658164726,3.8664136246245753,4.310602082045471,139,2000,0,results/bench_model_means_ci.csv,1.0
+niqe,NIQE,hat_l,regression,6.254706024670245,6.0227556662078685,6.483901146491178,139,2000,0,results/bench_model_means_ci.csv,11.0
+niqe,NIQE,ldm_sr,diffusion,5.097876933154449,4.874587343304584,5.323144041614176,139,2000,0,results/bench_model_means_ci.csv,8.0
+niqe,NIQE,osediff,diffusion,4.760356417812901,4.463189460689593,5.064118033149756,139,2000,0,results/bench_model_means_ci.csv,4.0
+niqe,NIQE,realesrgan,gan,4.701834385923714,4.426716383949255,4.968840211313095,139,2000,0,results/bench_model_means_ci.csv,3.0
+niqe,NIQE,realesrnet,regression,7.160366046892223,6.960007512941252,7.396847129922765,139,2000,0,results/bench_model_means_ci.csv,16.0
+niqe,NIQE,resshift,diffusion,6.582689437673009,6.329851109433053,6.845392261065573,139,2000,0,results/bench_model_means_ci.csv,14.0
+niqe,NIQE,rrdb_psnr,regression,6.304026617708861,6.100390090060546,6.515162344226446,139,2000,0,results/bench_model_means_ci.csv,13.0
+niqe,NIQE,sd_x4,diffusion,4.969866478343853,4.733484056018941,5.218233845918009,139,2000,0,results/bench_model_means_ci.csv,7.0
+niqe,NIQE,seesr,diffusion,4.576952815609734,4.302807211671899,4.854295508976214,139,2000,0,results/bench_model_means_ci.csv,2.0
+niqe,NIQE,swin2sr_cls,regression,6.198136413559992,5.9878245258135365,6.414297688362215,139,2000,0,results/bench_model_means_ci.csv,9.0
+niqe,NIQE,swinir_cls,regression,6.243668626506471,6.024403427416035,6.469472750771788,139,2000,0,results/bench_model_means_ci.csv,10.0
+niqe,NIQE,swinir_gan,gan,4.824053571978569,4.581056903443372,5.075023483752935,139,2000,0,results/bench_model_means_ci.csv,6.0
+brisque,BRISQUE,bicubic,interpolation,57.4603967460797,56.31833672283364,58.61214580398669,139,2000,0,results/bench_model_means_ci.csv,17.0
+brisque,BRISQUE,bsrgan,gan,16.29154649912882,13.931389546565873,18.692763151539317,139,2000,0,results/bench_model_means_ci.csv,2.0
+brisque,BRISQUE,bsrnet,regression,45.26491453321717,42.84049800625807,47.65941555105525,139,2000,0,results/bench_model_means_ci.csv,16.0
+brisque,BRISQUE,edsr,regression,42.8270535915018,40.221353127458976,45.33534038735809,139,2000,0,results/bench_model_means_ci.csv,13.0
+brisque,BRISQUE,esrgan,gan,18.08938049755508,15.641908406868255,20.802386298968635,139,2000,0,results/bench_model_means_ci.csv,3.0
+brisque,BRISQUE,hat_l,regression,42.48635622751799,39.91193813625857,45.14918267778356,139,2000,0,results/bench_model_means_ci.csv,10.0
+brisque,BRISQUE,ldm_sr,diffusion,24.593265890217516,22.36635515501173,26.98717601419353,139,2000,0,results/bench_model_means_ci.csv,8.0
+brisque,BRISQUE,osediff,diffusion,15.092466724862298,12.70157061240656,17.78311221994084,139,2000,0,results/bench_model_means_ci.csv,1.0
+brisque,BRISQUE,realesrgan,gan,21.716752525713805,19.30028700794248,24.36199292519109,139,2000,0,results/bench_model_means_ci.csv,5.0
+brisque,BRISQUE,realesrnet,regression,44.48363269833352,41.82421614832158,47.25044953051231,139,2000,0,results/bench_model_means_ci.csv,15.0
+brisque,BRISQUE,resshift,diffusion,27.696789199499776,25.619013422684706,30.086376750040397,139,2000,0,results/bench_model_means_ci.csv,9.0
+brisque,BRISQUE,rrdb_psnr,regression,43.30910442544402,40.72784452369745,45.89376113123173,139,2000,0,results/bench_model_means_ci.csv,14.0
+brisque,BRISQUE,sd_x4,diffusion,23.876255941047944,22.026570785302912,25.86250613095949,139,2000,0,results/bench_model_means_ci.csv,7.0
+brisque,BRISQUE,seesr,diffusion,18.14526323277316,15.544050027312135,20.760041792615716,139,2000,0,results/bench_model_means_ci.csv,4.0
+brisque,BRISQUE,swin2sr_cls,regression,42.76916372175697,40.21345321325947,45.38638281513461,139,2000,0,results/bench_model_means_ci.csv,12.0
+brisque,BRISQUE,swinir_cls,regression,42.53947591438568,39.989414802386605,45.18543332326326,139,2000,0,results/bench_model_means_ci.csv,11.0
+brisque,BRISQUE,swinir_gan,gan,23.393322622175692,20.86842187016988,26.193612358038376,139,2000,0,results/bench_model_means_ci.csv,6.0
+musiq,MUSIQ,bicubic,interpolation,32.61762023486679,31.03869506986879,34.22368009313405,139,2000,0,results/bench_model_means_ci.csv,17.0
+musiq,MUSIQ,bsrgan,gan,67.71826575299819,66.61545078428529,68.74859069988882,139,2000,0,results/bench_model_means_ci.csv,3.0
+musiq,MUSIQ,bsrnet,regression,57.735319851113736,56.02187596808235,59.32913939626955,139,2000,0,results/bench_model_means_ci.csv,15.0
+musiq,MUSIQ,edsr,regression,61.00187556863689,59.515251130165815,62.44770058213378,139,2000,0,results/bench_model_means_ci.csv,13.0
+musiq,MUSIQ,esrgan,gan,66.97303714340539,65.84916925430298,68.06073436119573,139,2000,0,results/bench_model_means_ci.csv,4.0
+musiq,MUSIQ,hat_l,regression,63.238541033628174,61.83746379193642,64.6196724994577,139,2000,0,results/bench_model_means_ci.csv,9.0
+musiq,MUSIQ,ldm_sr,diffusion,66.00950353608715,64.72349004333824,67.20317933199216,139,2000,0,results/bench_model_means_ci.csv,5.0
+musiq,MUSIQ,osediff,diffusion,70.23230628143969,69.47629557822249,70.91296827330005,139,2000,0,results/bench_model_means_ci.csv,2.0
+musiq,MUSIQ,realesrgan,gan,64.9434573770427,63.35836389047636,66.40762520385303,139,2000,0,results/bench_model_means_ci.csv,7.0
+musiq,MUSIQ,realesrnet,regression,56.62157243961911,54.92110105246949,58.254366936443525,139,2000,0,results/bench_model_means_ci.csv,16.0
+musiq,MUSIQ,resshift,diffusion,65.08661305818626,63.90896432931475,66.19286078652031,139,2000,0,results/bench_model_means_ci.csv,6.0
+musiq,MUSIQ,rrdb_psnr,regression,61.79018522852616,60.39668109605638,63.127060141666334,139,2000,0,results/bench_model_means_ci.csv,12.0
+musiq,MUSIQ,sd_x4,diffusion,57.82797055964847,56.08732935850569,59.47917427261956,139,2000,0,results/bench_model_means_ci.csv,14.0
+musiq,MUSIQ,seesr,diffusion,70.40176803259541,69.38433137523185,71.28555470336255,139,2000,0,results/bench_model_means_ci.csv,1.0
+musiq,MUSIQ,swin2sr_cls,regression,62.198084275499525,60.79482924166343,63.558968087752085,139,2000,0,results/bench_model_means_ci.csv,11.0
+musiq,MUSIQ,swinir_cls,regression,62.563277237706906,61.171356875604864,63.89822383098465,139,2000,0,results/bench_model_means_ci.csv,10.0
+musiq,MUSIQ,swinir_gan,gan,64.66518448754181,63.2908013563362,65.96656330849628,139,2000,0,results/bench_model_means_ci.csv,8.0
+maniqa,MANIQA,bicubic,interpolation,0.2514455181767615,0.2387547532270709,0.2646361494544063,139,2000,0,results/bench_model_means_ci.csv,17.0
+maniqa,MANIQA,bsrgan,gan,0.4264669159976698,0.4100418675610487,0.4419780584816024,139,2000,0,results/bench_model_means_ci.csv,6.0
+maniqa,MANIQA,bsrnet,regression,0.3585759120450603,0.3433639730132526,0.3736079156345172,139,2000,0,results/bench_model_means_ci.csv,14.0
+maniqa,MANIQA,edsr,regression,0.3868027024989505,0.3709912696491471,0.403350614890349,139,2000,0,results/bench_model_means_ci.csv,13.0
+maniqa,MANIQA,esrgan,gan,0.4548681606706097,0.4365631027160574,0.4739552636557131,139,2000,0,results/bench_model_means_ci.csv,3.0
+maniqa,MANIQA,hat_l,regression,0.4217246644359698,0.4050417256521449,0.4393956618906139,139,2000,0,results/bench_model_means_ci.csv,7.0
+maniqa,MANIQA,ldm_sr,diffusion,0.4286886542606696,0.4128766994708948,0.444576042241973,139,2000,0,results/bench_model_means_ci.csv,5.0
+maniqa,MANIQA,osediff,diffusion,0.4916374844184025,0.4783127795931675,0.5053821291479704,139,2000,0,results/bench_model_means_ci.csv,2.0
+maniqa,MANIQA,realesrgan,gan,0.4082504980426898,0.389450918875045,0.4276429821824213,139,2000,0,results/bench_model_means_ci.csv,9.0
+maniqa,MANIQA,realesrnet,regression,0.3480874489751651,0.3330671596870148,0.3634203405930198,139,2000,0,results/bench_model_means_ci.csv,15.0
+maniqa,MANIQA,resshift,diffusion,0.4489342216536295,0.4281193242951048,0.4707563496750893,139,2000,0,results/bench_model_means_ci.csv,4.0
+maniqa,MANIQA,rrdb_psnr,regression,0.3985138971814149,0.3825518682143456,0.4150874224873326,139,2000,0,results/bench_model_means_ci.csv,12.0
+maniqa,MANIQA,sd_x4,diffusion,0.2994073640635545,0.2835488518659803,0.3150933084888853,139,2000,0,results/bench_model_means_ci.csv,16.0
+maniqa,MANIQA,seesr,diffusion,0.5496518528289932,0.5330350812872966,0.5666959856268313,139,2000,0,results/bench_model_means_ci.csv,1.0
+maniqa,MANIQA,swin2sr_cls,regression,0.4011411694742793,0.3853505802856718,0.4178819572673641,139,2000,0,results/bench_model_means_ci.csv,11.0
+maniqa,MANIQA,swinir_cls,regression,0.4060898942055462,0.3902355020021578,0.4228191799959904,139,2000,0,results/bench_model_means_ci.csv,10.0
+maniqa,MANIQA,swinir_gan,gan,0.4128257059793678,0.3927298519706769,0.4330642026587784,139,2000,0,results/bench_model_means_ci.csv,8.0
+clipiqa,CLIP-IQA,bicubic,interpolation,0.4827783264273362,0.4646291172600907,0.4996421164799508,139,2000,0,results/bench_model_means_ci.csv,15.0
+clipiqa,CLIP-IQA,bsrgan,gan,0.6302971468983795,0.6105489210687952,0.6489231993772572,139,2000,0,results/bench_model_means_ci.csv,6.0
+clipiqa,CLIP-IQA,bsrnet,regression,0.3974454951800888,0.3765283099020556,0.4177969255625344,139,2000,0,results/bench_model_means_ci.csv,17.0
+clipiqa,CLIP-IQA,edsr,regression,0.503351598334827,0.4819402324879984,0.5238460698868517,139,2000,0,results/bench_model_means_ci.csv,12.0
+clipiqa,CLIP-IQA,esrgan,gan,0.6888513342082072,0.6694483168959189,0.7077830203413534,139,2000,0,results/bench_model_means_ci.csv,4.0
+clipiqa,CLIP-IQA,hat_l,regression,0.5164161845505666,0.4943918440946572,0.5371772584619282,139,2000,0,results/bench_model_means_ci.csv,10.0
+clipiqa,CLIP-IQA,ldm_sr,diffusion,0.6524644942163563,0.6317534544485078,0.6722333407337716,139,2000,0,results/bench_model_means_ci.csv,5.0
+clipiqa,CLIP-IQA,osediff,diffusion,0.7151915799799583,0.697075695694565,0.7333374385407073,139,2000,0,results/bench_model_means_ci.csv,2.0
+clipiqa,CLIP-IQA,realesrgan,gan,0.5725983607468845,0.5498716581720028,0.5928049388281305,139,2000,0,results/bench_model_means_ci.csv,9.0
+clipiqa,CLIP-IQA,realesrnet,regression,0.4254620517972562,0.4057017804371367,0.4448245644542596,139,2000,0,results/bench_model_means_ci.csv,16.0
+clipiqa,CLIP-IQA,resshift,diffusion,0.7004965884651212,0.6795819110953979,0.7206904703228594,139,2000,0,results/bench_model_means_ci.csv,3.0
+clipiqa,CLIP-IQA,rrdb_psnr,regression,0.4970982365256591,0.4760832992549852,0.5178255923360371,139,2000,0,results/bench_model_means_ci.csv,14.0
+clipiqa,CLIP-IQA,sd_x4,diffusion,0.589060400351346,0.5624206940636789,0.6142227046808107,139,2000,0,results/bench_model_means_ci.csv,8.0
+clipiqa,CLIP-IQA,seesr,diffusion,0.7155897280723928,0.698657021146241,0.7317823447019076,139,2000,0,results/bench_model_means_ci.csv,1.0
+clipiqa,CLIP-IQA,swin2sr_cls,regression,0.4999719926779218,0.4787457993508672,0.5203258352957183,139,2000,0,results/bench_model_means_ci.csv,13.0
+clipiqa,CLIP-IQA,swinir_cls,regression,0.5086685495196487,0.4873622641208575,0.5291466668730589,139,2000,0,results/bench_model_means_ci.csv,11.0
+clipiqa,CLIP-IQA,swinir_gan,gan,0.60706627368927,0.5829546782556626,0.6296706055458501,139,2000,0,results/bench_model_means_ci.csv,7.0
+clipiqa_plus,CLIP-IQA+,bicubic,interpolation,0.512759747050649,0.4986194583634249,0.5265763379740629,139,2000,0,results/bench_model_means_ci.csv,16.0
+clipiqa_plus,CLIP-IQA+,bsrgan,gan,0.6646183107396681,0.6502979332701765,0.6780802752742235,139,2000,0,results/bench_model_means_ci.csv,4.0
+clipiqa_plus,CLIP-IQA+,bsrnet,regression,0.5040016609558956,0.4897541512098672,0.5181629581041902,139,2000,0,results/bench_model_means_ci.csv,17.0
+clipiqa_plus,CLIP-IQA+,edsr,regression,0.5743883515862253,0.5585158638763341,0.5891280297002346,139,2000,0,results/bench_model_means_ci.csv,12.0
+clipiqa_plus,CLIP-IQA+,esrgan,gan,0.6845826811070065,0.6693474397760072,0.6985887513743888,139,2000,0,results/bench_model_means_ci.csv,3.0
+clipiqa_plus,CLIP-IQA+,hat_l,regression,0.5915011742132174,0.5760663029905275,0.606789558043154,139,2000,0,results/bench_model_means_ci.csv,10.0
+clipiqa_plus,CLIP-IQA+,ldm_sr,diffusion,0.636641295479356,0.6210352333329565,0.6515010849499016,139,2000,0,results/bench_model_means_ci.csv,8.0
+clipiqa_plus,CLIP-IQA+,osediff,diffusion,0.7377037521746519,0.7268165733316819,0.747952497434273,139,2000,0,results/bench_model_means_ci.csv,2.0
+clipiqa_plus,CLIP-IQA+,realesrgan,gan,0.6600979416490459,0.6442536323726606,0.674943190748743,139,2000,0,results/bench_model_means_ci.csv,5.0
+clipiqa_plus,CLIP-IQA+,realesrnet,regression,0.5274669877487979,0.5140529947207986,0.5404301527699977,139,2000,0,results/bench_model_means_ci.csv,15.0
+clipiqa_plus,CLIP-IQA+,resshift,diffusion,0.6446883232473469,0.6287638293485419,0.6602480447442411,139,2000,0,results/bench_model_means_ci.csv,7.0
+clipiqa_plus,CLIP-IQA+,rrdb_psnr,regression,0.5729564160322972,0.5581966678283626,0.5871587255607835,139,2000,0,results/bench_model_means_ci.csv,13.0
+clipiqa_plus,CLIP-IQA+,sd_x4,diffusion,0.6123530665318743,0.5942032547037808,0.6301900315949386,139,2000,0,results/bench_model_means_ci.csv,9.0
+clipiqa_plus,CLIP-IQA+,seesr,diffusion,0.7385642211214244,0.7260167827816318,0.7507506943220715,139,2000,0,results/bench_model_means_ci.csv,1.0
+clipiqa_plus,CLIP-IQA+,swin2sr_cls,regression,0.5701963181118314,0.5550230370526262,0.5848216119751656,139,2000,0,results/bench_model_means_ci.csv,14.0
+clipiqa_plus,CLIP-IQA+,swinir_cls,regression,0.5801272409425365,0.5646179620632166,0.5949945243624903,139,2000,0,results/bench_model_means_ci.csv,11.0
+clipiqa_plus,CLIP-IQA+,swinir_gan,gan,0.6528001811435754,0.6348086702737877,0.6691189436282186,139,2000,0,results/bench_model_means_ci.csv,6.0
+topiq_nr,TOPIQ-NR,bicubic,interpolation,0.2748491467653418,0.2630597847989566,0.2867231272107405,139,2000,0,results/bench_model_means_ci.csv,17.0
+topiq_nr,TOPIQ-NR,bsrgan,gan,0.6173219567151378,0.605592954818079,0.6284937779090816,139,2000,0,results/bench_model_means_ci.csv,3.0
+topiq_nr,TOPIQ-NR,bsrnet,regression,0.4415200296923411,0.4247094695248621,0.4578125392200706,139,2000,0,results/bench_model_means_ci.csv,14.0
+topiq_nr,TOPIQ-NR,edsr,regression,0.5070644451988687,0.489291402606441,0.5241737351625514,139,2000,0,results/bench_model_means_ci.csv,13.0
+topiq_nr,TOPIQ-NR,esrgan,gan,0.5977245206884343,0.5807451545120142,0.6142845772796398,139,2000,0,results/bench_model_means_ci.csv,5.0
+topiq_nr,TOPIQ-NR,hat_l,regression,0.5445230459566597,0.5262998478500535,0.5627498635874806,139,2000,0,results/bench_model_means_ci.csv,9.0
+topiq_nr,TOPIQ-NR,ldm_sr,diffusion,0.6044749083707659,0.5883090617845385,0.6200622247277403,139,2000,0,results/bench_model_means_ci.csv,4.0
+topiq_nr,TOPIQ-NR,osediff,diffusion,0.6485654089948256,0.6372458124975506,0.6596956540890735,139,2000,0,results/bench_model_means_ci.csv,2.0
+topiq_nr,TOPIQ-NR,realesrgan,gan,0.5639133339734386,0.5465854258256422,0.5812083736008449,139,2000,0,results/bench_model_means_ci.csv,6.0
+topiq_nr,TOPIQ-NR,realesrnet,regression,0.4223187282788668,0.4070006653237685,0.4374825393928469,139,2000,0,results/bench_model_means_ci.csv,16.0
+topiq_nr,TOPIQ-NR,resshift,diffusion,0.5588892702576068,0.5396537628266023,0.5782529815441841,139,2000,0,results/bench_model_means_ci.csv,8.0
+topiq_nr,TOPIQ-NR,rrdb_psnr,regression,0.5170909620875077,0.4991206618843319,0.5341869992639522,139,2000,0,results/bench_model_means_ci.csv,12.0
+topiq_nr,TOPIQ-NR,sd_x4,diffusion,0.4373798246006314,0.4229410855300564,0.4520063153541774,139,2000,0,results/bench_model_means_ci.csv,15.0
+topiq_nr,TOPIQ-NR,seesr,diffusion,0.702865185497476,0.690496256432945,0.714949931290081,139,2000,0,results/bench_model_means_ci.csv,1.0
+topiq_nr,TOPIQ-NR,swin2sr_cls,regression,0.5213451769283349,0.5040113456600861,0.5384548140301121,139,2000,0,results/bench_model_means_ci.csv,11.0
+topiq_nr,TOPIQ-NR,swinir_cls,regression,0.5276264023008964,0.5102427499274985,0.5443773932915797,139,2000,0,results/bench_model_means_ci.csv,10.0
+topiq_nr,TOPIQ-NR,swinir_gan,gan,0.5588915530297396,0.5406116481682809,0.5772952359625332,139,2000,0,results/bench_model_means_ci.csv,7.0
+liqe,LIQE,bicubic,interpolation,1.3080366198107494,1.2370456706062494,1.3936467245113937,139,2000,0,results/bench_model_means_ci.csv,17.0
+liqe,LIQE,bsrgan,gan,4.235720071861212,4.08875836549903,4.365553913570994,139,2000,0,results/bench_model_means_ci.csv,3.0
+liqe,LIQE,bsrnet,regression,3.0632158595023395,2.911042897778449,3.2168430071940524,139,2000,0,results/bench_model_means_ci.csv,14.0
+liqe,LIQE,edsr,regression,3.3705355503576264,3.198976953059649,3.5428782019898186,139,2000,0,results/bench_model_means_ci.csv,13.0
+liqe,LIQE,esrgan,gan,4.116464355009065,3.973355635100132,4.255305327614434,139,2000,0,results/bench_model_means_ci.csv,4.0
+liqe,LIQE,hat_l,regression,3.5492988044409444,3.3754205388988523,3.7137511987694736,139,2000,0,results/bench_model_means_ci.csv,9.0
+liqe,LIQE,ldm_sr,diffusion,3.855508774304561,3.7012225844234017,4.003081652672171,139,2000,0,results/bench_model_means_ci.csv,8.0
+liqe,LIQE,osediff,diffusion,4.581573868826997,4.475838179725537,4.6777128026211,139,2000,0,results/bench_model_means_ci.csv,1.0
+liqe,LIQE,realesrgan,gan,4.01589047908783,3.8527568901399913,4.181888619494095,139,2000,0,results/bench_model_means_ci.csv,5.0
+liqe,LIQE,realesrnet,regression,2.9891397292665443,2.829387895387711,3.1479435665144337,139,2000,0,results/bench_model_means_ci.csv,16.0
+liqe,LIQE,resshift,diffusion,3.919103985210117,3.7622245023147673,4.0717905250170245,139,2000,0,results/bench_model_means_ci.csv,6.0
+liqe,LIQE,rrdb_psnr,regression,3.4252969240970748,3.2522007255031053,3.5909256141177184,139,2000,0,results/bench_model_means_ci.csv,12.0
+liqe,LIQE,sd_x4,diffusion,3.0123077725334992,2.8308731975100883,3.192334121315599,139,2000,0,results/bench_model_means_ci.csv,15.0
+liqe,LIQE,seesr,diffusion,4.476656273972217,4.35488030996254,4.582559729437176,139,2000,0,results/bench_model_means_ci.csv,2.0
+liqe,LIQE,swin2sr_cls,regression,3.455277183930651,3.2831855210468923,3.623480741883353,139,2000,0,results/bench_model_means_ci.csv,11.0
+liqe,LIQE,swinir_cls,regression,3.486547198226984,3.313910045297884,3.653089511094333,139,2000,0,results/bench_model_means_ci.csv,10.0
+liqe,LIQE,swinir_gan,gan,3.8804076395446447,3.709202130235356,4.040163816994043,139,2000,0,results/bench_model_means_ci.csv,7.0
+arniqa,ARNIQA,bicubic,interpolation,0.3573097164253537,0.3477445500360118,0.3667738793886823,139,2000,0,results/bench_model_means_ci.csv,17.0
+arniqa,ARNIQA,bsrgan,gan,0.7168374438937619,0.7078367632606047,0.7250101596545829,139,2000,0,results/bench_model_means_ci.csv,3.0
+arniqa,ARNIQA,bsrnet,regression,0.679465621066608,0.6678979672009139,0.6908844298167195,139,2000,0,results/bench_model_means_ci.csv,14.0
+arniqa,ARNIQA,edsr,regression,0.6858219150587809,0.6736419043631005,0.697152855241899,139,2000,0,results/bench_model_means_ci.csv,13.0
+arniqa,ARNIQA,esrgan,gan,0.712953036637615,0.703183665164083,0.7218922161798683,139,2000,0,results/bench_model_means_ci.csv,4.0
+arniqa,ARNIQA,hat_l,regression,0.6919237377403451,0.6797679629042852,0.7033468204650948,139,2000,0,results/bench_model_means_ci.csv,9.0
+arniqa,ARNIQA,ldm_sr,diffusion,0.7047388785176998,0.6951671168744135,0.7136175194339786,139,2000,0,results/bench_model_means_ci.csv,6.0
+arniqa,ARNIQA,osediff,diffusion,0.7353610988143536,0.7268248129448445,0.743217638370802,139,2000,0,results/bench_model_means_ci.csv,2.0
+arniqa,ARNIQA,realesrgan,gan,0.7083352889946039,0.6992132592008269,0.7168259397256288,139,2000,0,results/bench_model_means_ci.csv,5.0
+arniqa,ARNIQA,realesrnet,regression,0.6527907492445527,0.6414253791298369,0.663957923045047,139,2000,0,results/bench_model_means_ci.csv,15.0
+arniqa,ARNIQA,resshift,diffusion,0.6879034719878822,0.6779300361764516,0.6974587122099005,139,2000,0,results/bench_model_means_ci.csv,12.0
+arniqa,ARNIQA,rrdb_psnr,regression,0.689978013150126,0.6782049683518976,0.7010033000716203,139,2000,0,results/bench_model_means_ci.csv,11.0
+arniqa,ARNIQA,sd_x4,diffusion,0.6331214741837207,0.6209216721945529,0.6454271592253403,139,2000,0,results/bench_model_means_ci.csv,16.0
+arniqa,ARNIQA,seesr,diffusion,0.7381826137467254,0.7296053502199461,0.7460756470402368,139,2000,0,results/bench_model_means_ci.csv,1.0
+arniqa,ARNIQA,swin2sr_cls,regression,0.6907999221798328,0.6787581698553596,0.7011562545844119,139,2000,0,results/bench_model_means_ci.csv,10.0
+arniqa,ARNIQA,swinir_cls,regression,0.6944596780289849,0.6827692453595374,0.7051541221817191,139,2000,0,results/bench_model_means_ci.csv,8.0
+arniqa,ARNIQA,swinir_gan,gan,0.6976221847019607,0.6885534068663344,0.7057693445210834,139,2000,0,results/bench_model_means_ci.csv,7.0
+qualiclip,QualiCLIP,bicubic,interpolation,0.4206454718498875,0.4040078652553636,0.4363654722734321,139,2000,0,results/bench_model_means_ci.csv,15.0
+qualiclip,QualiCLIP,bsrgan,gan,0.7312334820949774,0.7180377282684656,0.7429291179604668,139,2000,0,results/bench_model_means_ci.csv,5.0
+qualiclip,QualiCLIP,bsrnet,regression,0.3549059244582979,0.3401325564349083,0.3692417773706235,139,2000,0,results/bench_model_means_ci.csv,17.0
+qualiclip,QualiCLIP,edsr,regression,0.5777441589094752,0.5594481559751703,0.5947945527303562,139,2000,0,results/bench_model_means_ci.csv,11.0
+qualiclip,QualiCLIP,esrgan,gan,0.7500633625246638,0.7360689007067422,0.7624945569649446,139,2000,0,results/bench_model_means_ci.csv,3.0
+qualiclip,QualiCLIP,hat_l,regression,0.5788744482205068,0.5610608585500461,0.5960492205223162,139,2000,0,results/bench_model_means_ci.csv,10.0
+qualiclip,QualiCLIP,ldm_sr,diffusion,0.7016760567538172,0.6846058481728001,0.717128596712145,139,2000,0,results/bench_model_means_ci.csv,7.0
+qualiclip,QualiCLIP,osediff,diffusion,0.7907630406695304,0.7791836826278152,0.8017041970928797,139,2000,0,results/bench_model_means_ci.csv,1.0
+qualiclip,QualiCLIP,realesrgan,gan,0.7485686523451222,0.7347127746120632,0.7608198592023884,139,2000,0,results/bench_model_means_ci.csv,4.0
+qualiclip,QualiCLIP,realesrnet,regression,0.4033593198807119,0.3884425250665961,0.4175091366839709,139,2000,0,results/bench_model_means_ci.csv,16.0
+qualiclip,QualiCLIP,resshift,diffusion,0.6931386585715863,0.6743538641243529,0.7102573098306605,139,2000,0,results/bench_model_means_ci.csv,9.0
+qualiclip,QualiCLIP,rrdb_psnr,regression,0.5473332863917454,0.5294609683398291,0.5646252784690411,139,2000,0,results/bench_model_means_ci.csv,14.0
+qualiclip,QualiCLIP,sd_x4,diffusion,0.6961459433860916,0.6773510883609167,0.7135234020543184,139,2000,0,results/bench_model_means_ci.csv,8.0
+qualiclip,QualiCLIP,seesr,diffusion,0.7865710871682751,0.7764154430773619,0.795995709417964,139,2000,0,results/bench_model_means_ci.csv,2.0
+qualiclip,QualiCLIP,swin2sr_cls,regression,0.5585535254409845,0.5407326241030539,0.5754270614479943,139,2000,0,results/bench_model_means_ci.csv,13.0
+qualiclip,QualiCLIP,swinir_cls,regression,0.5715076473119448,0.5535308993870406,0.5883876474802013,139,2000,0,results/bench_model_means_ci.csv,12.0
+qualiclip,QualiCLIP,swinir_gan,gan,0.7240104803936087,0.7093320783897699,0.7367562848779795,139,2000,0,results/bench_model_means_ci.csv,6.0
+dino_sim_hr,DINO-sim,bicubic,interpolation,0.9070603607369842,0.8982553362095956,0.9154667378329544,139,2000,0,results/bench_model_means_ci.csv,3.0
+dino_sim_hr,DINO-sim,bsrgan,gan,0.7758507366231877,0.752310058528142,0.7967337886903355,139,2000,0,results/bench_model_means_ci.csv,16.0
+dino_sim_hr,DINO-sim,bsrnet,regression,0.7252371008876416,0.7039709760934758,0.7467753573448109,139,2000,0,results/bench_model_means_ci.csv,17.0
+dino_sim_hr,DINO-sim,edsr,regression,0.8650154336322126,0.8486431242536298,0.8804070269889969,139,2000,0,results/bench_model_means_ci.csv,9.0
+dino_sim_hr,DINO-sim,esrgan,gan,0.9225910305976868,0.9112264967972424,0.9326877017565768,139,2000,0,results/bench_model_means_ci.csv,2.0
+dino_sim_hr,DINO-sim,hat_l,regression,0.8780884219588135,0.8617953279678771,0.8933303695681284,139,2000,0,results/bench_model_means_ci.csv,5.0
+dino_sim_hr,DINO-sim,ldm_sr,diffusion,0.8486535266148958,0.8308014235800977,0.8645295655984673,139,2000,0,results/bench_model_means_ci.csv,11.0
+dino_sim_hr,DINO-sim,osediff,diffusion,0.8725573231848024,0.8589420697671903,0.8855462097113939,139,2000,0,results/bench_model_means_ci.csv,6.0
+dino_sim_hr,DINO-sim,realesrgan,gan,0.8118190520958934,0.7911510881867341,0.8316678711353875,139,2000,0,results/bench_model_means_ci.csv,13.0
+dino_sim_hr,DINO-sim,realesrnet,regression,0.778384688303625,0.760570219271689,0.7966471713331106,139,2000,0,results/bench_model_means_ci.csv,15.0
+dino_sim_hr,DINO-sim,resshift,diffusion,0.9335397413308671,0.926072233711644,0.9406358872278988,139,2000,0,results/bench_model_means_ci.csv,1.0
+dino_sim_hr,DINO-sim,rrdb_psnr,regression,0.8645200191213073,0.8478300065552588,0.8803422333310834,139,2000,0,results/bench_model_means_ci.csv,10.0
+dino_sim_hr,DINO-sim,sd_x4,diffusion,0.8084654456419911,0.7845454183574632,0.8306474055746477,139,2000,0,results/bench_model_means_ci.csv,14.0
+dino_sim_hr,DINO-sim,seesr,diffusion,0.8850630294504783,0.872101268783319,0.8971301078367576,139,2000,0,results/bench_model_means_ci.csv,4.0
+dino_sim_hr,DINO-sim,swin2sr_cls,regression,0.8673169846586186,0.8495006509232436,0.8836265117090811,139,2000,0,results/bench_model_means_ci.csv,8.0
+dino_sim_hr,DINO-sim,swinir_cls,regression,0.8676097080004301,0.8504556486610886,0.8838910420807146,139,2000,0,results/bench_model_means_ci.csv,7.0
+dino_sim_hr,DINO-sim,swinir_gan,gan,0.8402946643906531,0.8217776070583424,0.8572598760478574,139,2000,0,results/bench_model_means_ci.csv,12.0
+dino_dense_hr,DINO-dense,bicubic,interpolation,0.8943528159916829,0.8885998779706817,0.8998099801673306,139,2000,0,results/bench_model_means_ci.csv,3.0
+dino_dense_hr,DINO-dense,bsrgan,gan,0.7851171433496819,0.7724133581887904,0.7970275359831267,139,2000,0,results/bench_model_means_ci.csv,16.0
+dino_dense_hr,DINO-dense,bsrnet,regression,0.7732080568512567,0.7603717698896532,0.7854117360046441,139,2000,0,results/bench_model_means_ci.csv,17.0
+dino_dense_hr,DINO-dense,edsr,regression,0.8798883896079852,0.8696286014301313,0.8891434265448035,139,2000,0,results/bench_model_means_ci.csv,8.0
+dino_dense_hr,DINO-dense,esrgan,gan,0.9009627867088044,0.8942908468327934,0.9070988197871248,139,2000,0,results/bench_model_means_ci.csv,2.0
+dino_dense_hr,DINO-dense,hat_l,regression,0.8920647720638797,0.8819540760071158,0.9015338258455984,139,2000,0,results/bench_model_means_ci.csv,4.0
+dino_dense_hr,DINO-dense,ldm_sr,diffusion,0.836418709308981,0.8261951488985432,0.8458731412029952,139,2000,0,results/bench_model_means_ci.csv,11.0
+dino_dense_hr,DINO-dense,osediff,diffusion,0.8419613645231123,0.8335484629590734,0.8501660631178951,139,2000,0,results/bench_model_means_ci.csv,10.0
+dino_dense_hr,DINO-dense,realesrgan,gan,0.8117396681428813,0.8001959847246143,0.8226329581986228,139,2000,0,results/bench_model_means_ci.csv,13.0
+dino_dense_hr,DINO-dense,realesrnet,regression,0.811277717995129,0.8010893871887125,0.8217187313081549,139,2000,0,results/bench_model_means_ci.csv,14.0
+dino_dense_hr,DINO-dense,resshift,diffusion,0.9072972325969944,0.9016004740334244,0.9127800687289924,139,2000,0,results/bench_model_means_ci.csv,1.0
+dino_dense_hr,DINO-dense,rrdb_psnr,regression,0.8822506267389805,0.8723958542342667,0.8914092319689209,139,2000,0,results/bench_model_means_ci.csv,7.0
+dino_dense_hr,DINO-dense,sd_x4,diffusion,0.7978435060103163,0.7850290153738406,0.810062567257195,139,2000,0,results/bench_model_means_ci.csv,15.0
+dino_dense_hr,DINO-dense,seesr,diffusion,0.8541342611793133,0.8470410868311099,0.8615361447064138,139,2000,0,results/bench_model_means_ci.csv,9.0
+dino_dense_hr,DINO-dense,swin2sr_cls,regression,0.8845852334722341,0.8745759049015079,0.8941364600396843,139,2000,0,results/bench_model_means_ci.csv,6.0
+dino_dense_hr,DINO-dense,swinir_cls,regression,0.8859622770076175,0.8764201400627335,0.89539822067717,139,2000,0,results/bench_model_means_ci.csv,5.0
+dino_dense_hr,DINO-dense,swinir_gan,gan,0.8295211869178059,0.8185973147158142,0.8394432899763258,139,2000,0,results/bench_model_means_ci.csv,12.0
+clip_sim_hr,CLIP-sim,bicubic,interpolation,0.9290202718844516,0.9237818823229494,0.9340913154131216,139,2000,0,results/bench_model_means_ci.csv,12.0
+clip_sim_hr,CLIP-sim,bsrgan,gan,0.9205230427302904,0.9116980416740444,0.9297521769035634,139,2000,0,results/bench_model_means_ci.csv,14.0
+clip_sim_hr,CLIP-sim,bsrnet,regression,0.8838972183440229,0.8715522526515473,0.8959253844061343,139,2000,0,results/bench_model_means_ci.csv,17.0
+clip_sim_hr,CLIP-sim,edsr,regression,0.961351368067076,0.9564022048343,0.9662743748091964,139,2000,0,results/bench_model_means_ci.csv,7.0
+clip_sim_hr,CLIP-sim,esrgan,gan,0.9794822879832424,0.9759001832428597,0.9827851529494464,139,2000,0,results/bench_model_means_ci.csv,1.0
+clip_sim_hr,CLIP-sim,hat_l,regression,0.9679398841137508,0.9636969386888063,0.9720722252087628,139,2000,0,results/bench_model_means_ci.csv,3.0
+clip_sim_hr,CLIP-sim,ldm_sr,diffusion,0.9540794650427727,0.9486151533053934,0.959331362410415,139,2000,0,results/bench_model_means_ci.csv,8.0
+clip_sim_hr,CLIP-sim,osediff,diffusion,0.931670606136322,0.92451024676184,0.9391720223341056,139,2000,0,results/bench_model_means_ci.csv,11.0
+clip_sim_hr,CLIP-sim,realesrgan,gan,0.9185159669505606,0.9093982949531336,0.9277757277806028,139,2000,0,results/bench_model_means_ci.csv,15.0
+clip_sim_hr,CLIP-sim,realesrnet,regression,0.8951292209488024,0.8839031577860709,0.905921576606284,139,2000,0,results/bench_model_means_ci.csv,16.0
+clip_sim_hr,CLIP-sim,resshift,diffusion,0.9742894978831996,0.9701458734788484,0.9780180188606112,139,2000,0,results/bench_model_means_ci.csv,2.0
+clip_sim_hr,CLIP-sim,rrdb_psnr,regression,0.961580966445182,0.9565338395053534,0.9666110845135272,139,2000,0,results/bench_model_means_ci.csv,6.0
+clip_sim_hr,CLIP-sim,sd_x4,diffusion,0.9464618353534946,0.9407791504220996,0.9517241819513788,139,2000,0,results/bench_model_means_ci.csv,10.0
+clip_sim_hr,CLIP-sim,seesr,diffusion,0.9474935068500986,0.9418999075353576,0.9526980433961468,139,2000,0,results/bench_model_means_ci.csv,9.0
+clip_sim_hr,CLIP-sim,swin2sr_cls,regression,0.9631263274940656,0.9581922169962376,0.9679837171229528,139,2000,0,results/bench_model_means_ci.csv,5.0
+clip_sim_hr,CLIP-sim,swinir_cls,regression,0.9631499112081184,0.958120751445242,0.9681580504817928,139,2000,0,results/bench_model_means_ci.csv,4.0
+clip_sim_hr,CLIP-sim,swinir_gan,gan,0.9220503062653028,0.9125498407500252,0.9316079263099664,139,2000,0,results/bench_model_means_ci.csv,13.0
+lr_cons_psnr,LR-cons.,bicubic,interpolation,37.71024703461482,37.182602759715614,38.24841183666928,139,2000,0,results/bench_model_means_ci.csv,8.0
+lr_cons_psnr,LR-cons.,bsrgan,gan,31.40977764403935,30.89893715840091,31.90986914606462,139,2000,0,results/bench_model_means_ci.csv,12.0
+lr_cons_psnr,LR-cons.,bsrnet,regression,34.12019919254337,33.52052156010772,34.72040474399974,139,2000,0,results/bench_model_means_ci.csv,10.0
+lr_cons_psnr,LR-cons.,edsr,regression,52.75009330726953,52.08721673085546,53.374000855882045,139,2000,0,results/bench_model_means_ci.csv,2.0
+lr_cons_psnr,LR-cons.,esrgan,gan,40.9275920018348,40.43665812036518,41.4193056103842,139,2000,0,results/bench_model_means_ci.csv,6.0
+lr_cons_psnr,LR-cons.,hat_l,regression,52.77163086490326,51.99849542449361,53.50219061408022,139,2000,0,results/bench_model_means_ci.csv,1.0
+lr_cons_psnr,LR-cons.,ldm_sr,diffusion,32.15739483182647,31.594191482344037,32.74185978829803,139,2000,0,results/bench_model_means_ci.csv,11.0
+lr_cons_psnr,LR-cons.,osediff,diffusion,27.68400452326025,27.3581674365059,28.00810418558457,139,2000,0,results/bench_model_means_ci.csv,17.0
+lr_cons_psnr,LR-cons.,realesrgan,gan,30.384717375976148,29.920356459895057,30.855457564004848,139,2000,0,results/bench_model_means_ci.csv,14.0
+lr_cons_psnr,LR-cons.,realesrnet,regression,34.280929078723865,33.74772970394761,34.819050612724375,139,2000,0,results/bench_model_means_ci.csv,9.0
+lr_cons_psnr,LR-cons.,resshift,diffusion,39.1951296567092,38.82215877580709,39.56771468860999,139,2000,0,results/bench_model_means_ci.csv,7.0
+lr_cons_psnr,LR-cons.,rrdb_psnr,regression,52.20004173332566,51.51063729701273,52.83477355324919,139,2000,0,results/bench_model_means_ci.csv,5.0
+lr_cons_psnr,LR-cons.,sd_x4,diffusion,30.193474853243256,29.75904903748857,30.626225462507627,139,2000,0,results/bench_model_means_ci.csv,15.0
+lr_cons_psnr,LR-cons.,seesr,diffusion,31.07618040168644,30.573587824156093,31.61220633938161,139,2000,0,results/bench_model_means_ci.csv,13.0
+lr_cons_psnr,LR-cons.,swin2sr_cls,regression,52.73339293789009,52.00345303327971,53.42421318054016,139,2000,0,results/bench_model_means_ci.csv,3.0
+lr_cons_psnr,LR-cons.,swinir_cls,regression,52.69595035050658,51.9653569605796,53.366097901337945,139,2000,0,results/bench_model_means_ci.csv,4.0
+lr_cons_psnr,LR-cons.,swinir_gan,gan,29.920422132507586,29.45601344809777,30.37869411417175,139,2000,0,results/bench_model_means_ci.csv,16.0
+dino_sim_lr,DINO-sim(LR),bicubic,interpolation,0.9998166119452004,0.9997738464916353,0.999853065856498,139,2000,0,results/bench_model_means_ci.csv,1.0
+dino_sim_lr,DINO-sim(LR),bsrgan,gan,0.8067918840072138,0.7887048868181037,0.8234905516500953,139,2000,0,results/bench_model_means_ci.csv,16.0
+dino_sim_lr,DINO-sim(LR),bsrnet,regression,0.7600247474025479,0.7428005481902644,0.77716676063246,139,2000,0,results/bench_model_means_ci.csv,17.0
+dino_sim_lr,DINO-sim(LR),edsr,regression,0.8654282650501608,0.852189235775162,0.8773264998690687,139,2000,0,results/bench_model_means_ci.csv,6.0
+dino_sim_lr,DINO-sim(LR),esrgan,gan,0.9148448658504076,0.9070387957014626,0.92257921067502,139,2000,0,results/bench_model_means_ci.csv,2.0
+dino_sim_lr,DINO-sim(LR),hat_l,regression,0.8641185353128172,0.8503677387782138,0.8766360139460873,139,2000,0,results/bench_model_means_ci.csv,7.0
+dino_sim_lr,DINO-sim(LR),ldm_sr,diffusion,0.8634506588359531,0.8511376346615579,0.8747901502701876,139,2000,0,results/bench_model_means_ci.csv,9.0
+dino_sim_lr,DINO-sim(LR),osediff,diffusion,0.8627170388647121,0.8502771302092847,0.8741359744783785,139,2000,0,results/bench_model_means_ci.csv,11.0
+dino_sim_lr,DINO-sim(LR),realesrgan,gan,0.8509510785555668,0.8366357375499156,0.8643237551768049,139,2000,0,results/bench_model_means_ci.csv,13.0
+dino_sim_lr,DINO-sim(LR),realesrnet,regression,0.8179689315583208,0.8041472365851883,0.8314042389607258,139,2000,0,results/bench_model_means_ci.csv,15.0
+dino_sim_lr,DINO-sim(LR),resshift,diffusion,0.908619105387077,0.9009201218005564,0.916119907635579,139,2000,0,results/bench_model_means_ci.csv,3.0
+dino_sim_lr,DINO-sim(LR),rrdb_psnr,regression,0.8635721511120419,0.850407654529424,0.8757281745616481,139,2000,0,results/bench_model_means_ci.csv,8.0
+dino_sim_lr,DINO-sim(LR),sd_x4,diffusion,0.8487849913055091,0.8301309463467529,0.8661654625114776,139,2000,0,results/bench_model_means_ci.csv,14.0
+dino_sim_lr,DINO-sim(LR),seesr,diffusion,0.8687619631238979,0.8562782434572419,0.8795905914023626,139,2000,0,results/bench_model_means_ci.csv,5.0
+dino_sim_lr,DINO-sim(LR),swin2sr_cls,regression,0.862554563892831,0.8486632712453389,0.8754295730226331,139,2000,0,results/bench_model_means_ci.csv,12.0
+dino_sim_lr,DINO-sim(LR),swinir_cls,regression,0.8630603105901814,0.849730385754177,0.8755678083613622,139,2000,0,results/bench_model_means_ci.csv,10.0
+dino_sim_lr,DINO-sim(LR),swinir_gan,gan,0.87483216146771,0.8630977665348876,0.8853372782468796,139,2000,0,results/bench_model_means_ci.csv,4.0
+ntire25_img,NTIRE-25 score,bicubic,interpolation,2.539943249526813,2.4915624015217688,2.587000067797081,139,2000,0,results/bench_model_means_ci.csv,17.0
+ntire25_img,NTIRE-25 score,bsrgan,gan,3.816053687291298,3.768058333125761,3.8631827463686768,139,2000,0,results/bench_model_means_ci.csv,6.0
+ntire25_img,NTIRE-25 score,bsrnet,regression,3.026524466748766,2.9673565524186456,3.085254875531989,139,2000,0,results/bench_model_means_ci.csv,16.0
+ntire25_img,NTIRE-25 score,edsr,regression,3.418318032303916,3.3580253081358347,3.4789134235342627,139,2000,0,results/bench_model_means_ci.csv,14.0
+ntire25_img,NTIRE-25 score,esrgan,gan,4.162004657116077,4.117851605401085,4.204982292807005,139,2000,0,results/bench_model_means_ci.csv,1.0
+ntire25_img,NTIRE-25 score,hat_l,regression,3.532028347683468,3.47321816472628,3.5895989273041247,139,2000,0,results/bench_model_means_ci.csv,9.0
+ntire25_img,NTIRE-25 score,ldm_sr,diffusion,3.8555657197994297,3.80599230395065,3.904857626627869,139,2000,0,results/bench_model_means_ci.csv,5.0
+ntire25_img,NTIRE-25 score,osediff,diffusion,4.030420318466635,3.986377871591893,4.075984829304744,139,2000,0,results/bench_model_means_ci.csv,3.0
+ntire25_img,NTIRE-25 score,realesrgan,gan,3.7367839502497073,3.6721813879017793,3.797923453310428,139,2000,0,results/bench_model_means_ci.csv,8.0
+ntire25_img,NTIRE-25 score,realesrnet,regression,3.0458988128697646,2.9912728124672987,3.10155072691695,139,2000,0,results/bench_model_means_ci.csv,15.0
+ntire25_img,NTIRE-25 score,resshift,diffusion,3.8898900628639153,3.839394181397656,3.940056861427298,139,2000,0,results/bench_model_means_ci.csv,4.0
+ntire25_img,NTIRE-25 score,rrdb_psnr,regression,3.4347281465687782,3.376681195514773,3.492679433736986,139,2000,0,results/bench_model_means_ci.csv,13.0
+ntire25_img,NTIRE-25 score,sd_x4,diffusion,3.50689090228283,3.438172652780536,3.57105016131568,139,2000,0,results/bench_model_means_ci.csv,10.0
+ntire25_img,NTIRE-25 score,seesr,diffusion,4.136323446972381,4.093144689404976,4.179824918229174,139,2000,0,results/bench_model_means_ci.csv,2.0
+ntire25_img,NTIRE-25 score,swin2sr_cls,regression,3.464727999050177,3.407148106329928,3.523267558307248,139,2000,0,results/bench_model_means_ci.csv,12.0
+ntire25_img,NTIRE-25 score,swinir_cls,regression,3.4787224915946062,3.419500398341734,3.5369898621301545,139,2000,0,results/bench_model_means_ci.csv,11.0
+ntire25_img,NTIRE-25 score,swinir_gan,gan,3.787369185898064,3.729537279304296,3.843540090977041,139,2000,0,results/bench_model_means_ci.csv,7.0
+afine_all_scale,"A-FINE, 0-100 scale",bicubic,interpolation,77.47390159939546,76.36217953901064,78.50041879178056,139,5000,0,results/afine/bench_model_means.csv,17.0
+afine_all_scale,"A-FINE, 0-100 scale",edsr,regression,55.32683955108674,53.125012075855714,57.62694025044899,139,5000,0,results/afine/bench_model_means.csv,13.0
+afine_all_scale,"A-FINE, 0-100 scale",rrdb_psnr,regression,53.80646908976881,51.53117096411047,56.14346882678896,139,5000,0,results/afine/bench_model_means.csv,12.0
+afine_all_scale,"A-FINE, 0-100 scale",swinir_cls,regression,52.02199413232037,49.67793335831895,54.45007505273709,139,5000,0,results/afine/bench_model_means.csv,7.0
+afine_all_scale,"A-FINE, 0-100 scale",swin2sr_cls,regression,52.53346682552542,50.26984944293131,54.89302677701441,139,5000,0,results/afine/bench_model_means.csv,9.0
+afine_all_scale,"A-FINE, 0-100 scale",hat_l,regression,48.958056381956425,46.43518816779778,51.48450988399031,139,5000,0,results/afine/bench_model_means.csv,4.0
+afine_all_scale,"A-FINE, 0-100 scale",bsrnet,regression,60.74155949247951,58.19303298568713,63.24640828030341,139,5000,0,results/afine/bench_model_means.csv,16.0
+afine_all_scale,"A-FINE, 0-100 scale",realesrnet,regression,59.85443013265438,57.52362094733338,62.18021326001399,139,5000,0,results/afine/bench_model_means.csv,15.0
+afine_all_scale,"A-FINE, 0-100 scale",esrgan,gan,52.53827994534649,51.22252541297661,53.84862039006149,139,5000,0,results/afine/bench_model_means.csv,10.0
+afine_all_scale,"A-FINE, 0-100 scale",bsrgan,gan,49.30189986891977,46.64247429422573,51.98100466975366,139,5000,0,results/afine/bench_model_means.csv,5.0
+afine_all_scale,"A-FINE, 0-100 scale",realesrgan,gan,48.46036765755784,45.60165283029881,51.31988106008777,139,5000,0,results/afine/bench_model_means.csv,3.0
+afine_all_scale,"A-FINE, 0-100 scale",swinir_gan,gan,49.72363807845341,46.920909824621305,52.54423841263469,139,5000,0,results/afine/bench_model_means.csv,6.0
+afine_all_scale,"A-FINE, 0-100 scale",ldm_sr,diffusion,53.309198108521976,51.11135670671455,55.54183340789418,139,5000,0,results/afine/bench_model_means.csv,11.0
+afine_all_scale,"A-FINE, 0-100 scale",sd_x4,diffusion,57.56545198166572,55.57666801698113,59.56063715643376,139,5000,0,results/afine/bench_model_means.csv,14.0
+afine_all_scale,"A-FINE, 0-100 scale",resshift,diffusion,52.258297064848776,50.808791227226685,53.76047947563659,139,5000,0,results/afine/bench_model_means.csv,8.0
+afine_all_scale,"A-FINE, 0-100 scale",osediff,diffusion,29.245069800977703,26.09224666815909,32.468369432205066,139,5000,0,results/afine/bench_model_means.csv,1.0
+afine_all_scale,"A-FINE, 0-100 scale",seesr,diffusion,38.91916660460374,35.89838422997906,41.96943114057444,139,5000,0,results/afine/bench_model_means.csv,2.0
+afine_all,A-FINE,bicubic,interpolation,1.0276007754125185,0.8919896477203575,1.1546201889195458,139,5000,0,results/afine/bench_model_means.csv,17.0
+afine_all,A-FINE,edsr,regression,-1.4106636185788637,-1.6388621454163983,-1.1745899165759417,139,5000,0,results/afine/bench_model_means.csv,13.0
+afine_all,A-FINE,rrdb_psnr,regression,-1.5699439801329331,-1.8049895690687052,-1.3275032592039528,139,5000,0,results/afine/bench_model_means.csv,12.0
+afine_all,A-FINE,swinir_cls,regression,-1.7540079999795493,-1.9947625062837124,-1.505189233439432,139,5000,0,results/afine/bench_model_means.csv,7.0
+afine_all,A-FINE,swin2sr_cls,regression,-1.7000793702230397,-1.932438727875622,-1.4576220394641486,139,5000,0,results/afine/bench_model_means.csv,10.0
+afine_all,A-FINE,hat_l,regression,-2.09016649723187,-2.3614637039147865,-1.8184265463592877,139,5000,0,results/afine/bench_model_means.csv,5.0
+afine_all,A-FINE,bsrnet,regression,-0.8501088519801767,-1.129740976601196,-0.5768952562942731,139,5000,0,results/afine/bench_model_means.csv,16.0
+afine_all,A-FINE,realesrnet,regression,-0.9423245981121234,-1.1908954933433116,-0.6929692957637392,139,5000,0,results/afine/bench_model_means.csv,15.0
+afine_all,A-FINE,esrgan,gan,-1.7196380379174252,-1.8513220417306575,-1.5893373869868708,139,5000,0,results/afine/bench_model_means.csv,9.0
+afine_all,A-FINE,bsrgan,gan,-2.1776056592520194,-2.591717537950805,-1.8169726058438744,139,5000,0,results/afine/bench_model_means.csv,4.0
+afine_all,A-FINE,realesrgan,gan,-2.5522042631352546,-3.4893472883743133,-1.914529015030042,139,5000,0,results/afine/bench_model_means.csv,3.0
+afine_all,A-FINE,swinir_gan,gan,-2.058361164207081,-2.3842082995546163,-1.7371979979918806,139,5000,0,results/afine/bench_model_means.csv,6.0
+afine_all,A-FINE,ldm_sr,diffusion,-1.6933310830282222,-1.9842742065254184,-1.4271952636805436,139,5000,0,results/afine/bench_model_means.csv,11.0
+afine_all,A-FINE,sd_x4,diffusion,-1.1973600570554677,-1.4049461991871244,-0.988103926087656,139,5000,0,results/afine/bench_model_means.csv,14.0
+afine_all,A-FINE,resshift,diffusion,-1.7421109068790357,-1.885876190123691,-1.5926646020296935,139,5000,0,results/afine/bench_model_means.csv,8.0
+afine_all,A-FINE,osediff,diffusion,-21.2746223108374,-41.310853991898696,-8.413192184387352,139,5000,0,results/afine/bench_model_means.csv,1.0
+afine_all,A-FINE,seesr,diffusion,-6.298876499636568,-10.537542722655608,-3.492219926001464,139,5000,0,results/afine/bench_model_means.csv,2.0
+afine_fr,A-FINE fidelity term,bicubic,interpolation,1.0341154285472074,0.8996008478480277,1.159462711215019,139,5000,0,results/afine/bench_model_means.csv,17.0
+afine_fr,A-FINE fidelity term,edsr,regression,-1.005803359498223,-1.169222015978621,-0.8323097745506026,139,5000,0,results/afine/bench_model_means.csv,13.0
+afine_fr,A-FINE fidelity term,rrdb_psnr,regression,-1.0859990265729615,-1.2441928317435356,-0.9188980965305577,139,5000,0,results/afine/bench_model_means.csv,12.0
+afine_fr,A-FINE fidelity term,swinir_cls,regression,-1.1755995218702358,-1.3260170925864214,-1.0138562537783342,139,5000,0,results/afine/bench_model_means.csv,6.0
+afine_fr,A-FINE fidelity term,swin2sr_cls,regression,-1.1619421552411089,-1.3126404140064185,-0.9991121480362022,139,5000,0,results/afine/bench_model_means.csv,7.0
+afine_fr,A-FINE fidelity term,hat_l,regression,-1.2935613925508458,-1.4312417345938924,-1.1438426434993747,139,5000,0,results/afine/bench_model_means.csv,5.0
+afine_fr,A-FINE fidelity term,bsrnet,regression,-0.4552141376536527,-0.6381005520228858,-0.2622557789301701,139,5000,0,results/afine/bench_model_means.csv,16.0
+afine_fr,A-FINE fidelity term,realesrnet,regression,-0.5915498081728708,-0.7655243073221591,-0.4042442425120648,139,5000,0,results/afine/bench_model_means.csv,15.0
+afine_fr,A-FINE fidelity term,esrgan,gan,-1.4326538027619289,-1.5232657607081983,-1.337179806206724,139,5000,0,results/afine/bench_model_means.csv,2.0
+afine_fr,A-FINE fidelity term,bsrgan,gan,-1.1064668825204425,-1.2308555498612013,-0.9772371580274845,139,5000,0,results/afine/bench_model_means.csv,10.0
+afine_fr,A-FINE fidelity term,realesrgan,gan,-1.1367598549067546,-1.2709984748054752,-0.9902995654147306,139,5000,0,results/afine/bench_model_means.csv,9.0
+afine_fr,A-FINE fidelity term,swinir_gan,gan,-1.088475826832888,-1.2235546617842408,-0.9370515788416212,139,5000,0,results/afine/bench_model_means.csv,11.0
+afine_fr,A-FINE fidelity term,ldm_sr,diffusion,-1.1417455544574655,-1.2796720508191226,-0.9962847894044232,139,5000,0,results/afine/bench_model_means.csv,8.0
+afine_fr,A-FINE fidelity term,sd_x4,diffusion,-0.8665482208883162,-1.012935320121779,-0.7081487974674583,139,5000,0,results/afine/bench_model_means.csv,14.0
+afine_fr,A-FINE fidelity term,resshift,diffusion,-1.4121933000550853,-1.513568130542906,-1.3029299593014685,139,5000,0,results/afine/bench_model_means.csv,3.0
+afine_fr,A-FINE fidelity term,osediff,diffusion,-1.4095851019989671,-1.4968863430855086,-1.31053452275211,139,5000,0,results/afine/bench_model_means.csv,4.0
+afine_fr,A-FINE fidelity term,seesr,diffusion,-1.4480938388289308,-1.532579158407321,-1.355378412642925,139,5000,0,results/afine/bench_model_means.csv,1.0
+afine_nr,A-FINE naturalness term,bicubic,interpolation,-0.564818133553155,-0.6019080226584305,-0.526945080709972,139,5000,0,results/afine/bench_model_means.csv,17.0
+afine_nr,A-FINE naturalness term,edsr,regression,-0.9329919249033756,-0.9846582637201968,-0.880574644726815,139,5000,0,results/afine/bench_model_means.csv,13.0
+afine_nr,A-FINE naturalness term,rrdb_psnr,regression,-0.9512515574050464,-1.003545164590259,-0.898123974637162,139,5000,0,results/afine/bench_model_means.csv,12.0
+afine_nr,A-FINE naturalness term,swinir_cls,regression,-0.9695087328231592,-1.021693378408178,-0.91594750919788,139,5000,0,results/afine/bench_model_means.csv,7.0
+afine_nr,A-FINE naturalness term,swin2sr_cls,regression,-0.9650117707767076,-1.0173237437824552,-0.9117040075629737,139,5000,0,results/afine/bench_model_means.csv,8.0
+afine_nr,A-FINE naturalness term,hat_l,regression,-0.9985942643323392,-1.0528619805471502,-0.9434355754217656,139,5000,0,results/afine/bench_model_means.csv,6.0
+afine_nr,A-FINE naturalness term,bsrnet,regression,-0.8834013141316476,-0.9323259112217444,-0.8331973692067236,139,5000,0,results/afine/bench_model_means.csv,16.0
+afine_nr,A-FINE naturalness term,realesrnet,regression,-0.8966435545640026,-0.9423292978633222,-0.8486088984947411,139,5000,0,results/afine/bench_model_means.csv,15.0
+afine_nr,A-FINE naturalness term,esrgan,gan,-0.9590808479048364,-1.0019297727792382,-0.9160193946721744,139,5000,0,results/afine/bench_model_means.csv,10.0
+afine_nr,A-FINE naturalness term,bsrgan,gan,-1.0127556332581336,-1.0544545233678475,-0.9688419101907196,139,5000,0,results/afine/bench_model_means.csv,4.0
+afine_nr,A-FINE naturalness term,realesrgan,gan,-1.0169891642151976,-1.063841182679581,-0.9681071206391286,139,5000,0,results/afine/bench_model_means.csv,3.0
+afine_nr,A-FINE naturalness term,swinir_gan,gan,-1.0025888312634803,-1.04837251423503,-0.9522401971139496,139,5000,0,results/afine/bench_model_means.csv,5.0
+afine_nr,A-FINE naturalness term,ldm_sr,diffusion,-0.95841083595221,-1.0043980336017746,-0.9103356505255048,139,5000,0,results/afine/bench_model_means.csv,11.0
+afine_nr,A-FINE naturalness term,sd_x4,diffusion,-0.9233837487886278,-0.9672337306703594,-0.8785980827087979,139,5000,0,results/afine/bench_model_means.csv,14.0
+afine_nr,A-FINE naturalness term,resshift,diffusion,-0.96305568870023,-1.0095791901830289,-0.9152425679157106,139,5000,0,results/afine/bench_model_means.csv,9.0
+afine_nr,A-FINE naturalness term,osediff,diffusion,-1.1807588673324036,-1.228377098273888,-1.1323056589999645,139,5000,0,results/afine/bench_model_means.csv,1.0
+afine_nr,A-FINE naturalness term,seesr,diffusion,-1.0972470756914976,-1.1464477015485008,-1.0460972262586623,139,5000,0,results/afine/bench_model_means.csv,2.0

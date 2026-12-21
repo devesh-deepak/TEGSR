@@ -1,0 +1,116 @@
+[
+ {
+  "stage": "start",
+  "scorer": {
+   "model": "q-future/one-align",
+   "snapshot": "$HOME/.cache/huggingface/hub/models--q-future--one-align/snapshots/dcc603b95aa0ebd82afa696d4a1e20d11fc80ddb",
+   "dtype": "torch.float16",
+   "prompt": "USER: How would you rate the quality of this image?\n<|image|>\nASSISTANT: The quality of the image is",
+   "level_ids": [
+    15129,
+    1781,
+    6534,
+    6460,
+    4319
+   ],
+   "weights": [
+    5.0,
+    4.0,
+    3.0,
+    2.0,
+    1.0
+   ],
+   "preprocess": "pad",
+   "load_seconds": 12.5
+  },
+  "torch": "2.10.0+cu128",
+  "gpu": "NVIDIA H100 NVL",
+  "weights_resident_GiB": 15.29,
+  "date": "2026-12-11 03:21:42"
+ },
+ {
+  "stage": "bench",
+  "images_computed_this_run": 3197,
+  "seconds": 101.8,
+  "img_per_s": 31.4,
+  "peak_alloc_GiB": 15.61,
+  "date": "2026-12-11 03:23:24"
+ },
+ {
+  "stage": "textprobe",
+  "images_computed_this_run": 10800,
+  "seconds": 340.6,
+  "img_per_s": 31.71,
+  "peak_alloc_GiB": 15.61,
+  "date": "2026-12-11 03:29:04"
+ },
+ {
+  "stage": "sriqa_bench",
+  "images_computed_this_run": 1100,
+  "seconds": 34.9,
+  "img_per_s": 31.49,
+  "peak_alloc_GiB": 15.61,
+  "date": "2026-12-11 03:29:39"
+ },
+ {
+  "stage": "disrqad",
+  "images_computed_this_run": 2722,
+  "seconds": 86.0,
+  "img_per_s": 31.66,
+  "peak_alloc_GiB": 15.61,
+  "date": "2026-12-11 03:31:06"
+ },
+ {
+  "stage": "ma2017",
+  "images_computed_this_run": 1620,
+  "seconds": 51.0,
+  "img_per_s": 31.74,
+  "peak_alloc_GiB": 15.61,
+  "date": "2026-12-11 03:31:57"
+ },
+ {
+  "stage": "pipal",
+  "images_computed_this_run": 6200,
+  "seconds": 195.1,
+  "img_per_s": 31.79,
+  "peak_alloc_GiB": 15.61,
+  "date": "2026-12-11 03:35:12"
+ },
+ {
+  "stage": "start",
+  "scorer": {
+   "model": "q-future/one-align",
+   "snapshot": "$HOME/.cache/huggingface/hub/models--q-future--one-align/snapshots/dcc603b95aa0ebd82afa696d4a1e20d11fc80ddb",
+   "dtype": "torch.float16",
+   "prompt": "USER: How would you rate the quality of this image?\n<|image|>\nASSISTANT: The quality of the image is",
+   "level_ids": [
+    15129,
+    1781,
+    6534,
+    6460,
+    4319
+   ],
+   "weights": [
+    5.0,
+    4.0,
+    3.0,
+    2.0,
+    1.0
+   ],
+   "preprocess": "pad",
+   "load_seconds": 9.5
+  },
+  "torch": "2.10.0+cu128",
+  "gpu": "NVIDIA H100 NVL",
+  "weights_resident_GiB": 15.29,
+  "date": "2026-12-11 17:25:39"
+ },
+ {
+  "stage": "pipal",
+  "images_computed_this_run": 1798,
+  "seconds": 33.8,
+  "img_per_s": 53.2,
+  "peak_alloc_GiB": 15.61,
+  "date": "2026-12-11 17:26:13"
+ }
+]

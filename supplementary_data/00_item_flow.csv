@@ -1,0 +1,48 @@
+analysis,step,n,unit,note,file
+benchmark,01 HR images of the five benchmarks,319,images,"Set5 5, Set14 14, BSD100 100, Urban100 100, DIV2K validation 100",M_03_datasets.csv
+benchmark,02 core images run by all 17 models,139,images,"all of Set5 and Set14 and the first 40 images by file name of BSD100, Urban100 and DIV2K",H1_01_benchmark_per_image.csv
+benchmark,03 SR outputs on the core images,2363,outputs,17 models times 139 images,H1_01_benchmark_per_image.csv
+benchmark,04 core images with NRQM and PI,49,images,NRQM and PI are slow and were run on a subset,H1_01_benchmark_per_image.csv
+benchmark,05 models with NRQM and PI,16,models,,H1_01_benchmark_per_image.csv
+H1,01 NR metrics of the criterion,10,metrics,NR metrics evaluated on every core image,H1_03_rank_correlations.csv
+H1,02 diffusion models run with a second seed,5,models,"LDM-SR, SD-x4, ResShift, OSEDiff and SeeSR",H1_04_seed_stability_per_image.csv
+D1,sriqa_bench 01 rated SR images analysed,1000,items,ground-truth images are not analysed,D1_04_item_metric_values.csv
+D1,sriqa_bench 02 contents,100,contents,,D1_04_item_metric_values.csv
+D1,sriqa_bench 03 development contents,40,contents,split by content with a fixed seed,D1_04_item_metric_values.csv
+D1,sriqa_bench 04 test contents,60,contents,,D1_04_item_metric_values.csv
+D1,sriqa_bench 05 metric variants evaluated,30,metrics,including leakage controls and composites,D1_01_agreement.csv
+D1,disrqad 01 rated SR images analysed,2722,items,ground-truth images are not analysed,D1_04_item_metric_values.csv
+D1,disrqad 02 contents,1400,contents,,D1_04_item_metric_values.csv
+D1,disrqad 03 development contents,560,contents,split by content with a fixed seed,D1_04_item_metric_values.csv
+D1,disrqad 04 test contents,840,contents,,D1_04_item_metric_values.csv
+D1,disrqad 05 metric variants evaluated,15,metrics,including leakage controls and composites,D1_01_agreement.csv
+D1,pipal 01 rated SR images analysed,3968,items,ground-truth images are not analysed,D1_04_item_metric_values.csv
+D1,pipal 02 contents,64,contents,,D1_04_item_metric_values.csv
+D1,pipal 03 development contents,24,contents,split by content with a fixed seed,D1_04_item_metric_values.csv
+D1,pipal 04 test contents,40,contents,,D1_04_item_metric_values.csv
+D1,pipal 05 metric variants evaluated,27,metrics,including leakage controls and composites,D1_01_agreement.csv
+D1,ma2017 01 rated SR images analysed,1620,items,ground-truth images are not analysed,D1_04_item_metric_values.csv
+D1,ma2017 02 contents,30,contents,,D1_04_item_metric_values.csv
+D1,ma2017 03 development contents,12,contents,split by content with a fixed seed,D1_04_item_metric_values.csv
+D1,ma2017 04 test contents,18,contents,,D1_04_item_metric_values.csv
+D1,ma2017 05 metric variants evaluated,13,metrics,including leakage controls and composites,D1_01_agreement.csv
+D2,01 models of the flaw experiment,10,models,"Bicubic, EDSR, SwinIR-M, HAT-L, ESRGAN, Real-ESRGAN, SwinIR-GAN, LDM-SR, SD-x4 and SeeSR",D2_02_fr_values_per_image.csv
+D2,02 models after dropping the interpolation baseline,9,models,,D2_03_flip_counts_per_image.csv
+D2,03 cross-family model pairs of the reversal rate,27,pairs,"regression-GAN, regression-diffusion and GAN-diffusion",D2_03_flip_counts_per_image.csv
+D2,04 model pairs of the noise floor,18,pairs,"LDM-SR, SD-x4 and SeeSR with the six non-diffusion models",D2_03_flip_counts_per_image.csv
+D2,05 images,139,images,core images,D2_03_flip_counts_per_image.csv
+D2,06 flaws,7,flaws,,D2_01_flaw_definitions.csv
+D3,01 probe images,600,images,,D3_01_probe_items.csv
+D3,02 development images,294,images,split by string family,D3_01_probe_items.csv
+D3,03 test images,306,images,,D3_01_probe_items.csv
+D3,04 ground truth read exactly by EasyOCR and PP-OCR,566,images,images of the OCR-grounded analysis,D3_01_probe_items.csv
+D3,05 of these on the test split,290,images,the selection results of the article,D3_01_probe_items.csv
+D3,06 SR outputs per image,17,outputs,,D3_07_sr_metric_values.csv
+D3,07 pairs of a correct and a wrong output on the test split,3502,pairs,CER of 0 against a CER of at least 0.25,D3_09_detection_summary.csv
+D3,08 edit pairs generated,600,pairs,one per probe image,D3_02_edit_pairs.csv
+D3,09 usable edit pairs,599,pairs,re-rendered ground truth identical to the probe image,D3_02_edit_pairs.csv
+D3,10 edit pairs of the primary sensitivity index,530,pairs,EasyOCR reads the ground truth and every corruption as the text and the edit as the edited text,D3_02_edit_pairs.csv
+D4,01 models ranked by the NTIRE-25 score,17,models,,D4_01_ntire_terms.csv
+D4,02 terms of the score,6,terms,,D4_01_ntire_terms.csv
+D4,03 weight draws of the flat prior,20000,draws,numpy default_rng(0),D4_02_weight_draws.csv
+H5,01 candidate scores,6,scores,"S0 to S5, with five ablations and the three blocks",H5_01_candidates_human.csv

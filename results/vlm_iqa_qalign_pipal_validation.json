@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "model": "qalign",
+  "torch": "2.10.0+cu128",
+  "transformers": "4.56.0",
+  "python": "3.12.7",
+  "gpu": "NVIDIA H100 NVL MIG 3g.47gb",
+  "date": "2026-12-11 04:18:44",
+  "scorer_info": {
+   "model": "q-future/one-align",
+   "snapshot": "$HOME/.cache/huggingface/hub/models--q-future--one-align/snapshots/dcc603b95aa0ebd82afa696d4a1e20d11fc80ddb",
+   "dtype": "torch.float16",
+   "prompt": "USER: How would you rate the quality of this image?\n<|image|>\nASSISTANT: The quality of the image is",
+   "prefix_ids": [
+    1,
+    3148,
+    1001,
+    29901,
+    1128,
+    723,
+    366,
+    6554,
+    278,
+    11029,
+    310,
+    445,
+    1967,
+    29973,
+    13
+   ],
+   "suffix_ids": [
+    29871,
+    13,
+    22933,
+    9047,
+    13566,
+    29901,
+    450,
+    11029,
+    310,
+    278,
+    1967,
+    338
+   ],
+   "level_ids": [
+    15129,
+    1781,
+    6534,
+    6460,
+    4319
+   ],
+   "weights": [
+    5.0,
+    4.0,
+    3.0,
+    2.0,
+    1.0
+   ],
+   "preprocess": "pad",
+   "load_seconds": 7.1
+  }
+ },
+ "pipal_smoke": {
+  "SMOKE_TEST": true,
+  "n_images": 320,
+  "contents": [
+   "A0194",
+   "A0024",
+   "A0008",
+   "A0105",
+   "A0068",
+   "A0058",
+   "A0014",
+   "A0132"
+  ],
+  "seconds": 18.3,
+  "composition_by_subtype": {
+   "gan_sr": 104,
+   "psnr_oriented_sr": 88,
+   "sr_kernel_mismatch": 72,
+   "traditional_sr": 56
+  },
+  "training_data_per_official_readme": "one-align: IQA = KonIQ-10k + SPAQ + KADID-10k; IAA = AVA; VQA = LSVQ (github.com/Q-Future/Q-Align README)",
+  "note": "PIPAL train-set labels (Elo). PIPAL is not part of the model's documented training mixture (no PIPAL leakage).",
+  "srcc": {
+   "value": 0.29375801839561455,
+   "ci95": [
+    0.10422345685799483,
+    0.5187438715034555
+   ]
+  },
+  "krcc": {
+   "value": 0.1968607347736791,
+   "ci95": [
+    0.067502288225875,
+    0.35686083466579144
+   ]
+  },
+  "plcc_raw": {
+   "value": 0.28895735172331355,
+   "ci95": [
+    0.11405418137967636,
+    0.489376148577631
+   ]
+  },
+  "plcc_4pl": 0.2890835393087145,
+  "per_content_srcc": {
+   "A0194": 0.292,
+   "A0024": 0.004,
+   "A0008": 0.287,
+   "A0105": 0.418,
+   "A0068": 0.803,
+   "A0058": 0.353,
+   "A0014": 0.659,
+   "A0132": 0.439
+  },
+  "mean_per_content_srcc": 0.4069275997868189,
+  "srcc_by_subtype": {
+   "gan_sr": 0.22531334280147816,
+   "psnr_oriented_sr": 0.3972737839456166,
+   "sr_kernel_mismatch": 0.37598083432537766,
+   "traditional_sr": 0.48051948051948057
+  }
+ }
+}

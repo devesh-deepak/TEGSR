@@ -1,0 +1,46 @@
+analysis,metric,value,lo,hi,n
+sel_cer_minus_random,psnr_y,-0.0542834202646575,-0.0644782339660001,-0.0455541992659132,
+sel_cer_minus_random,clip_sim_hr,-0.0512579687047232,-0.0612565107939727,-0.0424073909736308,
+sel_cer_minus_random,judge_p_same,-0.0453651115618661,-0.055802511953057,-0.0356324948082681,
+sel_cer_minus_random,S0_ntire,-0.0216561624649859,-0.0347977337486718,-0.0086078944508838,
+sel_cer_minus_random,S4_harm,-0.0506709407901091,-0.0608370611175504,-0.0416872434318555,
+sel_cer_minus_random,niqe,0.038959601081812,0.0188211297450014,0.0613460198734666,
+sel_cer_minus_random,brisque,0.0378471216072636,0.01894010190283,0.058549170530281,
+sel_cer_minus_random,arniqa,0.034891456582633,0.0155780842509417,0.0561664161354196,
+sel_cer_minus_random,qualiclip,0.0405380083067709,0.020824425891046,0.0622992641021926,
+sel_cer_minus_random,musiq,0.0209362020670337,0.0017349349222447,0.041599406572974,
+sel_cer_minus_random,clipiqa,0.0101726552690041,-0.0056185827779387,0.0280321102578962,
+sel_cer_minus_random,clipiqa_plus,0.0140663334299236,-0.0033287845310537,0.0324672045542355,
+sel_cer_minus_random,topiq_nr,0.0005339032164589,-0.0152760099729546,0.0170202447358253,
+sel_cer_minus_random,liqe,-0.0113564908722109,-0.0256515049985511,0.0038236078914324,
+sel_cer_minus_random,maniqa,-0.0253589539263981,-0.0362893334057761,-0.0149159814787984,
+sel_cer_minus_random,dists,-0.0438482806915869,-0.0536939866463826,-0.0349077169660967,
+sel_cer_minus_random,lpips_alex,-0.0467916304452815,-0.0563526332946971,-0.0378473328986767,
+sel_cer_paired_difference,S0_ntire - S4_harm,0.0290147783251231,0.0155415640394088,0.044501488095238,
+sel_cer_paired_difference,psnr_y - S4_harm,-0.0036124794745484,-0.0079243637110016,-0.0005747126436781,
+sel_cer_paired_difference,psnr_y - judge_p_same,-0.0089183087027914,-0.0146719519704433,-0.0039716235632183,
+sel_cer_paired_difference,clip_sim_hr - S4_harm,-0.0005870279146141,-0.0055645525451559,0.0038610426929392,
+sel_cer_by_letter_height_small,psnr_y,0.0031909671084928,,,97.0
+sel_cer_by_letter_height_small,clip_sim_hr,0.0088733431516936,,,97.0
+sel_cer_by_letter_height_small,judge_p_same,0.0257731958762886,,,97.0
+sel_cer_by_letter_height_small,S0_ntire,0.0681026018654884,,,97.0
+sel_cer_by_letter_height_small,S4_harm,0.0103706431026018,,,97.0
+sel_cer_by_letter_height_small,niqe,0.1669182621502209,,,97.0
+sel_cer_by_letter_height_small,musiq,0.1362849779086892,,,97.0
+sel_cer_by_letter_height_small,RANDOM,0.117359727396113,,,97.0
+sel_cer_by_letter_height_medium,psnr_y,0.0,,,96.0
+sel_cer_by_letter_height_medium,clip_sim_hr,0.0026537698412698,,,96.0
+sel_cer_by_letter_height_medium,judge_p_same,0.0041232638888888,,,96.0
+sel_cer_by_letter_height_medium,S0_ntire,0.0148809523809523,,,96.0
+sel_cer_by_letter_height_medium,S4_harm,0.0029141865079365,,,96.0
+sel_cer_by_letter_height_medium,niqe,0.0662326388888888,,,96.0
+sel_cer_by_letter_height_medium,musiq,0.057390873015873,,,96.0
+sel_cer_by_letter_height_medium,RANDOM,0.0335441468253968,,,96.0
+sel_cer_by_letter_height_large,psnr_y,0.0,,,97.0
+sel_cer_by_letter_height_large,clip_sim_hr,0.0007363770250368,,,97.0
+sel_cer_by_letter_height_large,judge_p_same,0.0,,,97.0
+sel_cer_by_letter_height_large,S0_ntire,0.0179062346588119,,,97.0
+sel_cer_by_letter_height_large,S4_harm,0.0007363770250368,,,97.0
+sel_cer_by_letter_height_large,niqe,0.0494906725576828,,,97.0
+sel_cer_by_letter_height_large,musiq,0.0349901816396661,,,97.0
+sel_cer_by_letter_height_large,RANDOM,0.0149235467382829,,,97.0

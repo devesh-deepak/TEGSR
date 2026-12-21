@@ -1,0 +1,338 @@
+{
+ "meta": {
+  "model": "qalign",
+  "torch": "2.10.0+cu128",
+  "transformers": "4.56.0",
+  "python": "3.12.7",
+  "gpu": "NVIDIA H100 NVL MIG 3g.47gb",
+  "date": "2026-12-10 20:06:40",
+  "scorer_info": {
+   "model": "q-future/one-align",
+   "snapshot": "$HOME/.cache/huggingface/hub/models--q-future--one-align/snapshots/dcc603b95aa0ebd82afa696d4a1e20d11fc80ddb",
+   "dtype": "torch.float16",
+   "prompt": "USER: How would you rate the quality of this image?\n<|image|>\nASSISTANT: The quality of the image is",
+   "prefix_ids": [
+    1,
+    3148,
+    1001,
+    29901,
+    1128,
+    723,
+    366,
+    6554,
+    278,
+    11029,
+    310,
+    445,
+    1967,
+    29973,
+    13
+   ],
+   "suffix_ids": [
+    29871,
+    13,
+    22933,
+    9047,
+    13566,
+    29901,
+    450,
+    11029,
+    310,
+    278,
+    1967,
+    338
+   ],
+   "level_ids": [
+    15129,
+    1781,
+    6534,
+    6460,
+    4319
+   ],
+   "weights": [
+    5.0,
+    4.0,
+    3.0,
+    2.0,
+    1.0
+   ],
+   "preprocess": "pad",
+   "load_seconds": 6.3
+  }
+ },
+ "monotonic": {
+  "images": [
+   "set5/HR/baby.png",
+   "set5/HR/bird.png",
+   "set14/HR/baboon.png",
+   "set14/HR/zebra.png",
+   "bsd100/HR/101085.png",
+   "bsd100/HR/241048.png",
+   "urban100/HR/img_001.png",
+   "urban100/HR/img_051.png",
+   "div2k_val/HR/0801.png",
+   "div2k_val/HR/0851.png"
+  ],
+  "tolerance": 0.01,
+  "families": {
+   "blur": {
+    "levels": [
+     0.0,
+     0.5,
+     1.0,
+     1.5,
+     2.0,
+     3.0,
+     4.0
+    ],
+    "mean_score_per_level": [
+     4.0413,
+     3.8178,
+     2.8465,
+     2.2962,
+     1.922,
+     1.47,
+     1.1745
+    ],
+    "sd_score_per_level": [
+     0.4118,
+     0.4553,
+     0.3694,
+     0.2708,
+     0.3032,
+     0.3595,
+     0.2132
+    ],
+    "per_image_spearman_level_vs_score": [
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0
+    ],
+    "mean_spearman": -1.0,
+    "n_images_spearman_le_-0.9": 10,
+    "n_images_strictly_decreasing": 10,
+    "n_images_nonincreasing_within_tol_0.01": 10,
+    "frac_steps_decreasing": 1.0,
+    "n_images_decreasing_at_each_step": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10
+    ],
+    "mean_step_delta": [
+     -0.2236,
+     -0.9712,
+     -0.5503,
+     -0.3742,
+     -0.452,
+     -0.2955
+    ],
+    "mean_score_first_vs_last": [
+     4.041346597671509,
+     1.1745214939117432
+    ]
+   },
+   "noise": {
+    "levels": [
+     0.0,
+     2.0,
+     4.0,
+     8.0,
+     12.0,
+     20.0,
+     30.0
+    ],
+    "mean_score_per_level": [
+     4.0413,
+     4.0516,
+     4.0918,
+     3.8474,
+     3.4143,
+     2.6691,
+     2.079
+    ],
+    "sd_score_per_level": [
+     0.4118,
+     0.4306,
+     0.482,
+     0.5165,
+     0.527,
+     0.4557,
+     0.3471
+    ],
+    "per_image_spearman_level_vs_score": [
+     -0.857,
+     -1.0,
+     -1.0,
+     -0.714,
+     -0.857,
+     -0.857,
+     -0.857,
+     -0.964,
+     -0.857,
+     -0.964
+    ],
+    "mean_spearman": -0.892857142857143,
+    "n_images_spearman_le_-0.9": 4,
+    "n_images_strictly_decreasing": 2,
+    "n_images_nonincreasing_within_tol_0.01": 3,
+    "frac_steps_decreasing": 0.7833333333333333,
+    "n_images_decreasing_at_each_step": [
+     5,
+     2,
+     10,
+     10,
+     10,
+     10
+    ],
+    "mean_step_delta": [
+     0.0103,
+     0.0402,
+     -0.2443,
+     -0.4332,
+     -0.7452,
+     -0.5902
+    ],
+    "mean_score_first_vs_last": [
+     4.041346597671509,
+     2.0789786696434023
+    ]
+   },
+   "jpeg": {
+    "levels": [
+     null,
+     90.0,
+     70.0,
+     50.0,
+     30.0,
+     15.0,
+     5.0
+    ],
+    "mean_score_per_level": [
+     4.0413,
+     4.2637,
+     3.9856,
+     4.0212,
+     3.7944,
+     3.0385,
+     1.3018
+    ],
+    "sd_score_per_level": [
+     0.4118,
+     0.4361,
+     0.4622,
+     0.5542,
+     0.5393,
+     0.6348,
+     0.3291
+    ],
+    "per_image_spearman_level_vs_score": [
+     -0.821,
+     -0.964,
+     -1.0,
+     -0.464,
+     -1.0,
+     -0.929,
+     -0.821,
+     -0.786,
+     -0.75,
+     -0.75
+    ],
+    "mean_spearman": -0.8285714285714286,
+    "n_images_spearman_le_-0.9": 4,
+    "n_images_strictly_decreasing": 2,
+    "n_images_nonincreasing_within_tol_0.01": 2,
+    "frac_steps_decreasing": 0.7666666666666667,
+    "n_images_decreasing_at_each_step": [
+     2,
+     10,
+     4,
+     10,
+     10,
+     10
+    ],
+    "mean_step_delta": [
+     0.2223,
+     -0.2781,
+     0.0356,
+     -0.2268,
+     -0.7559,
+     -1.7367
+    ],
+    "mean_score_first_vs_last": [
+     4.041346597671509,
+     1.301819920539856
+    ]
+   }
+  }
+ },
+ "determinism": {
+  "n_images": 40,
+  "repeat_same_batching_max_abs_diff": 0.0,
+  "repeat_bitwise_identical": true,
+  "batch1_vs_batch8_max_abs_diff": 0.0038001537322998047,
+  "batch1_vs_batch8_mean_abs_diff": 0.0005133330821990966,
+  "batch1_vs_batch8_srcc": 1.0,
+  "shuffled_batches_max_abs_diff": 0.0,
+  "score_range": [
+   1.245915174484253,
+   4.7882585525512695
+  ]
+ },
+ "throughput": {
+  "image_size": [
+   512,
+   512
+  ],
+  "n_images": 64,
+  "device": "NVIDIA H100 NVL MIG 3g.47gb",
+  "by_batch_size": {
+   "1": {
+    "img_per_s": 16.57,
+    "sec_per_img": 0.0604,
+    "peak_alloc_GiB": 15.36,
+    "peak_reserved_GiB": 15.76
+   },
+   "2": {
+    "img_per_s": 23.65,
+    "sec_per_img": 0.0423,
+    "peak_alloc_GiB": 15.39,
+    "peak_reserved_GiB": 15.76
+   },
+   "4": {
+    "img_per_s": 29.43,
+    "sec_per_img": 0.034,
+    "peak_alloc_GiB": 15.47,
+    "peak_reserved_GiB": 15.76
+   },
+   "8": {
+    "img_per_s": 30.62,
+    "sec_per_img": 0.0327,
+    "peak_alloc_GiB": 15.61,
+    "peak_reserved_GiB": 15.76
+   },
+   "16": {
+    "img_per_s": 31.78,
+    "sec_per_img": 0.0315,
+    "peak_alloc_GiB": 15.9,
+    "peak_reserved_GiB": 16.24
+   },
+   "32": {
+    "img_per_s": 32.43,
+    "sec_per_img": 0.0308,
+    "peak_alloc_GiB": 16.48,
+    "peak_reserved_GiB": 17.18
+   }
+  },
+  "weights_resident_GiB": 15.32
+ }
+}

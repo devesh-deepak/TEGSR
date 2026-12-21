@@ -1,0 +1,7 @@
+dropped,tau_vs_full,winner,max_rank_shift
+t_lpips,0.9411764705882352,seesr,2.0
+t_dists,0.9705882352941175,seesr,1.0
+t_clipiqa,0.926470588235294,esrgan,3.0
+t_maniqa,0.9852941176470588,esrgan,1.0
+t_musiq,0.9705882352941175,esrgan,1.0
+t_niqe,0.9117647058823529,seesr,4.0

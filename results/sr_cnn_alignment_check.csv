@@ -1,0 +1,13 @@
+model,n_images,n_best_shift_is_zero,mean_gain_db_of_best_shift
+bicubic,37,37,0.0
+rrdb_psnr,37,37,0.0
+edsr,37,37,0.0
+swinir_cls,37,37,0.0
+hat_l,37,37,0.0
+swin2sr_cls,37,37,0.0
+esrgan,37,37,0.0
+realesrgan,37,37,0.0
+swinir_gan,37,37,0.0
+bsrgan,37,37,0.0
+realesrnet,37,37,0.0
+bsrnet,37,37,0.0

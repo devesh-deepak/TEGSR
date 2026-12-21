@@ -1,0 +1,95 @@
+{
+ "meta": {
+  "model": "qrealign",
+  "torch": "2.10.0+cu128",
+  "transformers": "5.3.0",
+  "python": "3.12.7",
+  "gpu": "NVIDIA H100 NVL MIG 3g.47gb",
+  "date": "2026-12-11 04:19:21",
+  "scorer_info": {
+   "model": "q-future/Q-ReAlign-Pro-9B",
+   "snapshot": "$HOME/.cache/huggingface/hub/models--q-future--Q-ReAlign-Pro-9B/snapshots/cad9fd16568fbbe428f7b19523ba29bdd2c40ce9",
+   "dtype": "torch.bfloat16",
+   "prompt_text": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>How would you rate the quality of this image?<|im_end|>\n<|im_start|>assistant\n<think>\nThe quality of the image is",
+   "level_ids": [
+    8800,
+    1603,
+    6415,
+    7604,
+    3743
+   ],
+   "weights01": [
+    1.0,
+    0.75,
+    0.5,
+    0.25,
+    0.0
+   ],
+   "scale": "1-5",
+   "load_seconds": 9.3,
+   "linear_attention_kernels": "fla-triton"
+  }
+ },
+ "pipal_smoke": {
+  "SMOKE_TEST": true,
+  "n_images": 320,
+  "contents": [
+   "A0194",
+   "A0024",
+   "A0008",
+   "A0105",
+   "A0068",
+   "A0058",
+   "A0014",
+   "A0132"
+  ],
+  "seconds": 48.5,
+  "composition_by_subtype": {
+   "gan_sr": 104,
+   "psnr_oriented_sr": 88,
+   "sr_kernel_mismatch": 72,
+   "traditional_sr": 56
+  },
+  "training_data_per_official_readme": "ONE-ALIGN mix = KonIQ + SPAQ + KADID + AGIQA-20K + AVA + LSVQ (github.com/Q-Future/Q-ReAlign README)",
+  "note": "PIPAL train-set labels (Elo). PIPAL is not part of the model's documented training mixture (no PIPAL leakage).",
+  "srcc": {
+   "value": 0.46913083821781504,
+   "ci95": [
+    0.2535646397467503,
+    0.6736826870134022
+   ]
+  },
+  "krcc": {
+   "value": 0.3188383150368383,
+   "ci95": [
+    0.16790401797104898,
+    0.4752568875926214
+   ]
+  },
+  "plcc_raw": {
+   "value": 0.439518607373369,
+   "ci95": [
+    0.2635931734993444,
+    0.6048140882206213
+   ]
+  },
+  "plcc_4pl": 0.4608543672149976,
+  "per_content_srcc": {
+   "A0194": 0.669,
+   "A0024": 0.081,
+   "A0008": 0.318,
+   "A0105": 0.772,
+   "A0068": 0.818,
+   "A0058": 0.549,
+   "A0014": 0.755,
+   "A0132": 0.387
+  },
+  "mean_per_content_srcc": 0.5436792098437129,
+  "srcc_by_subtype": {
+   "gan_sr": 0.4161129683154941,
+   "psnr_oriented_sr": 0.49008488605544015,
+   "sr_kernel_mismatch": 0.5129116295661472,
+   "traditional_sr": 0.6638414217361586
+  }
+ }
+}

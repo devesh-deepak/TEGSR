@@ -1,0 +1,301 @@
+{
+ "meta": {
+  "model": "qrealign",
+  "torch": "2.10.0+cu128",
+  "transformers": "5.3.0",
+  "python": "3.12.7",
+  "gpu": "NVIDIA H100 NVL MIG 3g.47gb",
+  "date": "2026-12-10 20:30:28",
+  "scorer_info": {
+   "model": "q-future/Q-ReAlign-Pro-9B",
+   "snapshot": "$HOME/.cache/huggingface/hub/models--q-future--Q-ReAlign-Pro-9B/snapshots/cad9fd16568fbbe428f7b19523ba29bdd2c40ce9",
+   "dtype": "torch.bfloat16",
+   "prompt_text": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>How would you rate the quality of this image?<|im_end|>\n<|im_start|>assistant\n<think>\nThe quality of the image is",
+   "level_ids": [
+    8800,
+    1603,
+    6415,
+    7604,
+    3743
+   ],
+   "weights01": [
+    1.0,
+    0.75,
+    0.5,
+    0.25,
+    0.0
+   ],
+   "scale": "1-5",
+   "load_seconds": 8.2
+  }
+ },
+ "monotonic": {
+  "images": [
+   "set5/HR/baby.png",
+   "set5/HR/bird.png",
+   "set14/HR/baboon.png",
+   "set14/HR/zebra.png",
+   "bsd100/HR/101085.png",
+   "bsd100/HR/241048.png",
+   "urban100/HR/img_001.png",
+   "urban100/HR/img_051.png",
+   "div2k_val/HR/0801.png",
+   "div2k_val/HR/0851.png"
+  ],
+  "tolerance": 0.01,
+  "families": {
+   "blur": {
+    "levels": [
+     0.0,
+     0.5,
+     1.0,
+     1.5,
+     2.0,
+     3.0,
+     4.0
+    ],
+    "mean_score_per_level": [
+     4.1212,
+     4.0897,
+     3.3628,
+     2.7379,
+     2.3063,
+     1.6686,
+     1.3117
+    ],
+    "sd_score_per_level": [
+     0.3169,
+     0.2801,
+     0.659,
+     0.7799,
+     0.8114,
+     0.6478,
+     0.5147
+    ],
+    "per_image_spearman_level_vs_score": [
+     -1.0,
+     -1.0,
+     -0.964,
+     -1.0,
+     -1.0,
+     -0.964,
+     -1.0,
+     -1.0,
+     -1.0,
+     -1.0
+    ],
+    "mean_spearman": -0.9928571428571429,
+    "n_images_spearman_le_-0.9": 10,
+    "n_images_strictly_decreasing": 8,
+    "n_images_nonincreasing_within_tol_0.01": 9,
+    "frac_steps_decreasing": 0.9666666666666667,
+    "n_images_decreasing_at_each_step": [
+     8,
+     10,
+     10,
+     10,
+     10,
+     10
+    ],
+    "mean_step_delta": [
+     -0.0315,
+     -0.7269,
+     -0.6249,
+     -0.4316,
+     -0.6377,
+     -0.3569
+    ],
+    "mean_score_first_vs_last": [
+     4.121225214004516,
+     1.3117367695900612
+    ]
+   },
+   "noise": {
+    "levels": [
+     0.0,
+     2.0,
+     4.0,
+     8.0,
+     12.0,
+     20.0,
+     30.0
+    ],
+    "mean_score_per_level": [
+     4.1212,
+     4.114,
+     4.1008,
+     3.9576,
+     3.5623,
+     2.742,
+     2.1525
+    ],
+    "sd_score_per_level": [
+     0.3169,
+     0.3305,
+     0.305,
+     0.2853,
+     0.3939,
+     0.5808,
+     0.5032
+    ],
+    "per_image_spearman_level_vs_score": [
+     -0.964,
+     -0.964,
+     -0.964,
+     -1.0,
+     -1.0,
+     -0.893,
+     -1.0,
+     -0.964,
+     -1.0,
+     -1.0
+    ],
+    "mean_spearman": -0.975,
+    "n_images_spearman_le_-0.9": 9,
+    "n_images_strictly_decreasing": 5,
+    "n_images_nonincreasing_within_tol_0.01": 7,
+    "frac_steps_decreasing": 0.9166666666666666,
+    "n_images_decreasing_at_each_step": [
+     7,
+     9,
+     9,
+     10,
+     10,
+     10
+    ],
+    "mean_step_delta": [
+     -0.0073,
+     -0.0132,
+     -0.1432,
+     -0.3952,
+     -0.8203,
+     -0.5896
+    ],
+    "mean_score_first_vs_last": [
+     4.121225214004516,
+     2.1524737596511843
+    ]
+   },
+   "jpeg": {
+    "levels": [
+     null,
+     90.0,
+     70.0,
+     50.0,
+     30.0,
+     15.0,
+     5.0
+    ],
+    "mean_score_per_level": [
+     4.1212,
+     4.1193,
+     4.1132,
+     4.082,
+     3.937,
+     3.2983,
+     1.3073
+    ],
+    "sd_score_per_level": [
+     0.3169,
+     0.2896,
+     0.2451,
+     0.2349,
+     0.2964,
+     0.5326,
+     0.3311
+    ],
+    "per_image_spearman_level_vs_score": [
+     -1.0,
+     -1.0,
+     -1.0,
+     -0.679,
+     -0.893,
+     -0.679,
+     -0.964,
+     -0.964,
+     -0.893,
+     -0.893
+    ],
+    "mean_spearman": -0.8964285714285716,
+    "n_images_spearman_le_-0.9": 5,
+    "n_images_strictly_decreasing": 3,
+    "n_images_nonincreasing_within_tol_0.01": 4,
+    "frac_steps_decreasing": 0.85,
+    "n_images_decreasing_at_each_step": [
+     6,
+     7,
+     8,
+     10,
+     10,
+     10
+    ],
+    "mean_step_delta": [
+     -0.0019,
+     -0.0062,
+     -0.0311,
+     -0.145,
+     -0.6387,
+     -1.991
+    ],
+    "mean_score_first_vs_last": [
+     4.121225214004516,
+     1.3073088581673802
+    ]
+   }
+  }
+ },
+ "determinism": {
+  "n_images": 40,
+  "repeat_same_batching_max_abs_diff": 0.0,
+  "repeat_bitwise_identical": true,
+  "batch1_vs_batch8_max_abs_diff": 0.013656139373779297,
+  "batch1_vs_batch8_mean_abs_diff": 0.0021894989535212518,
+  "batch1_vs_batch8_srcc": 0.9996247654784242,
+  "shuffled_batches_max_abs_diff": 0.01996588706970215,
+  "score_range": [
+   1.1143896952271461,
+   4.740333795547485
+  ]
+ },
+ "throughput": {
+  "image_size": [
+   512,
+   512
+  ],
+  "n_images": 64,
+  "device": "NVIDIA H100 NVL MIG 3g.47gb",
+  "by_batch_size": {
+   "1": {
+    "img_per_s": 3.38,
+    "sec_per_img": 0.2962,
+    "peak_alloc_GiB": 17.65,
+    "peak_reserved_GiB": 18.25
+   },
+   "2": {
+    "img_per_s": 5.29,
+    "sec_per_img": 0.189,
+    "peak_alloc_GiB": 17.73,
+    "peak_reserved_GiB": 18.25
+   },
+   "4": {
+    "img_per_s": 6.89,
+    "sec_per_img": 0.1451,
+    "peak_alloc_GiB": 17.89,
+    "peak_reserved_GiB": 18.25
+   },
+   "8": {
+    "img_per_s": 7.77,
+    "sec_per_img": 0.1287,
+    "peak_alloc_GiB": 18.21,
+    "peak_reserved_GiB": 18.44
+   },
+   "16": {
+    "img_per_s": 7.71,
+    "sec_per_img": 0.1296,
+    "peak_alloc_GiB": 18.85,
+    "peak_reserved_GiB": 19.26
+   }
+  },
+  "weights_resident_GiB": 17.57
+ }
+}

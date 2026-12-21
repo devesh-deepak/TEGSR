@@ -1,0 +1,765 @@
+{
+ "models": {
+  "ldm_sr": {
+   "completion": {
+    "set5": {
+     "done": 5,
+     "total": 5,
+     "core_done": 5,
+     "core_total": 5
+    },
+    "set14": {
+     "done": 14,
+     "total": 14,
+     "core_done": 14,
+     "core_total": 14
+    },
+    "bsd100": {
+     "done": 40,
+     "total": 100,
+     "core_done": 40,
+     "core_total": 40
+    },
+    "urban100": {
+     "done": 40,
+     "total": 100,
+     "core_done": 40,
+     "core_total": 40
+    },
+    "div2k_val": {
+     "done": 40,
+     "total": 100,
+     "core_done": 40,
+     "core_total": 40
+    },
+    "textprobe": {
+     "done": 54,
+     "total": 600,
+     "core_done": 0,
+     "core_total": 0
+    }
+   },
+   "sec_per_img": {
+    "set5": {
+     "mean": 2.323,
+     "median": 2.154,
+     "n": 5
+    },
+    "set14": {
+     "mean": 3.284,
+     "median": 3.423,
+     "n": 14
+    },
+    "bsd100": {
+     "mean": 3.255,
+     "median": 3.513,
+     "n": 40
+    },
+    "urban100": {
+     "mean": 4.295,
+     "median": 4.365,
+     "n": 40
+    },
+    "div2k_val": {
+     "mean": 5.294,
+     "median": 5.569,
+     "n": 40
+    },
+    "textprobe": {
+     "mean": 4.251,
+     "median": 4.372,
+     "n": 54
+    },
+    "all": {
+     "mean": 4.15,
+     "median": 4.231,
+     "n": 193
+    }
+   },
+   "settings": {
+    "model_id": "ldm_sr",
+    "base": "ldm_sr",
+    "seed_variant": "s1",
+    "seed_rule": "zlib.crc32(stem) % 2**31",
+    "settings": {
+     "pipeline": "diffusers LDMSuperResolutionPipeline",
+     "steps": 100,
+     "eta": 1.0,
+     "scheduler": "DDIM",
+     "guidance": "none (unconditional on text; conditioned on the LR image by channel concat)",
+     "dtype": "fp32",
+     "pad_multiple": 32,
+     "weights": "$HOME/.cache/huggingface/hub/models--CompVis--ldm-super-resolution-4x-openimages/snapshots/0b55ddf931a8e3a1b426b3a50ddcf325ff84f668"
+    },
+    "host": "master",
+    "python": "3.12.7",
+    "torch": "2.10.0+cu128",
+    "cuda_visible_devices": "1",
+    "gpu": "NVIDIA H100 NVL",
+    "model_load_s": 9.9,
+    "started": "2026-12-10 20:24:01",
+    "ver_diffusers": "0.36.0",
+    "ver_transformers": "4.56.0",
+    "ver_accelerate": "1.13.0",
+    "ver_peft": "0.18.1",
+    "ver_numpy": "2.4.4",
+    "ver_PIL": "12.2.0"
+   }
+  },
+  "ldm_sr_s2": {
+   "completion": {
+    "set5": {
+     "done": 5,
+     "total": 5,
+     "core_done": 5,
+     "core_total": 5
+    },
+    "set14": {
+     "done": 14,
+     "total": 14,
+     "core_done": 14,
+     "core_total": 14
+    },
+    "bsd100": {
+     "done": 0,
+     "total": 100,
+     "core_done": 0,
+     "core_total": 40
+    },
+    "urban100": {
+     "done": 0,
+     "total": 100,
+     "core_done": 0,
+     "core_total": 40
+    },
+    "div2k_val": {
+     "done": 0,
+     "total": 100,
+     "core_done": 0,
+     "core_total": 40
+    },
+    "textprobe": {
+     "done": 0,
+     "total": 600,
+     "core_done": 0,
+     "core_total": 0
+    }
+   },
+   "sec_per_img": {
+    "set5": {
+     "mean": 4.849,
+     "median": 4.505,
+     "n": 5
+    },
+    "set14": {
+     "mean": 5.093,
+     "median": 5.381,
+     "n": 14
+    },
+    "all": {
+     "mean": 5.029,
+     "median": 5.34,
+     "n": 19
+    }
+   },
+   "settings": {
+    "model_id": "ldm_sr_s2",
+    "base": "ldm_sr",
+    "seed_variant": "s2",
+    "seed_rule": "zlib.crc32(stem + '|s2') % 2**31",
+    "settings": {
+     "pipeline": "diffusers LDMSuperResolutionPipeline",
+     "steps": 100,
+     "eta": 1.0,
+     "scheduler": "DDIM",
+     "guidance": "none (unconditional on text; conditioned on the LR image by channel concat)",
+     "dtype": "fp32",
+     "pad_multiple": 32,
+     "weights": "$HOME/.cache/huggingface/hub/models--CompVis--ldm-super-resolution-4x-openimages/snapshots/0b55ddf931a8e3a1b426b3a50ddcf325ff84f668"
+    },
+    "host": "master",
+    "python": "3.12.7",
+    "torch": "2.10.0+cu128",
+    "cuda_visible_devices": "1",
+    "gpu": "NVIDIA H100 NVL",
+    "model_load_s": 9.7,
+    "started": "2026-12-10 20:26:12",
+    "ver_diffusers": "0.36.0",
+    "ver_transformers": "4.56.0",
+    "ver_accelerate": "1.13.0",
+    "ver_peft": "0.18.1",
+    "ver_numpy": "2.4.4",
+    "ver_PIL": "12.2.0"
+   }
+  },
+  "osediff": {
+   "completion": {
+    "set5": {
+     "done": 5,
+     "total": 5,
+     "core_done": 5,
+     "core_total": 5
+    },
+    "set14": {
+     "done": 14,
+     "total": 14,
+     "core_done": 14,
+     "core_total": 14
+    },
+    "bsd100": {
+     "done": 40,
+     "total": 100,
+     "core_done": 40,
+     "core_total": 40
+    },
+    "urban100": {
+     "done": 40,
+     "total": 100,
+     "core_done": 40,
+     "core_total": 40
+    },
+    "div2k_val": {
+     "done": 40,
+     "total": 100,
+     "core_done": 40,
+     "core_total": 40
+    },
+    "textprobe": {
+     "done": 39,
+     "total": 600,
+     "core_done": 0,
+     "core_total": 0
+    }
+   },
+   "sec_per_img": {
+    "set5": {
+     "mean": 0.429,
+     "median": 0.273,
+     "n": 5
+    },
+    "set14": {
+     "mean": 0.295,
+     "median": 0.285,
+     "n": 14
+    },
+    "bsd100": {
+     "mean": 0.347,
+     "median": 0.347,
+     "n": 40
+    },
+    "urban100": {
+     "mean": 0.265,
+     "median": 0.269,
+     "n": 40
+    },
+    "div2k_val": {
+     "mean": 0.267,
+     "median": 0.272,
+     "n": 40
+    },
+    "textprobe": {
+     "mean": 0.651,
+     "median": 0.636,
+     "n": 39
+    },
+    "all": {
+     "mean": 0.375,
+     "median": 0.283,
+     "n": 178
+    }
+   },
+   "settings": {
+    "model_id": "osediff",
+    "base": "osediff",
+    "seed_variant": "s1",
+    "seed_rule": "zlib.crc32(stem) % 2**31",
+    "settings": {
+     "prompt": "",
+     "align_method": "adain",
+     "process_size": 512,
+     "upscale": 4,
+     "mixed_precision": "fp16",
+     "merge_and_unload_lora": false,
+     "vae_decoder_tiled_size": 224,
+     "vae_encoder_tiled_size": 1024,
+     "latent_tiled_size": 96,
+     "latent_tiled_overlap": 32,
+     "method": "OSEDiff (cswry/OSEDiff), one step (t=999)",
+     "code": "$SRQ_SCR/work/sr_diffusion/ext/OSEDiff",
+     "sd21_base": "$HOME/.cache/huggingface/hub/models--Manojb--stable-diffusion-2-1-base/snapshots/0094d483a120f3f33dafbd187ea4aa60d10de75c",
+     "osediff_pkl": "$SRQ_SCR/work/sr_diffusion/ext/OSEDiff/preset/models/osediff.pkl",
+     "ram": "$HOME/.cache/huggingface/hub/models--xinyu1205--recognize_anything_model/snapshots/ebc52dc741e86466202a5ab8ab22eae6e7d48bf1/ram_swin_large_14m.pth",
+     "dtype": "fp16",
+     "dape_resize": "Resize((384,384), antialias=False)",
+     "lr_small_side_rule": "LR side < 128 -> enlarge by 128/min(side) first (official), output resized back (bicubic)"
+    },
+    "host": "master",
+    "python": "3.9.21",
+    "torch": "2.4.0",
+    "cuda_visible_devices": "1",
+    "gpu": "NVIDIA H100 NVL",
+    "model_load_s": 38.0,
+    "started": "2026-12-10 20:14:32",
+    "ver_diffusers": "0.25.0",
+    "ver_transformers": "4.28.1",
+    "ver_accelerate": "1.10.1",
+    "ver_peft": "0.9.0",
+    "ver_numpy": "2.0.2",
+    "ver_PIL": "9.5.0"
+   }
+  },
+  "resshift": {
+   "completion": {
+    "set5": {
+     "done": 5,
+     "total": 5,
+     "core_done": 5,
+     "core_total": 5
+    },
+    "set14": {
+     "done": 14,
+     "total": 14,
+     "core_done": 14,
+     "core_total": 14
+    },
+    "bsd100": {
+     "done": 100,
+     "total": 100,
+     "core_done": 40,
+     "core_total": 40
+    },
+    "urban100": {
+     "done": 100,
+     "total": 100,
+     "core_done": 40,
+     "core_total": 40
+    },
+    "div2k_val": {
+     "done": 100,
+     "total": 100,
+     "core_done": 40,
+     "core_total": 40
+    },
+    "textprobe": {
+     "done": 600,
+     "total": 600,
+     "core_done": 0,
+     "core_total": 0
+    }
+   },
+   "sec_per_img": {
+    "set5": {
+     "mean": 1.002,
+     "median": 0.9,
+     "n": 5
+    },
+    "set14": {
+     "mean": 0.878,
+     "median": 0.893,
+     "n": 14
+    },
+    "bsd100": {
+     "mean": 0.949,
+     "median": 0.905,
+     "n": 100
+    },
+    "urban100": {
+     "mean": 0.996,
+     "median": 1.059,
+     "n": 100
+    },
+    "div2k_val": {
+     "mean": 0.994,
+     "median": 1.059,
+     "n": 100
+    },
+    "textprobe": {
+     "mean": 0.921,
+     "median": 0.942,
+     "n": 600
+    },
+    "all": {
+     "mean": 0.94,
+     "median": 0.941,
+     "n": 919
+    }
+   },
+   "settings": {
+    "model_id": "resshift",
+    "base": "resshift",
+    "seed_variant": "s1",
+    "seed_rule": "zlib.crc32(stem) % 2**31",
+    "settings": {
+     "method": "ResShift bicubic x4 (zsyOAOA/ResShift, config bicx4_swinunet_lpips.yaml)",
+     "steps": 4,
+     "schedule": "exponential power 0.3, kappa 2.0, etas_end 0.99, predict xstart, latent (VQ-f4)",
+     "guidance": "none",
+     "dtype": "fp16 autocast",
+     "pad_multiple": 64,
+     "chop_size": 512,
+     "n_params_unet_and_vqae": [
+      118593583,
+      55322782
+     ],
+     "code": "$SRQ_SCR/work/sr_diffusion/ext/ResShift",
+     "weights": "$SRQ_SCR/work/sr_diffusion/weights/resshift"
+    },
+    "host": "master",
+    "python": "3.12.7",
+    "torch": "2.10.0+cu128",
+    "cuda_visible_devices": "1",
+    "gpu": "NVIDIA H100 NVL",
+    "model_load_s": 10.4,
+    "started": "2026-12-10 20:15:51",
+    "ver_diffusers": "0.36.0",
+    "ver_transformers": "4.56.0",
+    "ver_accelerate": "1.13.0",
+    "ver_peft": "0.18.1",
+    "ver_numpy": "2.4.4",
+    "ver_PIL": "12.2.0"
+   }
+  },
+  "sd_x4": {
+   "completion": {
+    "set5": {
+     "done": 5,
+     "total": 5,
+     "core_done": 5,
+     "core_total": 5
+    },
+    "set14": {
+     "done": 14,
+     "total": 14,
+     "core_done": 14,
+     "core_total": 14
+    },
+    "bsd100": {
+     "done": 40,
+     "total": 100,
+     "core_done": 40,
+     "core_total": 40
+    },
+    "urban100": {
+     "done": 40,
+     "total": 100,
+     "core_done": 40,
+     "core_total": 40
+    },
+    "div2k_val": {
+     "done": 40,
+     "total": 100,
+     "core_done": 40,
+     "core_total": 40
+    },
+    "textprobe": {
+     "done": 37,
+     "total": 600,
+     "core_done": 0,
+     "core_total": 0
+    }
+   },
+   "sec_per_img": {
+    "set5": {
+     "mean": 4.88,
+     "median": 4.425,
+     "n": 5
+    },
+    "set14": {
+     "mean": 5.614,
+     "median": 6.066,
+     "n": 14
+    },
+    "bsd100": {
+     "mean": 5.51,
+     "median": 5.239,
+     "n": 40
+    },
+    "urban100": {
+     "mean": 6.678,
+     "median": 6.684,
+     "n": 40
+    },
+    "div2k_val": {
+     "mean": 6.301,
+     "median": 6.43,
+     "n": 40
+    },
+    "textprobe": {
+     "mean": 4.712,
+     "median": 4.503,
+     "n": 37
+    },
+    "all": {
+     "mean": 5.778,
+     "median": 6.009,
+     "n": 176
+    }
+   },
+   "settings": {
+    "model_id": "sd_x4",
+    "base": "sd_x4",
+    "seed_variant": "s1",
+    "seed_rule": "zlib.crc32(stem) % 2**31",
+    "settings": {
+     "pipeline": "diffusers StableDiffusionUpscalePipeline",
+     "prompt": "a photo",
+     "negative_prompt": "",
+     "steps": 75,
+     "guidance_scale": 9.0,
+     "noise_level": 20,
+     "eta": 0.0,
+     "scheduler": "DDIM (v-prediction)",
+     "low_res_scheduler": "DDPM",
+     "dtype": "fp16 (VAE decode upcast to fp32)",
+     "safety_checker": null,
+     "watermarker": null,
+     "pad_multiple": 8,
+     "weights": "$SRQ_SCR/work/sr_diffusion/weights/sd_x4"
+    },
+    "host": "master",
+    "python": "3.12.7",
+    "torch": "2.10.0+cu128",
+    "cuda_visible_devices": "1",
+    "gpu": "NVIDIA H100 NVL",
+    "model_load_s": 12.8,
+    "started": "2026-12-10 20:25:40",
+    "ver_diffusers": "0.36.0",
+    "ver_transformers": "4.56.0",
+    "ver_accelerate": "1.13.0",
+    "ver_peft": "0.18.1",
+    "ver_numpy": "2.4.4",
+    "ver_PIL": "12.2.0"
+   }
+  },
+  "sd_x4_s2": {
+   "completion": {
+    "set5": {
+     "done": 5,
+     "total": 5,
+     "core_done": 5,
+     "core_total": 5
+    },
+    "set14": {
+     "done": 14,
+     "total": 14,
+     "core_done": 14,
+     "core_total": 14
+    },
+    "bsd100": {
+     "done": 40,
+     "total": 100,
+     "core_done": 40,
+     "core_total": 40
+    },
+    "urban100": {
+     "done": 40,
+     "total": 100,
+     "core_done": 40,
+     "core_total": 40
+    },
+    "div2k_val": {
+     "done": 40,
+     "total": 100,
+     "core_done": 40,
+     "core_total": 40
+    },
+    "textprobe": {
+     "done": 0,
+     "total": 600,
+     "core_done": 0,
+     "core_total": 0
+    }
+   },
+   "sec_per_img": {
+    "set5": {
+     "mean": 5.469,
+     "median": 4.89,
+     "n": 5
+    },
+    "set14": {
+     "mean": 6.431,
+     "median": 6.994,
+     "n": 14
+    },
+    "bsd100": {
+     "mean": 5.388,
+     "median": 5.443,
+     "n": 40
+    },
+    "urban100": {
+     "mean": 7.298,
+     "median": 7.091,
+     "n": 40
+    },
+    "div2k_val": {
+     "mean": 7.167,
+     "median": 7.146,
+     "n": 40
+    },
+    "all": {
+     "mean": 6.557,
+     "median": 7.07,
+     "n": 139
+    }
+   },
+   "settings": {
+    "model_id": "sd_x4_s2",
+    "base": "sd_x4",
+    "seed_variant": "s2",
+    "seed_rule": "zlib.crc32(stem + '|s2') % 2**31",
+    "settings": {
+     "pipeline": "diffusers StableDiffusionUpscalePipeline",
+     "prompt": "a photo",
+     "negative_prompt": "",
+     "steps": 75,
+     "guidance_scale": 9.0,
+     "noise_level": 20,
+     "eta": 0.0,
+     "scheduler": "DDIM (v-prediction)",
+     "low_res_scheduler": "DDPM",
+     "dtype": "fp16 (VAE decode upcast to fp32)",
+     "safety_checker": null,
+     "watermarker": null,
+     "pad_multiple": 8,
+     "weights": "$SRQ_SCR/work/sr_diffusion/weights/sd_x4"
+    },
+    "host": "master",
+    "python": "3.12.7",
+    "torch": "2.10.0+cu128",
+    "cuda_visible_devices": "1",
+    "gpu": "NVIDIA H100 NVL",
+    "model_load_s": 12.7,
+    "started": "2026-12-10 20:08:32",
+    "ver_diffusers": "0.36.0",
+    "ver_transformers": "4.56.0",
+    "ver_accelerate": "1.13.0",
+    "ver_peft": "0.18.1",
+    "ver_numpy": "2.4.4",
+    "ver_PIL": "12.2.0"
+   }
+  },
+  "seesr": {
+   "completion": {
+    "set5": {
+     "done": 5,
+     "total": 5,
+     "core_done": 5,
+     "core_total": 5
+    },
+    "set14": {
+     "done": 14,
+     "total": 14,
+     "core_done": 14,
+     "core_total": 14
+    },
+    "bsd100": {
+     "done": 40,
+     "total": 100,
+     "core_done": 40,
+     "core_total": 40
+    },
+    "urban100": {
+     "done": 40,
+     "total": 100,
+     "core_done": 40,
+     "core_total": 40
+    },
+    "div2k_val": {
+     "done": 40,
+     "total": 100,
+     "core_done": 40,
+     "core_total": 40
+    },
+    "textprobe": {
+     "done": 2,
+     "total": 600,
+     "core_done": 0,
+     "core_total": 0
+    }
+   },
+   "sec_per_img": {
+    "set5": {
+     "mean": 7.854,
+     "median": 7.468,
+     "n": 5
+    },
+    "set14": {
+     "mean": 7.912,
+     "median": 7.621,
+     "n": 14
+    },
+    "bsd100": {
+     "mean": 11.681,
+     "median": 11.855,
+     "n": 40
+    },
+    "urban100": {
+     "mean": 10.903,
+     "median": 10.799,
+     "n": 40
+    },
+    "div2k_val": {
+     "mean": 10.225,
+     "median": 10.377,
+     "n": 40
+    },
+    "textprobe": {
+     "mean": 19.812,
+     "median": 19.812,
+     "n": 2
+    },
+    "all": {
+     "mean": 10.653,
+     "median": 10.649,
+     "n": 141
+    }
+   },
+   "settings": {
+    "model_id": "seesr",
+    "base": "seesr",
+    "seed_variant": "s1",
+    "seed_rule": "zlib.crc32(stem) % 2**31",
+    "settings": {
+     "num_inference_steps": 50,
+     "guidance_scale": 5.5,
+     "conditioning_scale": 1.0,
+     "start_point": "lr",
+     "added_prompt": "clean, high-resolution, 8k",
+     "negative_prompt": "dotted, noise, blur, lowres, smooth",
+     "prompt": "",
+     "align_method": "adain",
+     "process_size": 512,
+     "upscale": 4,
+     "mixed_precision": "fp16",
+     "vae_decoder_tiled_size": 224,
+     "vae_encoder_tiled_size": 1024,
+     "latent_tiled_size": 96,
+     "latent_tiled_overlap": 4,
+     "start_steps": 999,
+     "blending_alpha": 1.0,
+     "method": "SeeSR (cswry/SeeSR)",
+     "code": "$SRQ_SCR/work/sr_diffusion/ext/SeeSR",
+     "sd2_base": "$HOME/.cache/huggingface/hub/models--Manojb--stable-diffusion-2-base/snapshots/64bf7b4f10eee35494b38d55c06c0c78cf8b44d0",
+     "seesr_weights": "$HOME/.cache/huggingface/hub/models--CSWRY--SeeSR/snapshots/7bc487abbaeb6efb60565ec54755bbe149c57042",
+     "ram": "$HOME/.cache/huggingface/hub/models--xinyu1205--recognize_anything_model/snapshots/ebc52dc741e86466202a5ab8ab22eae6e7d48bf1/ram_swin_large_14m.pth",
+     "dtype": "fp16 autocast + xformers",
+     "dape_resize": "Resize((384,384), antialias=False)",
+     "lr_small_side_rule": "LR side < 128 -> enlarge by 128/min(side) first (official), output resized back (bicubic)"
+    },
+    "host": "master",
+    "python": "3.9.21",
+    "torch": "2.4.0",
+    "cuda_visible_devices": "1",
+    "gpu": "NVIDIA H100 NVL",
+    "model_load_s": 41.6,
+    "started": "2026-12-10 20:14:36",
+    "ver_diffusers": "0.21.0",
+    "ver_transformers": "4.25.0",
+    "ver_accelerate": "1.10.1",
+    "ver_xformers": "0.0.27.post2+cu118",
+    "ver_numpy": "2.0.2",
+    "ver_PIL": "11.1.0"
+   }
+  }
+ }
+}

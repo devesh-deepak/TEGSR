@@ -1,0 +1,86 @@
+better
+better
+Bicubic
+EDSR
+RRDB-PSNR
+SwinIR-M
+Swin2SR
+HAT-L
+BSRNet
+Real-ESRNet
+ESRGAN
+BSRGAN
+Real-ESRGAN
+SwinIR-GAN
+LDM-SR
+SD-x4
+ResShift
+OSEDiff
+SeeSR
+PSNR-Y (dB)
+23
+24
+25
+26
+27
+28
+29
+30
+MUSIQ
+20
+30
+40
+50
+60
+70
+80
+better
+better
+Bicubic
+EDSR
+RRDB-PSNR
+SwinIR-M
+Swin2SR
+HAT-L
+BSRNet
+Real-ESRNet
+ESRGAN
+BSRGAN
+Real-ESRGAN
+SwinIR-GAN
+LDM-SR
+SD-x4
+ResShift
+OSEDiff
+SeeSR
+LPIPS (AlexNet, reversed)
+0.05
+0.10
+0.15
+0.20
+0.25
+0.30
+0.35
+0.40
+0.45
+0.50
+0.55
+NIQE (reversed)
+3
+4
+5
+6
+7
+8
+9
+(a)
+PSNR-Y against MUSIQ
+17 models, mean over 139 images
+(b)
+LPIPS against NIQE
+same models and images
+Regression (MSE/L1)
+GAN
+Diffusion
+Interpolation
+Pareto front (non-dominated models)

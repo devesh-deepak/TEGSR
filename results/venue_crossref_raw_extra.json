@@ -1,0 +1,215 @@
+{
+ "IEEE Trans. Consumer Electronics": {
+  "issn": "0098-3063",
+  "total_articles_2024_2026": 3156,
+  "sr_title_count": 21,
+  "sr_by_year": {
+   "2024": 6,
+   "2025": 6,
+   "2026": 9
+  },
+  "srqa_title_count": 0,
+  "iqa_title_count": 7,
+  "total_returned_sr_query": 32,
+  "crossref_total_for_query": 32,
+  "srqa_examples": [],
+  "iqa_examples": [
+   {
+    "doi": "10.1109/tce.2025.3588475",
+    "title": "Dark Channel Difference Driven Dehazed Image Quality Assessment With Progressive Injection",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tce.2026.3745975",
+    "title": "Multi-Grained Distortion-Decoupled Interaction for No-Reference Point Cloud Quality Assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tce.2026.3693751",
+    "title": "A Reference-Free Framework for Stereoscopic Image Quality Evaluation Using Wavelet and Sharpness Features of Scene Components",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tce.2024.3482560",
+    "title": "ResFNN: Residual Structure-Based Feedforward Neural Network for Action Quality Assessment in Sports Consumer Electronics",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tce.2025.3535668",
+    "title": "An Advanced Denoising Technique for Low-Dose CBCT Imaging: Enhancing Image Quality and Consumer Safety in Dental Diagnostics",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tce.2025.3620363",
+    "title": "Quality Assessment of Audiovisual Communication in Videotelephony: New ITU-T P.940 and P Suppl.31",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tce.2024.3412101",
+    "title": "A Low-Cost Vegetable Quality Assessment System Based on Microscopy Images in Deep Learning Edge Computing: A Pilot Study on Potato Tuber",
+    "year": 2024
+   }
+  ]
+ },
+ "IEEE TETCI": {
+  "issn": "2471-285X",
+  "total_articles_2024_2026": 1176,
+  "sr_title_count": 14,
+  "sr_by_year": {
+   "2024": 3,
+   "2025": 5,
+   "2026": 6
+  },
+  "srqa_title_count": 0,
+  "iqa_title_count": 6,
+  "total_returned_sr_query": 18,
+  "crossref_total_for_query": 18,
+  "srqa_examples": [],
+  "iqa_examples": [
+   {
+    "doi": "10.1109/tetci.2026.3688153",
+    "title": "SageIQ: Scene-Graph-Guided Blind Image Quality Assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tetci.2025.3574579",
+    "title": "PPD-IQA: A Bottom-Up and Top-Down Combined Approach for Blind Image Quality Assessment via Prototype-Prompted Disentangling",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tetci.2023.3341333",
+    "title": "Spatio-Temporal Feature Integration for Quality Assessment of Stitched Omnidirectional Images",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tetci.2026.3722287",
+    "title": "Learning Luminance-Chrominance Statistics From Pseudo-Raw-Enhanced Pairs for Blind Quality Assessment of Underwater Images",
+    "year": 2026
+   },
+   {
+    "doi": "10.1109/tetci.2024.3452748",
+    "title": "Multi-Hop Reasoning With Relation Based Node Quality Evaluation for Sparse Medical Knowledge Graph",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tetci.2024.3462486",
+    "title": "Dual-Scale Attributed Graph Transformer for Extracting Spatial-Temporal Features With Applications in Quality Index Prediction",
+    "year": 2025
+   }
+  ]
+ },
+ "Information Fusion": {
+  "issn": "1566-2535",
+  "total_articles_2024_2026": 2282,
+  "sr_title_count": 19,
+  "sr_by_year": {
+   "2024": 6,
+   "2025": 5,
+   "2026": 8
+  },
+  "srqa_title_count": 0,
+  "iqa_title_count": 3,
+  "total_returned_sr_query": 34,
+  "crossref_total_for_query": 34,
+  "srqa_examples": [],
+  "iqa_examples": [
+   {
+    "doi": "10.1016/j.inffus.2026.104257",
+    "title": "SP-UIQA: Fusion segmentation priors and multi-scale features for underwater image quality assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.inffus.2026.104441",
+    "title": "A language-guided visual feature learning strategy for multimodal teacher action quality assessment",
+    "year": 2026
+   },
+   {
+    "doi": "10.1016/j.inffus.2024.102814",
+    "title": "Self-supervised learning-based multi-source spectral fusion for fruit quality evaluation: A case study in mango fruit ripeness prediction",
+    "year": 2025
+   }
+  ]
+ },
+ "IT Professional (IQA check)": {
+  "error": "no results"
+ },
+ "IEEE Trans. Instrumentation & Measurement": {
+  "issn": "0018-9456",
+  "total_articles_2024_2026": 9538,
+  "sr_title_count": 38,
+  "sr_by_year": {
+   "2024": 13,
+   "2025": 19,
+   "2026": 6
+  },
+  "srqa_title_count": 1,
+  "iqa_title_count": 33,
+  "total_returned_sr_query": 182,
+  "crossref_total_for_query": 182,
+  "srqa_examples": [
+   {
+    "doi": "10.1109/tim.2025.3602540",
+    "title": "Asymmetric Dual-Branch Network for Gravity Anomaly Reference Map Super-Resolution in Underwater Gravity Matching Navigation",
+    "year": 2025
+   }
+  ],
+  "iqa_examples": [
+   {
+    "doi": "10.1109/tim.2023.3346519",
+    "title": "Efficient Deep-Detector Image Quality Assessment Based on Knowledge Distillation",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tim.2023.3345908",
+    "title": "Perceptual Information Completion-Based Siamese Omnidirectional Image Quality Assessment Network",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tim.2023.3338657",
+    "title": "Underwater Image Quality Assessment Based on Multiscale and Antagonistic Energy",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tim.2025.3551432",
+    "title": "Toward Top-Down Stereo Image Quality Assessment via Stereo Attention",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tim.2025.3584161",
+    "title": "Multidimension Attention Network for Full-Reference Light Field Image Quality Assessment",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tim.2024.3485447",
+    "title": "Saliency-Guided No-Reference Omnidirectional Image Quality Assessment via Scene Content Perceiving",
+    "year": 2024
+   },
+   {
+    "doi": "10.1109/tim.2025.3571161",
+    "title": "Panoramic Image Quality Assessment Based on Scanpath Prediction and Bidimensional Feature Representation",
+    "year": 2025
+   },
+   {
+    "doi": "10.1109/tim.2024.3403169",
+    "title": "A Multibranch Network With Multilayer Feature Fusion for No-Reference Image Quality Assessment",
+    "year": 2024
+   }
+  ]
+ },
+ "Image Processing On Line / misc skip": {
+  "issn": "2105-1232",
+  "total_articles_2024_2026": 32,
+  "sr_title_count": 2,
+  "sr_by_year": {
+   "2024": 1,
+   "2025": 0,
+   "2026": 1
+  },
+  "srqa_title_count": 0,
+  "iqa_title_count": 0,
+  "total_returned_sr_query": 2,
+  "crossref_total_for_query": 2,
+  "srqa_examples": [],
+  "iqa_examples": []
+ }
+}

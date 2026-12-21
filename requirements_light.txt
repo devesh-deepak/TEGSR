@@ -1,0 +1,7 @@
+# Enough to regenerate the tables, the interval file, the data figures, the results digest and the claims audit from results/ (Python 3.12, no GPU, no torch).
+# The diagrams (code/build_diagrams.py) also need pdflatex (TeX Live with tikz, charter and newtx) and pdftoppm of poppler on the PATH. The qualitative figures need the benchmark and SR images in workdir/.
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+matplotlib==3.10.8
+pillow==12.2.0

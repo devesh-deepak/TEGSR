@@ -1,0 +1,5 @@
+dataset,n_contents,share_gt_not_best,median_gt_rank,note
+sriqa_bench,100,0.4,1.0,GT ranked among GT + 10 SR outputs by complete pairwise comparisons
+rqi/DIV2K,100,0.06,,Thurstone scores; GT is one of 8 items
+rqi/DRealSR,93,0.4516129032258065,,Thurstone scores; GT is one of 8 items
+rqi/RealSR,100,0.14,,Thurstone scores; GT is one of 8 items

@@ -1,0 +1,835 @@
+file,column,type,description
+M_01_models.csv,model,text,"SR model key, see M_01_models.csv (hr = the ground truth itself)"
+M_01_models.csv,model_name,text,display name
+M_01_models.csv,family,text,"model family, interpolation, regression, gan or diffusion"
+M_01_models.csv,degradation,text,"matched = trained for the bicubic x4 degradation of the benchmark, mismatched = trained for blind or real-world degradations"
+M_01_models.csv,in_benchmark,boolean,run on the 139 core benchmark images
+M_01_models.csv,in_text_probe,boolean,run on the 600 text-probe images
+M_01_models.csv,in_flaw_experiment,boolean,one of the 10 models scored against flawed references (D2)
+M_01_models.csv,second_seed,boolean,"run a second time with sampling seed 2 (noise floor of D2, seed stability of H1)"
+M_01_models.csv,pool_matched_gen4,boolean,member of the selection pool of the four matched generative models
+M_01_models.csv,pool_generative9,boolean,member of the pool of the nine generative models
+M_01_models.csv,pool_matched10,boolean,member of the pool of the ten matched models
+M_01_models.csv,pool_all17,boolean,member of the pool of all 17 models
+M_01_models.csv,architecture,text,network architecture (regression and GAN networks)
+M_01_models.csv,params_M,number,parameters in millions
+M_01_models.csv,training_data,text,training data of the released weights
+M_01_models.csv,training_loss,text,training loss of the released weights
+M_01_models.csv,licence,text,licence of the released weights
+M_02_metrics.csv,metric,text,"metric key, see M_02_metrics.csv"
+M_02_metrics.csv,metric_name,text,display name of the metric as in the article
+M_02_metrics.csv,metric_class,text,"FR, NR, similarity or consistency, VLM, A-FINE or composite"
+M_02_metrics.csv,direction,integer,"+1 if higher is better, -1 if lower is better; analyses multiply by the direction so that higher is better"
+M_02_metrics.csv,counted_in_29,boolean,one of the 29 metrics counted in the article
+M_02_metrics.csv,leakage_control,boolean,PIPAL-trained variant used as leakage control on PIPAL
+M_02_metrics.csv,implementation,text,engine and pyiqa key
+M_02_metrics.csv,what,text,what the metric measures
+M_02_metrics.csv,inputs,text,input conventions
+M_02_metrics.csv,weights,text,weight files loaded
+M_02_metrics.csv,training_data,text,training data of the weights
+M_02_metrics.csv,leakage,text,"datasets whose images or labels the weights were fitted on, separated by semicolons"
+H1_01_benchmark_per_image.csv,model,text,"SR model key, see M_01_models.csv (hr = the ground truth itself)"
+H1_01_benchmark_per_image.csv,family,text,"model family, interpolation, regression, gan or diffusion"
+H1_01_benchmark_per_image.csv,dataset,text,dataset key
+H1_01_benchmark_per_image.csv,image_id,text,image file name without extension within the dataset
+H1_01_benchmark_per_image.csv,in_lite_subset,boolean,True for the 49 lite images on which NRQM and PI were computed
+H1_01_benchmark_per_image.csv,psnr_y,number,"PSNR (FR), raw value, higher is better"
+H1_01_benchmark_per_image.csv,ssim_y,number,"SSIM (FR), raw value, higher is better"
+H1_01_benchmark_per_image.csv,ms_ssim,number,"MS-SSIM (FR), raw value, higher is better"
+H1_01_benchmark_per_image.csv,fsim,number,"FSIM (FR), raw value, higher is better"
+H1_01_benchmark_per_image.csv,lpips_alex,number,"LPIPS (FR), raw value, lower is better"
+H1_01_benchmark_per_image.csv,lpips_vgg,number,"LPIPS-VGG (FR), raw value, lower is better"
+H1_01_benchmark_per_image.csv,dists,number,"DISTS (FR), raw value, lower is better"
+H1_01_benchmark_per_image.csv,topiq_fr,number,"TOPIQ-FR (FR), raw value, higher is better"
+H1_01_benchmark_per_image.csv,pieapp,number,"PieAPP (FR), raw value, lower is better"
+H1_01_benchmark_per_image.csv,niqe,number,"NIQE (NR), raw value, lower is better"
+H1_01_benchmark_per_image.csv,brisque,number,"BRISQUE (NR), raw value, lower is better"
+H1_01_benchmark_per_image.csv,nrqm,number,"NRQM (NR), raw value, higher is better"
+H1_01_benchmark_per_image.csv,pi,number,"PI (NR), raw value, lower is better"
+H1_01_benchmark_per_image.csv,musiq,number,"MUSIQ (NR), raw value, higher is better"
+H1_01_benchmark_per_image.csv,maniqa,number,"MANIQA (NR), raw value, higher is better"
+H1_01_benchmark_per_image.csv,clipiqa,number,"CLIP-IQA (NR), raw value, higher is better"
+H1_01_benchmark_per_image.csv,clipiqa_plus,number,"CLIP-IQA+ (NR), raw value, higher is better"
+H1_01_benchmark_per_image.csv,topiq_nr,number,"TOPIQ-NR (NR), raw value, higher is better"
+H1_01_benchmark_per_image.csv,liqe,number,"LIQE (NR), raw value, higher is better"
+H1_01_benchmark_per_image.csv,arniqa,number,"ARNIQA (NR), raw value, higher is better"
+H1_01_benchmark_per_image.csv,qualiclip,number,"QualiCLIP (NR), raw value, higher is better"
+H1_01_benchmark_per_image.csv,dino_sim_hr,number,"DINO-sim (similarity or consistency), raw value, higher is better"
+H1_01_benchmark_per_image.csv,dino_dense_hr,number,"DINO-dense (similarity or consistency), raw value, higher is better"
+H1_01_benchmark_per_image.csv,clip_sim_hr,number,"CLIP-sim (similarity or consistency), raw value, higher is better"
+H1_01_benchmark_per_image.csv,lr_cons_psnr,number,"LR-cons. (similarity or consistency), raw value, higher is better"
+H1_01_benchmark_per_image.csv,dino_sim_lr,number,"DINO-sim(LR) (similarity or consistency), raw value, higher is better"
+H1_01_benchmark_per_image.csv,ntire25_img,number,"NTIRE-25 score (composite), raw value, higher is better"
+H1_01_benchmark_per_image.csv,afine_all,number,"A-FINE (A-FINE), raw value, lower is better"
+H1_01_benchmark_per_image.csv,afine_fr,number,"A-FINE fidelity term (A-FINE), raw value, lower is better"
+H1_01_benchmark_per_image.csv,afine_nr,number,"A-FINE naturalness term (A-FINE), raw value, lower is better"
+H1_02_benchmark_model_means.csv,metric,text,"metric key, see M_02_metrics.csv"
+H1_02_benchmark_model_means.csv,metric_name,text,display name of the metric as in the article
+H1_02_benchmark_model_means.csv,model,text,"SR model key, see M_01_models.csv (hr = the ground truth itself)"
+H1_02_benchmark_model_means.csv,family,text,"model family, interpolation, regression, gan or diffusion"
+H1_02_benchmark_model_means.csv,mean_raw,number,mean of the raw metric over the images
+H1_02_benchmark_model_means.csv,lo,number,lower bound of the 95 percent percentile bootstrap interval
+H1_02_benchmark_model_means.csv,hi,number,upper bound of the 95 percent percentile bootstrap interval
+H1_02_benchmark_model_means.csv,n_images,integer,number of images used
+H1_02_benchmark_model_means.csv,B,integer,number of bootstrap resamples
+H1_02_benchmark_model_means.csv,seed,integer,seed of numpy default_rng for the bootstrap resamples
+H1_02_benchmark_model_means.csv,source,text,result file of the code release from which the row is taken
+H1_02_benchmark_model_means.csv,rank,number,"rank of the model among the 17 by the oriented mean, 1 = best, ties averaged"
+H1_03_rank_correlations.csv,metric,text,"metric key, see M_02_metrics.csv"
+H1_03_rank_correlations.csv,metric_name,text,display name of the metric as in the article
+H1_03_rank_correlations.csv,metric_class,text,"FR, NR, similarity or consistency, VLM, A-FINE or composite"
+H1_03_rank_correlations.csv,nr_metric_of_h1,boolean,"one of the ten NR metrics evaluated on every core image, the population of the H1 criterion"
+H1_03_rank_correlations.csv,tau_vs_psnr,number,Kendall tau between the PSNR ranking and the oriented ranking of the metric over the 17 models
+H1_03_rank_correlations.csv,image_boot_lo,number,"lower bound, bootstrap over images"
+H1_03_rank_correlations.csv,image_boot_hi,number,"upper bound, bootstrap over images"
+H1_03_rank_correlations.csv,image_boot_excludes_0_negative,boolean,True if the image-bootstrap interval lies below zero
+H1_03_rank_correlations.csv,model_boot_lo,number,"lower bound, bootstrap over models (exploratory)"
+H1_03_rank_correlations.csv,model_boot_hi,number,"upper bound, bootstrap over models (exploratory)"
+H1_03_rank_correlations.csv,model_boot_excludes_0_negative,text,True if the model-bootstrap interval lies below zero
+H1_03_rank_correlations.csv,leave_one_model_out_min,number,smallest tau when one model is left out
+H1_03_rank_correlations.csv,leave_one_model_out_max,number,largest tau when one model is left out
+H1_03_rank_correlations.csv,tau_matched9,number,tau on the nine matched learned models (exploratory)
+H1_03_rank_correlations.csv,tau_set5,number,tau on Set5 only
+H1_03_rank_correlations.csv,tau_set14,number,tau on Set14 only
+H1_03_rank_correlations.csv,tau_bsd100,number,tau on the BSD100 core images only
+H1_03_rank_correlations.csv,tau_urban100,number,tau on the Urban100 core images only
+H1_03_rank_correlations.csv,tau_div2k_val,number,tau on the DIV2K core images only
+H1_03_rank_correlations.csv,source,text,result file of the code release from which the row is taken
+H1_04_seed_stability_per_image.csv,model,text,"SR model key, see M_01_models.csv (hr = the ground truth itself)"
+H1_04_seed_stability_per_image.csv,dataset,text,dataset key
+H1_04_seed_stability_per_image.csv,image_id,text,image file name without extension within the dataset
+H1_04_seed_stability_per_image.csv,psnr_y_seed1,number,"PSNR (FR), raw value for sampling seed 1, higher is better"
+H1_04_seed_stability_per_image.csv,psnr_y_seed2,number,"PSNR (FR), raw value for sampling seed 2, higher is better"
+H1_04_seed_stability_per_image.csv,ssim_y_seed1,number,"SSIM (FR), raw value for sampling seed 1, higher is better"
+H1_04_seed_stability_per_image.csv,ssim_y_seed2,number,"SSIM (FR), raw value for sampling seed 2, higher is better"
+H1_04_seed_stability_per_image.csv,lpips_alex_seed1,number,"LPIPS (FR), raw value for sampling seed 1, lower is better"
+H1_04_seed_stability_per_image.csv,lpips_alex_seed2,number,"LPIPS (FR), raw value for sampling seed 2, lower is better"
+H1_04_seed_stability_per_image.csv,dists_seed1,number,"DISTS (FR), raw value for sampling seed 1, lower is better"
+H1_04_seed_stability_per_image.csv,dists_seed2,number,"DISTS (FR), raw value for sampling seed 2, lower is better"
+H1_04_seed_stability_per_image.csv,musiq_seed1,number,"MUSIQ (NR), raw value for sampling seed 1, higher is better"
+H1_04_seed_stability_per_image.csv,musiq_seed2,number,"MUSIQ (NR), raw value for sampling seed 2, higher is better"
+H1_04_seed_stability_per_image.csv,maniqa_seed1,number,"MANIQA (NR), raw value for sampling seed 1, higher is better"
+H1_04_seed_stability_per_image.csv,maniqa_seed2,number,"MANIQA (NR), raw value for sampling seed 2, higher is better"
+H1_04_seed_stability_per_image.csv,clipiqa_seed1,number,"CLIP-IQA (NR), raw value for sampling seed 1, higher is better"
+H1_04_seed_stability_per_image.csv,clipiqa_seed2,number,"CLIP-IQA (NR), raw value for sampling seed 2, higher is better"
+H1_04_seed_stability_per_image.csv,niqe_seed1,number,"NIQE (NR), raw value for sampling seed 1, lower is better"
+H1_04_seed_stability_per_image.csv,niqe_seed2,number,"NIQE (NR), raw value for sampling seed 2, lower is better"
+H1_04_seed_stability_per_image.csv,afine_all_seed1,number,"A-FINE (A-FINE), raw value for sampling seed 1, lower is better"
+H1_04_seed_stability_per_image.csv,afine_all_seed2,number,"A-FINE (A-FINE), raw value for sampling seed 2, lower is better"
+D1_01_agreement.csv,dataset,text,dataset key
+D1_01_agreement.csv,split,text,"content split, dev (40 percent of contents) or test (60 percent), or all"
+D1_01_agreement.csv,metric,text,"metric key, see M_02_metrics.csv"
+D1_01_agreement.csv,metric_name,text,display name of the metric as in the article
+D1_01_agreement.csv,metric_class,text,"FR, NR, similarity or consistency, VLM, A-FINE or composite"
+D1_01_agreement.csv,n,integer,number of rows (items) used
+D1_01_agreement.csv,n_contents,integer,number of contents (reference scenes) used
+D1_01_agreement.csv,srcc,number,Spearman rank correlation with the opinion scores over all items
+D1_01_agreement.csv,krcc,number,Kendall rank correlation
+D1_01_agreement.csv,plcc_4pl,number,Pearson correlation after the four-parameter logistic mapping
+D1_01_agreement.csv,plcc_raw,number,Pearson correlation without mapping
+D1_01_agreement.csv,srcc_lo,number,lower bound of the SRCC
+D1_01_agreement.csv,srcc_hi,number,upper bound of the SRCC
+D1_01_agreement.csv,within_srcc,number,mean over contents of the SRCC within a content
+D1_01_agreement.csv,within_lo,number,lower bound of the within-content SRCC
+D1_01_agreement.csv,within_hi,number,upper bound of the within-content SRCC
+D1_01_agreement.csv,pair_acc,number,"pairwise accuracy, share of item pairs of the same content whose opinion scores differ by at least half a standard deviation that the metric orders as the humans do, ties count one half"
+D1_01_agreement.csv,pair_lo,number,lower bound of the pairwise accuracy
+D1_01_agreement.csv,pair_hi,number,upper bound of the pairwise accuracy
+D1_01_agreement.csv,leak,boolean,True if the weights of the metric were fitted on this dataset
+D1_01_agreement.csv,B,integer,number of bootstrap resamples
+D1_01_agreement.csv,seed,integer,seed of numpy default_rng for the bootstrap resamples
+D1_01_agreement.csv,source,text,result file of the code release from which the row is taken
+D1_01_agreement.csv,srcc_ci_halfwidth,number,half the width of the SRCC interval
+D1_02_paired_tests.csv,dataset,text,dataset key
+D1_02_paired_tests.csv,split,text,"content split, dev (40 percent of contents) or test (60 percent), or all"
+D1_02_paired_tests.csv,test_family,text,family of tests within which the Holm adjustment is made
+D1_02_paired_tests.csv,a,text,first metric
+D1_02_paired_tests.csv,b,text,second metric
+D1_02_paired_tests.csv,diff,number,SRCC of a minus SRCC of b
+D1_02_paired_tests.csv,ci_lo,number,lower bound of the difference
+D1_02_paired_tests.csv,ci_hi,number,upper bound of the difference
+D1_02_paired_tests.csv,p,number,two-sided bootstrap p-value
+D1_02_paired_tests.csv,p_holm,number,Holm-adjusted p-value
+D1_02_paired_tests.csv,source,text,result file of the code release from which the row is taken
+D1_02_paired_tests.csv,srcc_best,number,SRCC of the metric with the highest SRCC
+D1_02_paired_tests.csv,srcc_other,number,SRCC of the other metric
+D1_02_paired_tests.csv,distinguishable_from_best_holm05,text,True if the Holm-adjusted p-value is below 0.05
+D1_03_agreement_by_group.csv,dataset,text,dataset key
+D1_03_agreement_by_group.csv,split,text,"content split, dev (40 percent of contents) or test (60 percent), or all"
+D1_03_agreement_by_group.csv,group,text,family or method group of the item as given by the dataset (human data) or by the audit
+D1_03_agreement_by_group.csv,metric,text,"metric key, see M_02_metrics.csv"
+D1_03_agreement_by_group.csv,n,integer,number of rows (items) used
+D1_03_agreement_by_group.csv,srcc,number,Spearman rank correlation within the group
+D1_03_agreement_by_group.csv,krcc,number,Kendall rank correlation within the group
+D1_04_item_metric_values.csv,dataset,text,dataset key
+D1_04_item_metric_values.csv,id,text,"item identifier (file name in the public dataset, or probe image id tp_NNNN)"
+D1_04_item_metric_values.csv,content_id,text,content (reference scene) identifier; bootstrap intervals resample contents
+D1_04_item_metric_values.csv,split,text,"content split, dev (40 percent of contents) or test (60 percent), or all"
+D1_04_item_metric_values.csv,group,text,family or group of the SR method as given by the dataset
+D1_04_item_metric_values.csv,method,text,SR method as named by the dataset
+D1_04_item_metric_values.csv,psnr_y,number,"PSNR (FR), raw value, higher is better"
+D1_04_item_metric_values.csv,ssim_y,number,"SSIM (FR), raw value, higher is better"
+D1_04_item_metric_values.csv,ms_ssim,number,"MS-SSIM (FR), raw value, higher is better"
+D1_04_item_metric_values.csv,fsim,number,"FSIM (FR), raw value, higher is better"
+D1_04_item_metric_values.csv,lpips_alex,number,"LPIPS (FR), raw value, lower is better"
+D1_04_item_metric_values.csv,lpips_vgg,number,"LPIPS-VGG (FR), raw value, lower is better"
+D1_04_item_metric_values.csv,dists,number,"DISTS (FR), raw value, lower is better"
+D1_04_item_metric_values.csv,topiq_fr,number,"TOPIQ-FR (FR), raw value, higher is better"
+D1_04_item_metric_values.csv,pieapp,number,"PieAPP (FR), raw value, lower is better"
+D1_04_item_metric_values.csv,topiq_fr_pipal,number,"TOPIQ-FR-PIPAL (FR), raw value, higher is better"
+D1_04_item_metric_values.csv,niqe,number,"NIQE (NR), raw value, lower is better"
+D1_04_item_metric_values.csv,brisque,number,"BRISQUE (NR), raw value, lower is better"
+D1_04_item_metric_values.csv,musiq,number,"MUSIQ (NR), raw value, higher is better"
+D1_04_item_metric_values.csv,maniqa,number,"MANIQA (NR), raw value, higher is better"
+D1_04_item_metric_values.csv,clipiqa,number,"CLIP-IQA (NR), raw value, higher is better"
+D1_04_item_metric_values.csv,clipiqa_plus,number,"CLIP-IQA+ (NR), raw value, higher is better"
+D1_04_item_metric_values.csv,topiq_nr,number,"TOPIQ-NR (NR), raw value, higher is better"
+D1_04_item_metric_values.csv,liqe,number,"LIQE (NR), raw value, higher is better"
+D1_04_item_metric_values.csv,arniqa,number,"ARNIQA (NR), raw value, higher is better"
+D1_04_item_metric_values.csv,qualiclip,number,"QualiCLIP (NR), raw value, higher is better"
+D1_04_item_metric_values.csv,maniqa_pipal,number,"MANIQA-PIPAL (NR), raw value, higher is better"
+D1_04_item_metric_values.csv,dino_sim_hr,number,"DINO-sim (similarity or consistency), raw value, higher is better"
+D1_04_item_metric_values.csv,dino_dense_hr,number,"DINO-dense (similarity or consistency), raw value, higher is better"
+D1_04_item_metric_values.csv,clip_sim_hr,number,"CLIP-sim (similarity or consistency), raw value, higher is better"
+D1_04_item_metric_values.csv,lr_cons_psnr,number,"LR-cons. (similarity or consistency), raw value, higher is better"
+D1_04_item_metric_values.csv,dino_sim_lr,number,"DINO-sim(LR) (similarity or consistency), raw value, higher is better"
+D1_04_item_metric_values.csv,qalign,number,"Q-Align (VLM), raw value, higher is better"
+D1_04_item_metric_values.csv,judge_p_same,number,"VLM-judge (VLM), raw value, higher is better"
+D1_04_item_metric_values.csv,ntire25_img,number,"NTIRE-25 score (composite), raw value, higher is better"
+D1_04_item_metric_values.csv,ntire25_nr,number,"NR half of the NTIRE-25 score, CLIP-IQA + MANIQA + MUSIQ/100 + max(0,(10-NIQE)/10)"
+D1_04_item_metric_values.csv,afine_all,number,"A-FINE (A-FINE), raw value, lower is better"
+D1_04_item_metric_values.csv,afine_fr,number,"A-FINE fidelity term (A-FINE), raw value, lower is better"
+D1_04_item_metric_values.csv,afine_nr,number,"A-FINE naturalness term (A-FINE), raw value, lower is better"
+D1_05_pairwise_accuracy_thresholds.csv,dataset,text,dataset key
+D1_05_pairwise_accuracy_thresholds.csv,metric,text,"metric key, see M_02_metrics.csv"
+D1_05_pairwise_accuracy_thresholds.csv,threshold,text,"minimum absolute difference of opinion scores, in the units of the dataset"
+D1_05_pairwise_accuracy_thresholds.csv,threshold_in_sd,number,the same threshold in standard deviations of the opinion scores
+D1_05_pairwise_accuracy_thresholds.csv,n_pairs,integer,number of item pairs of the same content above the threshold
+D1_05_pairwise_accuracy_thresholds.csv,pair_acc,number,pairwise accuracy
+D1_05_pairwise_accuracy_thresholds.csv,pair_lo,number,lower bound
+D1_05_pairwise_accuracy_thresholds.csv,pair_hi,number,upper bound
+D1_06_effect_size.csv,dataset,text,dataset key
+D1_06_effect_size.csv,n_metrics,integer,number of metrics compared
+D1_06_effect_size.csv,srcc_best,number,highest SRCC
+D1_06_effect_size.csv,srcc_worst,number,lowest SRCC
+D1_06_effect_size.csv,srcc_range,number,highest minus lowest
+D1_06_effect_size.csv,median_gap_adjacent_ranks,number,median SRCC difference between metrics of adjacent rank
+D1_06_effect_size.csv,mean_n_metrics_within_0_05,number,average number of other metrics within 0.05 of a metric
+D1_06_effect_size.csv,share_metric_pairs_within_0_05,number,share of metric pairs whose SRCC differ by at most 0.05
+D1_06_effect_size.csv,median_ci_halfwidth,number,median half-width of the SRCC intervals
+D1_06_effect_size.csv,max_ci_halfwidth,number,largest half-width
+D1_07_human_score_summary.csv,dataset,text,dataset key
+D1_07_human_score_summary.csv,split,text,"content split, dev (40 percent of contents) or test (60 percent), or all"
+D1_07_human_score_summary.csv,group,text,family or method group of the item as given by the dataset (human data) or by the audit
+D1_07_human_score_summary.csv,n_images,integer,number of images used
+D1_07_human_score_summary.csv,n_contents,integer,number of contents (reference scenes) used
+D1_07_human_score_summary.csv,n_methods,integer,number of SR methods
+D1_07_human_score_summary.csv,mos_mean,number,mean opinion score of the group
+D1_07_human_score_summary.csv,mos_sd,number,standard deviation of the opinion scores
+D1_07_human_score_summary.csv,mos_median,number,median opinion score
+D1_07_human_score_summary.csv,mos_scale,text,rating scale of the dataset
+D1_07_human_score_summary.csv,methods,text,"methods of the group, separated by semicolons"
+D1_08_transfer_between_datasets.csv,statistic,text,"kendall_tau_of_metric_orderings, share_of_metric_pairs_reordered, mean_srcc_nr_minus_fr or difference_of_class_gaps"
+D1_08_transfer_between_datasets.csv,dataset_a,text,first dataset
+D1_08_transfer_between_datasets.csv,dataset_b,text,"second dataset, empty for a statistic of one dataset"
+D1_08_transfer_between_datasets.csv,n_metrics,number,number of metrics entering the statistic
+D1_08_transfer_between_datasets.csv,value,number,value of the statistic
+D1_08_transfer_between_datasets.csv,lo,number,lower bound of the 95 percent percentile bootstrap interval
+D1_08_transfer_between_datasets.csv,hi,number,upper bound of the 95 percent percentile bootstrap interval
+D1_08_transfer_between_datasets.csv,metrics,text,"metrics entering the statistic, separated by semicolons"
+D1_08_transfer_between_datasets.csv,B,integer,number of bootstrap resamples
+D1_08_transfer_between_datasets.csv,seed,integer,seed of numpy default_rng for the bootstrap resamples
+D2_01_flaw_definitions.csv,flaw,text,"reference flaw key, see D2_01_flaw_definitions.csv"
+D2_01_flaw_definitions.csv,operation,text,image operation
+D2_01_flaw_definitions.csv,parameters,text,parameters of the operation
+D2_01_flaw_definitions.csv,quantised_to_8_bit,boolean,the flawed reference is rounded to 8 bits
+D2_01_flaw_definitions.csv,applied_to,text,what the flaw is applied to
+D2_02_fr_values_per_image.csv,model,text,"SR model key, see M_01_models.csv (hr = the ground truth itself)"
+D2_02_fr_values_per_image.csv,family,text,"model family, interpolation, regression, gan or diffusion"
+D2_02_fr_values_per_image.csv,dataset,text,dataset key
+D2_02_fr_values_per_image.csv,image_id,text,image file name without extension within the dataset
+D2_02_fr_values_per_image.csv,reference,text,"clean, or the key of the flaw applied to the reference"
+D2_02_fr_values_per_image.csv,psnr_y,number,"PSNR (FR), raw value, higher is better"
+D2_02_fr_values_per_image.csv,ssim_y,number,"SSIM (FR), raw value, higher is better"
+D2_02_fr_values_per_image.csv,ms_ssim,number,"MS-SSIM (FR), raw value, higher is better"
+D2_02_fr_values_per_image.csv,lpips_alex,number,"LPIPS (FR), raw value, lower is better"
+D2_02_fr_values_per_image.csv,dists,number,"DISTS (FR), raw value, lower is better"
+D2_02_fr_values_per_image.csv,topiq_fr,number,"TOPIQ-FR (FR), raw value, higher is better"
+D2_02_fr_values_per_image.csv,afine_all,number,"A-FINE (A-FINE), raw value, lower is better"
+D2_02_fr_values_per_image.csv,afine_fr,number,"A-FINE fidelity term (A-FINE), raw value, lower is better"
+D2_03_flip_counts_per_image.csv,kind,text,"flaw_rate = 27 cross-family pairs of the nine non-bicubic models; flaw_rate_diffusion_pairs = the 18 pairs of the three diffusion models of the flaw experiment with the six non-diffusion models; seed_noise_floor = seed 1 against seed 2 of the five diffusion models against the six non-diffusion models (30 pairs); seed_noise_floor_flaw_models = the same for the three diffusion models of the flaw experiment (18 pairs, the like-for-like floor); seed_noise_floor_model = one diffusion model (its key in column flaw)"
+D2_03_flip_counts_per_image.csv,metric,text,"metric key; S0 = NTIRE-25 score, N = naturalness block, F = fidelity block"
+D2_03_flip_counts_per_image.csv,flaw,text,"flaw key, seed2_vs_seed1 for the floors, or the diffusion model of a per-model floor"
+D2_03_flip_counts_per_image.csv,dataset,text,dataset key
+D2_03_flip_counts_per_image.csv,image_id,text,image file name without extension within the dataset
+D2_03_flip_counts_per_image.csv,n_flips,integer,number of model pairs whose order differs between the clean and the flawed reference (or between the two seeds) on this image
+D2_03_flip_counts_per_image.csv,n_comparisons,integer,number of model pairs with a non-tied score under the clean reference (or seed 1) on this image
+D2_03_flip_counts_per_image.csv,n_model_pairs,integer,number of model pairs of the kind
+D2_04_reversal_rates.csv,metric,text,"metric key, see M_02_metrics.csv"
+D2_04_reversal_rates.csv,metric_name,text,display name of the metric as in the article
+D2_04_reversal_rates.csv,flaw,text,"reference flaw key, see D2_01_flaw_definitions.csv"
+D2_04_reversal_rates.csv,kind,text,"kind of row, see the description of the file"
+D2_04_reversal_rates.csv,rate,number,"pooled share of flipped orderings, flips summed over images divided by non-tied comparisons summed over images"
+D2_04_reversal_rates.csv,lo,number,lower bound of the 95 percent percentile bootstrap interval
+D2_04_reversal_rates.csv,hi,number,upper bound of the 95 percent percentile bootstrap interval
+D2_04_reversal_rates.csv,n_images,integer,number of images used
+D2_04_reversal_rates.csv,B,integer,number of bootstrap resamples
+D2_04_reversal_rates.csv,seed,integer,seed of numpy default_rng for the bootstrap resamples
+D2_04_reversal_rates.csv,pairs_description,text,model pairs and images over which the rate is pooled
+D2_04_reversal_rates.csv,source,text,result file of the code release from which the row is taken
+D2_04_reversal_rates.csv,n_model_pairs,integer,number of model pairs
+D2_04_reversal_rates.csv,floor_rate_like_for_like,number,rate of the like-for-like seed floor (18 pairs) of the same metric
+D2_04_reversal_rates.csv,floor_hi_like_for_like,number,upper bound of the interval of that floor
+D2_04_reversal_rates.csv,exceeds_floor,text,"for rows on the 18 diffusion pairs, True if the lower bound of the rate exceeds the upper bound of the floor"
+D2_05_rank_stability.csv,metric,text,"metric key, see M_02_metrics.csv"
+D2_05_rank_stability.csv,metric_name,text,display name of the metric as in the article
+D2_05_rank_stability.csv,flaw,text,"reference flaw key, see D2_01_flaw_definitions.csv"
+D2_05_rank_stability.csv,tau_models,number,Kendall tau between the clean-reference and the flawed-reference model ranking (1 = unchanged)
+D2_05_rank_stability.csv,tau_lo,number,lower bound of tau
+D2_05_rank_stability.csv,tau_hi,number,upper bound of tau
+D2_05_rank_stability.csv,prr,number,"preference-reversal rate over all model pairs, bicubic kept"
+D2_05_rank_stability.csv,prr_lo,number,lower bound
+D2_05_rank_stability.csv,prr_hi,number,upper bound
+D2_05_rank_stability.csv,prr_cross,number,"reversal rate over cross-family pairs, bicubic kept"
+D2_05_rank_stability.csv,prrx_lo,number,lower bound
+D2_05_rank_stability.csv,prrx_hi,number,upper bound
+D2_05_rank_stability.csv,n_images,integer,number of images used
+D2_05_rank_stability.csv,n_models,integer,number of models ranked
+D2_05_rank_stability.csv,source,text,result file of the code release from which the row is taken
+D2_05_rank_stability.csv,B,number,number of bootstrap resamples
+D2_06_rates_by_benchmark.csv,dataset,text,dataset key
+D2_06_rates_by_benchmark.csv,metric,text,"metric key, see M_02_metrics.csv"
+D2_06_rates_by_benchmark.csv,metric_name,text,display name of the metric as in the article
+D2_06_rates_by_benchmark.csv,flaw,text,"reference flaw key, see D2_01_flaw_definitions.csv"
+D2_06_rates_by_benchmark.csv,n_images,integer,number of images used
+D2_06_rates_by_benchmark.csv,n_flips,integer,flips summed over the images of the benchmark
+D2_06_rates_by_benchmark.csv,n_comparisons,integer,non-tied comparisons summed over the images
+D2_06_rates_by_benchmark.csv,rate,number,pooled reversal rate on the benchmark
+D2_06_rates_by_benchmark.csv,lo,number,lower bound of the 95 percent percentile bootstrap interval
+D2_06_rates_by_benchmark.csv,hi,number,upper bound of the 95 percent percentile bootstrap interval
+D2_06_rates_by_benchmark.csv,B,integer,number of bootstrap resamples
+D2_06_rates_by_benchmark.csv,seed,integer,seed of numpy default_rng for the bootstrap resamples
+D2_06_rates_by_benchmark.csv,rate_all_benchmarks,number,"pooled rate over all 139 images, as in the article"
+D2_07_human_ground_truth_evidence.csv,dataset,text,dataset key
+D2_07_human_ground_truth_evidence.csv,n_contents,integer,number of contents (reference scenes) used
+D2_07_human_ground_truth_evidence.csv,share_gt_not_best,number,share of contents in which an SR output is rated above the ground truth
+D2_07_human_ground_truth_evidence.csv,median_gt_rank,number,median rank of the ground truth among the rated images of a content
+D2_07_human_ground_truth_evidence.csv,note,text,data subset and rating type
+D2_08_natural_strata.csv,model,text,"SR model key, see M_01_models.csv (hr = the ground truth itself)"
+D2_08_natural_strata.csv,family,text,"model family, interpolation, regression, gan or diffusion"
+D2_08_natural_strata.csv,metric,text,"metric key, see M_02_metrics.csv"
+D2_08_natural_strata.csv,spearman_gtquality_vs_score,number,"Spearman correlation between the NR quality of the ground truth and the FR score of the model, over images"
+D2_08_natural_strata.csv,mean_high_gt,number,mean FR score on images whose ground truth has an NR quality above the median
+D2_08_natural_strata.csv,mean_low_gt,number,mean FR score on images below the median
+D2_08_natural_strata.csv,delta_high_minus_low_oriented,number,"difference high minus low after orientation, positive = better score with a higher-quality ground truth"
+D2_09_flaw_realism.csv,metric,text,"metric key, see M_02_metrics.csv"
+D2_09_flaw_realism.csv,flaw,text,"reference flaw key, see D2_01_flaw_definitions.csv"
+D2_09_flaw_realism.csv,n,integer,number of flawed references
+D2_09_flaw_realism.csv,median,number,median NR value of the flawed references
+D2_09_flaw_realism.csv,mean,number,mean NR value of the flawed references
+D2_09_flaw_realism.csv,clean_p5,number,5th percentile of the clean ground truths
+D2_09_flaw_realism.csv,clean_median,number,median of the clean ground truths
+D2_09_flaw_realism.csv,clean_p95,number,95th percentile of the clean ground truths
+D2_09_flaw_realism.csv,share_beyond_worse_limit,number,share of flawed references beyond the worse percentile limit
+D2_09_flaw_realism.csv,share_of_clean_images_worse_than_median,number,share of clean ground truths worse than the median flawed reference
+D2_09_flaw_realism.csv,mean_paired_change_vs_clean,number,mean change of the NR value from the clean to the flawed reference of the same image
+D2_09_flaw_realism.csv,inside_natural_range,boolean,True if the flaw is inside the natural range
+D3_01_probe_items.csv,id,text,"item identifier (file name in the public dataset, or probe image id tp_NNNN)"
+D3_01_probe_items.csv,text,text,"rendered string, the ground truth of the OCR"
+D3_01_probe_items.csv,category,text,"string family, sign, twin, rnm_cld, confstr or random"
+D3_01_probe_items.csv,split,text,"content split, dev (40 percent of contents) or test (60 percent), or all"
+D3_01_probe_items.csv,twin,text,designated confusable twin of the string
+D3_01_probe_items.csv,font,text,font face
+D3_01_probe_items.csv,letter_h_lr,number,letter height in the LR image in pixels
+D3_01_probe_items.csv,bg_type,text,"background, synthetic or natural (crop of BSD100 or Urban100)"
+D3_01_probe_items.csv,case,text,letter case
+D3_01_probe_items.csv,n_chars,integer,number of characters
+D3_01_probe_items.csv,gt_read_exactly_easyocr,boolean,"EasyOCR reads the ground-truth image exactly, case-insensitive"
+D3_01_probe_items.csv,gt_read_exactly_rapidocr,boolean,"PP-OCR (RapidOCR runtime) reads the ground-truth image exactly, case-insensitive"
+D3_01_probe_items.csv,gt_read_exactly_trocr,boolean,"TrOCR reads the ground-truth image exactly, case-insensitive (used only to verify the edit pairs)"
+D3_01_probe_items.csv,in_selection_analysis,boolean,"ground truth read exactly by EasyOCR and PP-OCR, the 566 images of the OCR-grounded analysis"
+D3_01_probe_items.csv,edit_pair_usable,boolean,the edit pair was generated and the re-rendered ground truth is identical (599 of 600)
+D3_01_probe_items.csv,in_primary_ssi,boolean,"usable and passed the EasyOCR check of the edit pair, the 530 images of the primary sensitivity index"
+D3_02_edit_pairs.csv,id,text,"item identifier (file name in the public dataset, or probe image id tp_NNNN)"
+D3_02_edit_pairs.csv,text,text,original string
+D3_02_edit_pairs.csv,category,text,string family
+D3_02_edit_pairs.csv,font,text,font face
+D3_02_edit_pairs.csv,gt_rerender_identical,integer,1 if the re-rendered ground truth is pixel-identical to the probe image
+D3_02_edit_pairs.csv,edited_text,text,string after the edit
+D3_02_edit_pairs.csv,edit_rule,text,"edit rule, twin, glyph or span"
+D3_02_edit_pairs.csv,edit_pos,integer,position of the edited character
+D3_02_edit_pairs.csv,edit_orig,text,replaced glyph or glyphs
+D3_02_edit_pairs.csv,edit_new,text,new glyph or glyphs
+D3_02_edit_pairs.csv,mse_sem,number,"RGB mean squared error to the ground truth, sem version"
+D3_02_edit_pairs.csv,psnr_sem,number,"RGB PSNR to the ground truth, sem version"
+D3_02_edit_pairs.csv,blur_sigma,number,Gaussian blur sigma that matches the MSE of the edit
+D3_02_edit_pairs.csv,mse_blur,number,"RGB mean squared error to the ground truth, blur version"
+D3_02_edit_pairs.csv,noise_sigma,number,Gaussian noise sigma that matches the MSE
+D3_02_edit_pairs.csv,mse_noise,number,"RGB mean squared error to the ground truth, noise version"
+D3_02_edit_pairs.csv,shift_amp,number,sub-pixel shift that matches the MSE
+D3_02_edit_pairs.csv,mse_shift,number,"RGB mean squared error to the ground truth, shift version"
+D3_02_edit_pairs.csv,jpeg_q,integer,JPEG quality with the closest MSE
+D3_02_edit_pairs.csv,mse_jpeg,number,"RGB mean squared error to the ground truth, jpeg version"
+D3_02_edit_pairs.csv,relerr_blur,number,"relative difference between the MSE of this corruption and that of the edit, blur version"
+D3_02_edit_pairs.csv,psnr_blur,number,"RGB PSNR to the ground truth, blur version"
+D3_02_edit_pairs.csv,relerr_noise,number,"relative difference between the MSE of this corruption and that of the edit, noise version"
+D3_02_edit_pairs.csv,psnr_noise,number,"RGB PSNR to the ground truth, noise version"
+D3_02_edit_pairs.csv,relerr_shift,number,"relative difference between the MSE of this corruption and that of the edit, shift version"
+D3_02_edit_pairs.csv,psnr_shift,number,"RGB PSNR to the ground truth, shift version"
+D3_02_edit_pairs.csv,relerr_jpeg,number,"relative difference between the MSE of this corruption and that of the edit, jpeg version"
+D3_02_edit_pairs.csv,psnr_jpeg,number,"RGB PSNR to the ground truth, jpeg version"
+D3_02_edit_pairs.csv,status,text,generation status
+D3_02_edit_pairs.csv,ocr_easyocr_GT,text,string read by easyocr from the GT version
+D3_02_edit_pairs.csv,ocr_easyocr_sem,text,string read by easyocr from the sem version
+D3_02_edit_pairs.csv,ocr_easyocr_blur,text,string read by easyocr from the blur version
+D3_02_edit_pairs.csv,ocr_easyocr_noise,text,string read by easyocr from the noise version
+D3_02_edit_pairs.csv,ocr_easyocr_shift,text,string read by easyocr from the shift version
+D3_02_edit_pairs.csv,ocr_easyocr_jpeg,text,string read by easyocr from the jpeg version
+D3_02_edit_pairs.csv,ocr_trocr_GT,text,string read by trocr from the GT version
+D3_02_edit_pairs.csv,ocr_trocr_sem,text,string read by trocr from the sem version
+D3_02_edit_pairs.csv,ocr_trocr_blur,text,string read by trocr from the blur version
+D3_02_edit_pairs.csv,ocr_trocr_noise,text,string read by trocr from the noise version
+D3_02_edit_pairs.csv,ocr_trocr_shift,text,string read by trocr from the shift version
+D3_02_edit_pairs.csv,ocr_trocr_jpeg,text,string read by trocr from the jpeg version
+D3_02_edit_pairs.csv,ocr_rapidocr_GT,text,string read by rapidocr from the GT version
+D3_02_edit_pairs.csv,ocr_rapidocr_sem,text,string read by rapidocr from the sem version
+D3_02_edit_pairs.csv,ocr_rapidocr_blur,text,string read by rapidocr from the blur version
+D3_02_edit_pairs.csv,ocr_rapidocr_noise,text,string read by rapidocr from the noise version
+D3_02_edit_pairs.csv,ocr_rapidocr_shift,text,string read by rapidocr from the shift version
+D3_02_edit_pairs.csv,ocr_rapidocr_jpeg,text,string read by rapidocr from the jpeg version
+D3_02_edit_pairs.csv,easyocr_gt_reads_text,boolean,True if easyocr reads the gt version as the original text
+D3_02_edit_pairs.csv,easyocr_sem_reads_edited,boolean,True if easyocr reads the sem version as the edited text
+D3_02_edit_pairs.csv,easyocr_sem_reads_orig,boolean,True if easyocr reads the sem version as the original text
+D3_02_edit_pairs.csv,easyocr_blur_reads_text,boolean,True if easyocr reads the blur version as the original text
+D3_02_edit_pairs.csv,easyocr_noise_reads_text,boolean,True if easyocr reads the noise version as the original text
+D3_02_edit_pairs.csv,easyocr_shift_reads_text,boolean,True if easyocr reads the shift version as the original text
+D3_02_edit_pairs.csv,easyocr_jpeg_reads_text,boolean,True if easyocr reads the jpeg version as the original text
+D3_02_edit_pairs.csv,keep_easyocr,boolean,the pair passes the EasyOCR check
+D3_02_edit_pairs.csv,trocr_gt_reads_text,boolean,True if trocr reads the gt version as the original text
+D3_02_edit_pairs.csv,trocr_sem_reads_edited,boolean,True if trocr reads the sem version as the edited text
+D3_02_edit_pairs.csv,trocr_sem_reads_orig,boolean,True if trocr reads the sem version as the original text
+D3_02_edit_pairs.csv,trocr_blur_reads_text,boolean,True if trocr reads the blur version as the original text
+D3_02_edit_pairs.csv,trocr_noise_reads_text,boolean,True if trocr reads the noise version as the original text
+D3_02_edit_pairs.csv,trocr_shift_reads_text,boolean,True if trocr reads the shift version as the original text
+D3_02_edit_pairs.csv,trocr_jpeg_reads_text,boolean,True if trocr reads the jpeg version as the original text
+D3_02_edit_pairs.csv,keep_trocr,boolean,the pair passes the TrOCR check
+D3_02_edit_pairs.csv,keep_both,boolean,passes EasyOCR and TrOCR
+D3_02_edit_pairs.csv,rapidocr_gt_reads_text,boolean,True if rapidocr reads the gt version as the original text
+D3_02_edit_pairs.csv,rapidocr_sem_reads_edited,boolean,True if rapidocr reads the sem version as the edited text
+D3_02_edit_pairs.csv,rapidocr_sem_reads_orig,boolean,True if rapidocr reads the sem version as the original text
+D3_02_edit_pairs.csv,rapidocr_blur_reads_text,boolean,True if rapidocr reads the blur version as the original text
+D3_02_edit_pairs.csv,rapidocr_noise_reads_text,boolean,True if rapidocr reads the noise version as the original text
+D3_02_edit_pairs.csv,rapidocr_shift_reads_text,boolean,True if rapidocr reads the shift version as the original text
+D3_02_edit_pairs.csv,rapidocr_jpeg_reads_text,boolean,True if rapidocr reads the jpeg version as the original text
+D3_02_edit_pairs.csv,keep_rapidocr,boolean,the pair passes the PP-OCR check
+D3_02_edit_pairs.csv,keep_literal,boolean,passes EasyOCR and PP-OCR
+D3_02_edit_pairs.csv,keep_all,boolean,passes all three engines
+D3_02_edit_pairs.csv,usable,boolean,status ok and identical re-rendering
+D3_02_edit_pairs.csv,keep_easy,boolean,keep_easyocr as a boolean
+D3_02_edit_pairs.csv,in_primary_ssi,boolean,"usable and keep_easy, the 530 pairs of the primary analysis"
+D3_03_edit_metric_values.csv,id,text,"item identifier (file name in the public dataset, or probe image id tp_NNNN)"
+D3_03_edit_metric_values.csv,variant,text,"GT (the ground truth itself), sem (one-glyph edit), blur, noise, shift or jpeg"
+D3_03_edit_metric_values.csv,niqe,number,"NIQE (NR), raw value, lower is better"
+D3_03_edit_metric_values.csv,brisque,number,"BRISQUE (NR), raw value, lower is better"
+D3_03_edit_metric_values.csv,musiq,number,"MUSIQ (NR), raw value, higher is better"
+D3_03_edit_metric_values.csv,clipiqa,number,"CLIP-IQA (NR), raw value, higher is better"
+D3_03_edit_metric_values.csv,topiq_nr,number,"TOPIQ-NR (NR), raw value, higher is better"
+D3_03_edit_metric_values.csv,psnr_y,number,"PSNR (FR), raw value, higher is better"
+D3_03_edit_metric_values.csv,ssim_y,number,"SSIM (FR), raw value, higher is better"
+D3_03_edit_metric_values.csv,lpips_alex,number,"LPIPS (FR), raw value, lower is better"
+D3_03_edit_metric_values.csv,lpips_vgg,number,"LPIPS-VGG (FR), raw value, lower is better"
+D3_03_edit_metric_values.csv,dists,number,"DISTS (FR), raw value, lower is better"
+D3_03_edit_metric_values.csv,lr_cons_psnr,number,"LR-cons. (similarity or consistency), raw value, higher is better"
+D3_03_edit_metric_values.csv,dino_sim_hr,number,"DINO-sim (similarity or consistency), raw value, higher is better"
+D3_03_edit_metric_values.csv,dino_sim_lr,number,"DINO-sim(LR) (similarity or consistency), raw value, higher is better"
+D3_03_edit_metric_values.csv,clip_sim_hr,number,"CLIP-sim (similarity or consistency), raw value, higher is better"
+D3_03_edit_metric_values.csv,maniqa,number,"MANIQA (NR), raw value, higher is better"
+D3_03_edit_metric_values.csv,clipiqa_plus,number,"CLIP-IQA+ (NR), raw value, higher is better"
+D3_03_edit_metric_values.csv,liqe,number,"LIQE (NR), raw value, higher is better"
+D3_03_edit_metric_values.csv,arniqa,number,"ARNIQA (NR), raw value, higher is better"
+D3_03_edit_metric_values.csv,qualiclip,number,"QualiCLIP (NR), raw value, higher is better"
+D3_03_edit_metric_values.csv,dino_dense_hr,number,"DINO-dense (similarity or consistency), raw value, higher is better"
+D3_03_edit_metric_values.csv,topiq_fr,number,"TOPIQ-FR (FR), raw value, higher is better"
+D3_03_edit_metric_values.csv,ms_ssim,number,"MS-SSIM (FR), raw value, higher is better"
+D3_03_edit_metric_values.csv,fsim,number,"FSIM (FR), raw value, higher is better"
+D3_03_edit_metric_values.csv,mse_rgb,number,"RGB mean squared error to the ground truth, the matching variable"
+D3_03_edit_metric_values.csv,afine_all,number,"A-FINE (A-FINE), raw value, lower is better"
+D3_03_edit_metric_values.csv,afine_fr,number,"A-FINE fidelity term (A-FINE), raw value, lower is better"
+D3_03_edit_metric_values.csv,afine_nr,number,"A-FINE naturalness term (A-FINE), raw value, lower is better"
+D3_03_edit_metric_values.csv,judge_p_same,number,"VLM-judge (VLM), raw value, higher is better"
+D3_04_sensitivity_index.csv,source,text,result file of the code release from which the row is taken
+D3_04_sensitivity_index.csv,subset,text,"subset of pairs, keep_easy is the primary analysis of 530 pairs; other values are strata or filters"
+D3_04_sensitivity_index.csv,metric_name,text,display name of the metric as in the article
+D3_04_sensitivity_index.csv,metric,text,"metric key, see M_02_metrics.csv"
+D3_04_sensitivity_index.csv,kind,text,"FR, NR, EXTRA (similarity or consistency) or CONTROL"
+D3_04_sensitivity_index.csv,direction,text,"up if higher is better, down if lower is better"
+D3_04_sensitivity_index.csv,variant,text,"benign corruption compared with the edit, pooled = mean over the four, GT = against the unedited image"
+D3_04_sensitivity_index.csv,n,integer,number of rows (items) used
+D3_04_sensitivity_index.csv,frac_sem_better_or_equal,number,share of comparisons in which the edit is rated at least as good as the corruption
+D3_04_sensitivity_index.csv,ci_lo,number,lower bound of that share
+D3_04_sensitivity_index.csv,ci_hi,number,upper bound of that share
+D3_04_sensitivity_index.csv,SSI,number,semantic sensitivity index
+D3_04_sensitivity_index.csv,SSI_lo,number,lower bound of the SSI
+D3_04_sensitivity_index.csv,SSI_hi,number,upper bound of the SSI
+D3_04_sensitivity_index.csv,frac_ties,number,share of tied comparisons
+D3_04_sensitivity_index.csv,n_worse,number,comparisons in which the edit is rated worse
+D3_04_sensitivity_index.csv,n_nontied,number,non-tied comparisons
+D3_04_sensitivity_index.csv,median_bad_delta,number,median score difference in the direction of the edit being worse
+D3_04_sensitivity_index.csv,mean_bad_sem,number,mean oriented score of the edit
+D3_04_sensitivity_index.csv,mean_bad_other,number,mean oriented score of the corruption
+D3_04_sensitivity_index.csv,p_sign,number,two-sided sign-test p-value
+D3_04_sensitivity_index.csv,p_holm,number,Holm-adjusted p-value
+D3_05_ocr_readouts.csv,model,text,"SR model key, see M_01_models.csv (hr = the ground truth itself)"
+D3_05_ocr_readouts.csv,family,text,"model family, interpolation, regression, gan or diffusion"
+D3_05_ocr_readouts.csv,id,text,"item identifier (file name in the public dataset, or probe image id tp_NNNN)"
+D3_05_ocr_readouts.csv,engine,text,"easyocr, rapidocr (PP-OCR models run with RapidOCR) or trocr"
+D3_05_ocr_readouts.csv,text,text,ground-truth string
+D3_05_ocr_readouts.csv,pred,text,string read by the engine
+D3_05_ocr_readouts.csv,exact_ci,integer,"1 if the reading equals the ground truth, case-insensitive"
+D3_05_ocr_readouts.csv,cer_ci,number,"character error rate, Levenshtein distance divided by the length of the ground truth, case-insensitive"
+D3_05_ocr_readouts.csv,ed_ci,integer,"Levenshtein distance, case-insensitive"
+D3_05_ocr_readouts.csv,twin_hit_ci,integer,1 if the reading is the designated confusable twin
+D3_05_ocr_readouts.csv,plaus_wrong,integer,1 if the reading is a different plausible word
+D3_05_ocr_readouts.csv,garbage,integer,1 if the reading is a non-word
+D3_05_ocr_readouts.csv,one_edit_wrong,integer,1 if the reading is wrong by exactly one edit
+D3_05_ocr_readouts.csv,used_for_cer,boolean,True for the two engines averaged in the CER
+D3_06_ocr_error_summary.csv,model,text,"SR model key, see M_01_models.csv (hr = the ground truth itself)"
+D3_06_ocr_error_summary.csv,model_name,text,display name
+D3_06_ocr_error_summary.csv,family,text,"model family, interpolation, regression, gan or diffusion"
+D3_06_ocr_error_summary.csv,cer,number,"mean CER of the model, mean over EasyOCR and PP-OCR"
+D3_06_ocr_error_summary.csv,exact,number,share of images read exactly by both engines
+D3_06_ocr_error_summary.csv,twin,number,share of images read as the designated twin
+D3_06_ocr_error_summary.csv,erroneous_readings,number,"number of readings (model, image, engine) that are not exact"
+D3_06_ocr_error_summary.csv,share_garbled_non_words,number,share of the erroneous readings that are non-words
+D3_06_ocr_error_summary.csv,share_plausible_wrong_words,number,share that are other plausible words
+D3_06_ocr_error_summary.csv,share_designated_twin,number,share that are the designated confusable twin
+D3_07_sr_metric_values.csv,model,text,"SR model key, see M_01_models.csv (hr = the ground truth itself)"
+D3_07_sr_metric_values.csv,family,text,"model family, interpolation, regression, gan or diffusion"
+D3_07_sr_metric_values.csv,id,text,"item identifier (file name in the public dataset, or probe image id tp_NNNN)"
+D3_07_sr_metric_values.csv,psnr_y,number,"PSNR (FR), raw value, higher is better"
+D3_07_sr_metric_values.csv,ssim_y,number,"SSIM (FR), raw value, higher is better"
+D3_07_sr_metric_values.csv,lpips_alex,number,"LPIPS (FR), raw value, lower is better"
+D3_07_sr_metric_values.csv,dists,number,"DISTS (FR), raw value, lower is better"
+D3_07_sr_metric_values.csv,dino_sim_hr,number,"DINO-sim (similarity or consistency), raw value, higher is better"
+D3_07_sr_metric_values.csv,dino_dense_hr,number,"DINO-dense (similarity or consistency), raw value, higher is better"
+D3_07_sr_metric_values.csv,clip_sim_hr,number,"CLIP-sim (similarity or consistency), raw value, higher is better"
+D3_07_sr_metric_values.csv,lr_cons_psnr,number,"LR-cons. (similarity or consistency), raw value, higher is better"
+D3_07_sr_metric_values.csv,niqe,number,"NIQE (NR), raw value, lower is better"
+D3_07_sr_metric_values.csv,brisque,number,"BRISQUE (NR), raw value, lower is better"
+D3_07_sr_metric_values.csv,musiq,number,"MUSIQ (NR), raw value, higher is better"
+D3_07_sr_metric_values.csv,maniqa,number,"MANIQA (NR), raw value, higher is better"
+D3_07_sr_metric_values.csv,clipiqa,number,"CLIP-IQA (NR), raw value, higher is better"
+D3_07_sr_metric_values.csv,clipiqa_plus,number,"CLIP-IQA+ (NR), raw value, higher is better"
+D3_07_sr_metric_values.csv,liqe,number,"LIQE (NR), raw value, higher is better"
+D3_07_sr_metric_values.csv,topiq_nr,number,"TOPIQ-NR (NR), raw value, higher is better"
+D3_07_sr_metric_values.csv,arniqa,number,"ARNIQA (NR), raw value, higher is better"
+D3_07_sr_metric_values.csv,qualiclip,number,"QualiCLIP (NR), raw value, higher is better"
+D3_07_sr_metric_values.csv,qalign,number,"Q-Align (VLM), raw value, higher is better"
+D3_07_sr_metric_values.csv,judge_p_same,number,"VLM-judge (VLM), raw value, higher is better"
+D3_07_sr_metric_values.csv,afine_all,number,"A-FINE (A-FINE), raw value, lower is better"
+D3_07_sr_metric_values.csv,afine_fr,number,"A-FINE fidelity term (A-FINE), raw value, lower is better"
+D3_07_sr_metric_values.csv,afine_nr,number,"A-FINE naturalness term (A-FINE), raw value, lower is better"
+D3_07_sr_metric_values.csv,ntire25_img,number,"NTIRE-25 score (composite), raw value, higher is better"
+D3_08_selection_pools.csv,split,text,"content split, dev (40 percent of contents) or test (60 percent), or all"
+D3_08_selection_pools.csv,pool,text,"all17, matched10, matched_gen4 or generative_all, see M_01_models.csv"
+D3_08_selection_pools.csv,metric,text,"metric key, see M_02_metrics.csv"
+D3_08_selection_pools.csv,metric_name,text,display name of the metric as in the article
+D3_08_selection_pools.csv,n_images,integer,number of images used
+D3_08_selection_pools.csv,n_models,integer,models in the pool
+D3_08_selection_pools.csv,sel_cer,number,"mean CER of the selected output, ties give the mean CER of the tied outputs"
+D3_08_selection_pools.csv,random_cer,number,"mean CER of random selection, the mean CER of the pool"
+D3_08_selection_pools.csv,diff_vs_random,number,mean of the per-image difference selected minus random
+D3_08_selection_pools.csv,diff_lo,number,lower bound of the difference
+D3_08_selection_pools.csv,diff_hi,number,upper bound of the difference
+D3_08_selection_pools.csv,oracle_cer,number,mean of the lowest CER of the pool
+D3_08_selection_pools.csv,rho_within,number,mean within-image Spearman correlation between the oriented metric and -CER
+D3_08_selection_pools.csv,rho_lo,number,lower bound
+D3_08_selection_pools.csv,rho_hi,number,upper bound
+D3_08_selection_pools.csv,pair_acc,number,pairwise accuracy on pairs of an output with CER 0 and an output with CER of at least 0.25
+D3_08_selection_pools.csv,pair_lo,number,lower bound
+D3_08_selection_pools.csv,pair_hi,number,upper bound
+D3_08_selection_pools.csv,n_pairs,integer,number of such pairs
+D3_08_selection_pools.csv,sel_lo,number,lower bound of the selection CER
+D3_08_selection_pools.csv,sel_hi,number,upper bound of the selection CER
+D3_08_selection_pools.csv,diff_excludes_0,boolean,True if the interval of the difference excludes 0
+D3_08_selection_pools.csv,better_than_random,boolean,True if the interval of the difference lies below 0
+D3_08_selection_pools.csv,source,text,result file of the code release from which the row is taken
+D3_08_selection_pools.csv,worse_than_random,boolean,True if the interval of the difference lies above 0
+D3_09_detection_summary.csv,metric,text,"metric key, see M_02_metrics.csv"
+D3_09_detection_summary.csv,metric_name,text,display name of the metric as in the article
+D3_09_detection_summary.csv,split,text,"content split, dev (40 percent of contents) or test (60 percent), or all"
+D3_09_detection_summary.csv,sel_cer,number,selection CER over all 17 models
+D3_09_detection_summary.csv,sel_cer_gen,number,selection CER over the generative candidates
+D3_09_detection_summary.csv,n_images,number,number of images used
+D3_09_detection_summary.csv,rho_within,number,mean within-image Spearman correlation with -CER
+D3_09_detection_summary.csv,rho_lo,number,lower bound
+D3_09_detection_summary.csv,rho_hi,number,upper bound
+D3_09_detection_summary.csv,pair_acc,number,pairwise accuracy
+D3_09_detection_summary.csv,pair_lo,number,lower bound
+D3_09_detection_summary.csv,pair_hi,number,upper bound
+D3_09_detection_summary.csv,n_pairs,number,number of correct and wrong pairs
+D3_09_detection_summary.csv,sel_lo,number,lower bound of the selection CER
+D3_09_detection_summary.csv,sel_hi,number,upper bound
+D3_09_detection_summary.csv,selg_lo,number,lower bound of the generative selection CER
+D3_09_detection_summary.csv,selg_hi,number,upper bound
+D3_10_paired_selection_differences.csv,analysis,text,name of the comparison
+D3_10_paired_selection_differences.csv,metric,text,"metric key, see M_02_metrics.csv"
+D3_10_paired_selection_differences.csv,value,number,value of the statistic
+D3_10_paired_selection_differences.csv,lo,number,lower bound of the 95 percent percentile bootstrap interval
+D3_10_paired_selection_differences.csv,hi,number,upper bound of the 95 percent percentile bootstrap interval
+D3_10_paired_selection_differences.csv,n,number,number of images
+D3_11_selection_by_ocr_engine.csv,engine,text,OCR engine whose CER is used
+D3_11_selection_by_ocr_engine.csv,pool,text,"candidate pool of the selection analysis, all17, matched10, matched_gen4 or generative_all, see M_01_models.csv"
+D3_11_selection_by_ocr_engine.csv,metric,text,"metric key, see M_02_metrics.csv"
+D3_11_selection_by_ocr_engine.csv,metric_name,text,display name of the metric as in the article
+D3_11_selection_by_ocr_engine.csv,n_images,integer,number of images used
+D3_11_selection_by_ocr_engine.csv,sel_cer,number,selection CER with this engine
+D3_11_selection_by_ocr_engine.csv,random_cer,number,random CER with this engine
+D3_11_selection_by_ocr_engine.csv,diff_vs_random,number,paired difference selected minus random
+D3_11_selection_by_ocr_engine.csv,diff_lo,number,lower bound
+D3_11_selection_by_ocr_engine.csv,diff_hi,number,upper bound
+D3_11_selection_by_ocr_engine.csv,oracle_cer,number,oracle CER with this engine
+D3_11_selection_by_ocr_engine.csv,better_than_random,boolean,interval below 0
+D3_11_selection_by_ocr_engine.csv,worse_than_random,boolean,interval above 0
+D3_11_selection_by_ocr_engine.csv,diff_vs_random_both_engines,number,"the difference of the article, CER averaged over both engines"
+D3_11_selection_by_ocr_engine.csv,better_both_engines,boolean,better than random with both engines averaged
+D3_11_selection_by_ocr_engine.csv,worse_both_engines,boolean,worse than random with both engines averaged
+D3_11_selection_by_ocr_engine.csv,same_verdict_as_both_engines,boolean,True if the verdict is the same as with the averaged CER
+D4_01_ntire_terms.csv,model,text,"SR model key, see M_01_models.csv (hr = the ground truth itself)"
+D4_01_ntire_terms.csv,family,text,"model family, interpolation, regression, gan or diffusion"
+D4_01_ntire_terms.csv,t_lpips,number,mean of 1 - LPIPS
+D4_01_ntire_terms.csv,t_dists,number,mean of 1 - DISTS
+D4_01_ntire_terms.csv,t_clipiqa,number,mean of CLIP-IQA
+D4_01_ntire_terms.csv,t_maniqa,number,mean of MANIQA
+D4_01_ntire_terms.csv,t_musiq,number,mean of MUSIQ / 100
+D4_01_ntire_terms.csv,t_niqe,number,"mean of max(0, (10 - NIQE) / 10), clipped per image"
+D4_01_ntire_terms.csv,score_equal_weights_clipped_per_image,number,"sum of the six term means, the equal-weight score of the weight analysis"
+D4_01_ntire_terms.csv,score_official,number,"official NTIRE-2025 aggregation, formula applied once to the dataset means"
+D4_01_ntire_terms.csv,rank_official,number,"rank by the official score, 1 = best"
+D4_01_ntire_terms.csv,score_per_image_mean,number,mean over images of the per-image score
+D4_02_weight_draws.csv,draw,integer,index of the draw
+D4_02_weight_draws.csv,w_lpips,number,weight of the LPIPS term
+D4_02_weight_draws.csv,w_dists,number,weight of the DISTS term
+D4_02_weight_draws.csv,w_clipiqa,number,weight of the CLIP-IQA term
+D4_02_weight_draws.csv,w_maniqa,number,weight of the MANIQA term
+D4_02_weight_draws.csv,w_musiq,number,weight of the MUSIQ term
+D4_02_weight_draws.csv,w_niqe,number,weight of the NIQE term
+D4_02_weight_draws.csv,winner,text,model with the highest weighted score
+D4_02_weight_draws.csv,runner_up,text,model with the second-highest weighted score
+D4_02_weight_draws.csv,winner_margin,number,weighted score of the winner minus that of the runner-up
+D4_02_weight_draws.csv,winner_changes,boolean,True if the winner is not the equal-weight winner
+D4_03_fragility_results.csv,analysis,text,family of the analysis
+D4_03_fragility_results.csv,setting,text,"scaling/aggregator, prior or term left out"
+D4_03_fragility_results.csv,subject,text,"model, term or all"
+D4_03_fragility_results.csv,quantity,text,name of the quantity
+D4_03_fragility_results.csv,value,number,value of the quantity; for the quantity winner the model is in subject and the value is empty
+D4_04_winner_margin.csv,competitor,text,model that would become the winner
+D4_04_winner_margin.csv,family,text,"model family, interpolation, regression, gan or diffusion"
+D4_04_winner_margin.csv,equal_weight_gap_mean_term,number,score of the winner minus that of the competitor with weights 1/6 each
+D4_04_winner_margin.csv,equal_weight_gap_sum,number,"the same gap with weights 1 each, the scale of the NTIRE-25 score"
+D4_04_winner_margin.csv,can_win,boolean,"False if the winner is better on every term, so that no weighting lets the competitor win"
+D4_04_winner_margin.csv,terms_moved_from,text,"terms from which weight is taken, separated by semicolons"
+D4_04_winner_margin.csv,term_moved_to,text,term to which the weight is given
+D4_04_winner_margin.csv,weight_to_move,number,"total-variation distance from the equal weights, the share of the total weight that must move, 0 to 1"
+H5_01_candidates_human.csv,dataset,text,dataset key
+H5_01_candidates_human.csv,split,text,"content split, dev (40 percent of contents) or test (60 percent), or all"
+H5_01_candidates_human.csv,metric,text,"metric key, see M_02_metrics.csv"
+H5_01_candidates_human.csv,candidate,text,description of the candidate score
+H5_01_candidates_human.csv,n,integer,number of rows (items) used
+H5_01_candidates_human.csv,n_contents,integer,number of contents (reference scenes) used
+H5_01_candidates_human.csv,srcc,number,Spearman rank correlation with the opinion scores
+H5_01_candidates_human.csv,krcc,number,Kendall rank correlation
+H5_01_candidates_human.csv,plcc_4pl,number,Pearson correlation after the four-parameter logistic mapping
+H5_01_candidates_human.csv,plcc_raw,number,Pearson correlation without mapping
+H5_01_candidates_human.csv,srcc_lo,number,lower bound of the SRCC
+H5_01_candidates_human.csv,srcc_hi,number,upper bound of the SRCC
+H5_01_candidates_human.csv,within_srcc,number,mean within-content SRCC
+H5_01_candidates_human.csv,within_lo,number,lower bound
+H5_01_candidates_human.csv,within_hi,number,upper bound
+H5_01_candidates_human.csv,pair_acc,number,pairwise accuracy
+H5_01_candidates_human.csv,pair_lo,number,lower bound
+H5_01_candidates_human.csv,pair_hi,number,upper bound
+H5_01_candidates_human.csv,B,integer,number of bootstrap resamples
+H5_01_candidates_human.csv,seed,integer,seed of numpy default_rng for the bootstrap resamples
+H5_01_candidates_human.csv,source,text,result file of the code release from which the row is taken
+H5_02_candidates_textprobe.csv,metric,text,"metric key, see M_02_metrics.csv"
+H5_02_candidates_textprobe.csv,candidate,text,description of the candidate score
+H5_02_candidates_textprobe.csv,split,text,"content split, dev (40 percent of contents) or test (60 percent), or all"
+H5_02_candidates_textprobe.csv,sel_cer,number,mean CER of the output selected among the 17 models
+H5_02_candidates_textprobe.csv,sel_cer_gen,number,mean CER of the output selected among the nine generative models
+H5_02_candidates_textprobe.csv,n_images,number,number of images used
+H5_02_candidates_textprobe.csv,rho_within,number,mean within-image Spearman correlation with the negative CER
+H5_02_candidates_textprobe.csv,rho_lo,number,lower bound
+H5_02_candidates_textprobe.csv,rho_hi,number,upper bound
+H5_02_candidates_textprobe.csv,pair_acc,number,pairwise accuracy on pairs of a correct and a wrong output
+H5_02_candidates_textprobe.csv,pair_lo,number,lower bound
+H5_02_candidates_textprobe.csv,pair_hi,number,upper bound
+H5_02_candidates_textprobe.csv,n_pairs,number,number of pairs of a correct and a wrong output
+H5_02_candidates_textprobe.csv,sel_lo,number,lower bound of sel_cer
+H5_02_candidates_textprobe.csv,sel_hi,number,upper bound of sel_cer
+H5_02_candidates_textprobe.csv,selg_lo,number,lower bound of sel_cer_gen
+H5_02_candidates_textprobe.csv,selg_hi,number,upper bound of sel_cer_gen
+H5_02_candidates_textprobe.csv,B,integer,number of bootstrap resamples
+H5_02_candidates_textprobe.csv,seed,integer,seed of numpy default_rng for the bootstrap resamples
+H5_02_candidates_textprobe.csv,source,text,result file of the code release from which the row is taken
+H5_03_profile_policies.csv,split,text,"content split, dev (40 percent of contents) or test (60 percent), or all"
+H5_03_profile_policies.csv,trust,text,trust axis
+H5_03_profile_policies.csv,policy,text,"scalar_arith = arithmetic mix with weight param on trust, scalar_harm = harmonic mix with weight param, profile_gate = best Q among the outputs with trust of at least param"
+H5_03_profile_policies.csv,param,number,weight of the trust axis or threshold of the trust axis
+H5_03_profile_policies.csv,cer,number,selection CER
+H5_03_profile_policies.csv,cer_lo,number,lower bound
+H5_03_profile_policies.csv,cer_hi,number,upper bound
+H5_03_profile_policies.csv,q_regret,number,share of the achievable range of Q that is lost
+H5_03_profile_policies.csv,frac_fallback,number,share of images in which no output reaches the threshold and the best Q is taken
+H5_03_profile_policies.csv,B,integer,number of bootstrap resamples
+H5_04_anchors.csv,block,text,raw block or term
+H5_04_anchors.csv,anchor_lo,number,"value mapped to 0, the 5th percentile"
+H5_04_anchors.csv,anchor_hi,number,"value mapped to 1, the 95th percentile"
+R_01_bootstrap_count.csv,part,text,diagnostic
+R_01_bootstrap_count.csv,scope,text,"dataset or family of rows, ALL for the total"
+R_01_bootstrap_count.csv,n_intervals,integer,interval bounds compared
+R_01_bootstrap_count.csv,max_abs_bound_change,number,largest change of a bound
+R_01_bootstrap_count.csv,mean_abs_bound_change,number,mean change of a bound
+R_01_bootstrap_count.csv,decisions_checked,integer,decisions compared
+R_01_bootstrap_count.csv,decisions_changed,integer,decisions that change
+R_01_bootstrap_count.csv,B_recomputed,integer,resamples of the recomputation
+R_02_threshold_summary.csv,dataset,text,dataset key
+R_02_threshold_summary.csv,n_metrics,integer,number of metrics
+R_02_threshold_summary.csv,tau_any_vs_0.25sd,number,Kendall tau between the orderings of the metrics by pairwise accuracy at the two thresholds named
+R_02_threshold_summary.csv,tau_any_vs_0.5sd,number,Kendall tau between the orderings of the metrics by pairwise accuracy at the two thresholds named
+R_02_threshold_summary.csv,tau_any_vs_1.0sd,number,Kendall tau between the orderings of the metrics by pairwise accuracy at the two thresholds named
+R_02_threshold_summary.csv,tau_0.25sd_vs_0.5sd,number,Kendall tau between the orderings of the metrics by pairwise accuracy at the two thresholds named
+R_02_threshold_summary.csv,tau_0.25sd_vs_1.0sd,number,Kendall tau between the orderings of the metrics by pairwise accuracy at the two thresholds named
+R_02_threshold_summary.csv,tau_0.5sd_vs_1.0sd,number,Kendall tau between the orderings of the metrics by pairwise accuracy at the two thresholds named
+R_02_threshold_summary.csv,pixel_below_0.5_any,text,"pixel-fidelity metrics with a pairwise accuracy below 0.5 at the threshold named, with the accuracy"
+R_02_threshold_summary.csv,n_pixel_below_0.5_any,number,number of pixel-fidelity metrics with a pairwise accuracy below 0.5 at the threshold named
+R_02_threshold_summary.csv,pixel_below_0.5_0.25sd,text,"pixel-fidelity metrics with a pairwise accuracy below 0.5 at the threshold named, with the accuracy"
+R_02_threshold_summary.csv,n_pixel_below_0.5_0.25sd,number,number of pixel-fidelity metrics with a pairwise accuracy below 0.5 at the threshold named
+R_02_threshold_summary.csv,pixel_below_0.5_0.5sd,text,"pixel-fidelity metrics with a pairwise accuracy below 0.5 at the threshold named, with the accuracy"
+R_02_threshold_summary.csv,n_pixel_below_0.5_0.5sd,number,number of pixel-fidelity metrics with a pairwise accuracy below 0.5 at the threshold named
+R_02_threshold_summary.csv,pixel_below_0.5_1.0sd,text,"pixel-fidelity metrics with a pairwise accuracy below 0.5 at the threshold named, with the accuracy"
+R_02_threshold_summary.csv,n_pixel_below_0.5_1.0sd,number,number of pixel-fidelity metrics with a pairwise accuracy below 0.5 at the threshold named
+R_02_threshold_summary.csv,best_metric_by_A_any,text,metric with the highest pairwise accuracy at the threshold named
+R_02_threshold_summary.csv,best_metric_by_A_0.5sd,text,metric with the highest pairwise accuracy at the threshold named
+R_02_threshold_summary.csv,best_metric_by_A_1.0sd,text,metric with the highest pairwise accuracy at the threshold named
+R_03_jpeg_matching.csv,scenario,text,"published_jpeg10, jpeg5, jpeg2 or no_jpeg"
+R_03_jpeg_matching.csv,metric,text,"metric key, see M_02_metrics.csv"
+R_03_jpeg_matching.csv,kind,text,"kind of row, see the description of the file"
+R_03_jpeg_matching.csv,n_images,integer,number of images used
+R_03_jpeg_matching.csv,n_comparisons,integer,comparisons of the edit with a corruption
+R_03_jpeg_matching.csv,SSI,number,semantic sensitivity index
+R_03_jpeg_matching.csv,SSI_lo,number,lower bound
+R_03_jpeg_matching.csv,SSI_hi,number,upper bound
+R_03_jpeg_matching.csv,SSI_published,number,index of the article
+R_03_jpeg_matching.csv,delta_vs_published,number,SSI minus SSI_published
+R_03_jpeg_matching.csv,excludes_0.5,boolean,True if the interval excludes 0.5
+R_04_jpeg_matching_summary.csv,scenario,text,scenario
+R_04_jpeg_matching_summary.csv,n_pairs_jpeg_used,integer,edit pairs whose JPEG version is used
+R_04_jpeg_matching_summary.csv,n_metrics,integer,metrics
+R_04_jpeg_matching_summary.csv,max_abs_SSI_change,number,largest change of an index
+R_04_jpeg_matching_summary.csv,mean_abs_SSI_change,number,mean change of an index
+R_04_jpeg_matching_summary.csv,metric_of_max_change,text,metric with the largest change
+R_04_jpeg_matching_summary.csv,n_side_of_05_changed,integer,indices that change their side of 0.5
+R_04_jpeg_matching_summary.csv,n_excl05_status_changed,integer,intervals that change whether they exclude 0.5
+R_04_jpeg_matching_summary.csv,kendall_tau_ordering_vs_published,number,Kendall tau between the orderings of the metrics
+R_05_probe_backgrounds_ssi.csv,background,text,"all, synthetic_background or natural_background"
+R_05_probe_backgrounds_ssi.csv,metric,text,"metric key, see M_02_metrics.csv"
+R_05_probe_backgrounds_ssi.csv,kind,text,"kind of row, see the description of the file"
+R_05_probe_backgrounds_ssi.csv,n_images,integer,number of images used
+R_05_probe_backgrounds_ssi.csv,n_comparisons,integer,comparisons
+R_05_probe_backgrounds_ssi.csv,SSI,number,semantic sensitivity index
+R_05_probe_backgrounds_ssi.csv,SSI_lo,number,lower bound
+R_05_probe_backgrounds_ssi.csv,SSI_hi,number,upper bound
+R_05_probe_backgrounds_ssi.csv,excludes_0.5,boolean,True if the interval excludes 0.5
+R_06_probe_backgrounds_selection.csv,split,text,"content split, dev (40 percent of contents) or test (60 percent), or all"
+R_06_probe_backgrounds_selection.csv,background,text,"all, synthetic_background or natural_background"
+R_06_probe_backgrounds_selection.csv,metric,text,"metric key, see M_02_metrics.csv"
+R_06_probe_backgrounds_selection.csv,n_images,integer,number of images used
+R_06_probe_backgrounds_selection.csv,sel_cer,number,selection CER
+R_06_probe_backgrounds_selection.csv,random_cer,number,expected CER of random selection
+R_06_probe_backgrounds_selection.csv,diff_vs_random,number,"sel_cer minus random_cer, paired over images"
+R_06_probe_backgrounds_selection.csv,diff_lo,number,lower bound
+R_06_probe_backgrounds_selection.csv,diff_hi,number,upper bound
+R_06_probe_backgrounds_selection.csv,oracle_cer,number,lowest CER of the pool
+R_06_probe_backgrounds_selection.csv,rho_within,number,mean within-image Spearman correlation with the negative CER
+R_06_probe_backgrounds_selection.csv,rho_lo,number,lower bound
+R_06_probe_backgrounds_selection.csv,rho_hi,number,upper bound
+R_06_probe_backgrounds_selection.csv,pair_acc,number,pairwise accuracy
+R_06_probe_backgrounds_selection.csv,pair_lo,number,lower bound
+R_06_probe_backgrounds_selection.csv,pair_hi,number,upper bound
+R_06_probe_backgrounds_selection.csv,n_pairs,integer,pairs of a correct and a wrong output
+R_06_probe_backgrounds_selection.csv,diff_excludes_0,boolean,True if the interval of the difference excludes 0
+R_06_probe_backgrounds_selection.csv,worse_than_random,boolean,True if the interval of the difference lies above 0
+R_06_probe_backgrounds_selection.csv,better_than_random,boolean,True if it lies below 0
+R_07_recomputation_checks.csv,script,text,analysis script of the code release
+R_07_recomputation_checks.csv,check,text,quantity recomputed
+R_07_recomputation_checks.csv,max_abs_difference,number,largest absolute difference
+R_07_recomputation_checks.csv,tolerance,number,tolerance
+R_07_recomputation_checks.csv,passed,boolean,True if within the tolerance
+R_08_published_psnr_reproduction.csv,model,text,"SR model key, see M_01_models.csv (hr = the ground truth itself)"
+R_08_published_psnr_reproduction.csv,dataset,text,benchmark
+R_08_published_psnr_reproduction.csv,lr_source,text,"matlab_official = official MATLAB bicubic LR images, torch_make_lr = LR images of this study"
+R_08_published_psnr_reproduction.csv,n,integer,number of images
+R_08_published_psnr_reproduction.csv,psnr_y,number,"Y-channel PSNR in dB, border cropped by the scale"
+R_08_published_psnr_reproduction.csv,ssim_y,number,Y-channel SSIM
+R_08_published_psnr_reproduction.csv,source,text,result file of the code release from which the row is taken
+R_08_published_psnr_reproduction.csv,psnr_published,number,PSNR published by the authors of the model
+R_08_published_psnr_reproduction.csv,ssim_published,number,SSIM published by the authors of the model
+R_08_published_psnr_reproduction.csv,psnr_minus_published,number,"psnr_y minus psnr_published, for the MATLAB LR images"
+R_08_published_psnr_reproduction.csv,in_published_comparison,boolean,"True for the rows of the comparison of the article, the five regression networks with the MATLAB LR images"
+M_03_datasets.csv,dataset,text,dataset key
+M_03_datasets.csv,role,text,analyses that use the dataset
+M_03_datasets.csv,n_images_total,integer,"SR images of the dataset, or HR images for a benchmark, or images of the probe"
+M_03_datasets.csv,n_items_used,number,"items that enter the analyses, an item being one image scored by the metrics"
+M_03_datasets.csv,n_contents_used,integer,contents (scenes or HR images) that enter the analyses
+M_03_datasets.csv,n_dev_contents,number,contents of the development split
+M_03_datasets.csv,n_test_contents,number,contents of the test split
+M_03_datasets.csv,reference,text,reference available to the FR metrics
+M_03_datasets.csv,ground_truth,text,what serves as ground truth
+M_03_datasets.csv,in_this_package,text,what this package holds of the dataset
+D3_12_judge_edit_summary.csv,quantity,text,paired_acc_sem_lower_than_X = share of test images whose edit has a lower p_same than the version with corruption X; auroc_sem_vs_X = area under the ROC curve of p_same between the edits and the versions with corruption X; frac_sem_p_gt_0.5 and frac_benign_p_gt_0.5 = share of edits and of corrupted versions with p_same above 0.5; mean_p_same_X and median_p_same_X per version; auroc_category_X and auroc_letter_height_X by category and letter-height tercile
+D3_12_judge_edit_summary.csv,value,number,value
+00_item_flow.csv,analysis,text,analysis
+00_item_flow.csv,step,text,"step, numbered in order"
+00_item_flow.csv,n,integer,count
+00_item_flow.csv,unit,text,unit of the count
+00_item_flow.csv,note,text,what defines the step
+00_item_flow.csv,file,text,file of this package in which the count can be checked
+00_claims_ledger.csv,claim_id,text,identifier of the claim
+00_claims_ledger.csv,location,text,section or table of the article
+00_claims_ledger.csv,statement,text,what the number or statement says
+00_claims_ledger.csv,printed_value,text,"value as printed in the article, True or False for a statement, a list separated by semicolons for a set"
+00_claims_ledger.csv,recomputed_value,number,"value recomputed from the package before rounding, empty for a statement or a set"
+00_claims_ledger.csv,recomputed_display,text,recomputed value rounded as in the article
+00_claims_ledger.csv,matches,boolean,"True if recomputed_display equals printed_value, or if the value lies exactly halfway between two printed values"
+00_claims_ledger.csv,rounding_note,text,remark on a value that lies exactly halfway between two printed values
+00_claims_ledger.csv,printed_value_found_in_section,text,"yes if the printed value occurs in the text of that section of main.tex, not applicable for a statement or a set"
+00_claims_ledger.csv,evidence,text,"file, row filter and column from which the value is recomputed"
+00_hypothesis_evidence.csv,hypothesis,text,H1 to H5
+00_hypothesis_evidence.csv,role,text,"statement, pre-specified criterion, evidence, robustness, qualification or verdict"
+00_hypothesis_evidence.csv,evidence,text,what is tested or shown
+00_hypothesis_evidence.csv,result,text,result
+00_hypothesis_evidence.csv,outcome,text,"outcome against the criterion, or the verdict of the article"
+00_hypothesis_evidence.csv,claim_ids,text,"claims of 00_claims_ledger.csv, separated by semicolons"
+00_hypothesis_evidence.csv,files,text,"files of this package with the numbers, separated by semicolons"
+00_package_validation.csv,check_id,text,identifier of the check
+00_package_validation.csv,check,text,what is recomputed and against which stored file
+00_package_validation.csv,n_values,integer,number of values compared
+00_package_validation.csv,max_abs_difference,number,largest absolute difference
+00_package_validation.csv,tolerance,number,tolerance
+00_package_validation.csv,passed,boolean,True if the difference is within the tolerance
+00_package_validation.csv,note,text,remark
+00_data_dictionary.csv,file,text,file of this package
+00_data_dictionary.csv,column,text,column of the file
+00_data_dictionary.csv,type,text,"integer, number, boolean or text"
+00_data_dictionary.csv,description,text,meaning of the column
+00_file_manifest.csv,file,text,file of this package
+00_file_manifest.csv,part,text,part of the article the file belongs to
+00_file_manifest.csv,title,text,title
+00_file_manifest.csv,description,text,content of the file
+00_file_manifest.csv,exploratory,text,True if the file holds an analysis that was not in the analysis plan
+00_file_manifest.csv,rows,text,data rows
+00_file_manifest.csv,columns,text,columns
+00_file_manifest.csv,bytes,text,"size in bytes, empty for the manifest itself"
+00_file_manifest.csv,sha256,text,"SHA-256 checksum of the file, empty for the manifest itself"
+00_file_manifest.csv,derived_from,text,result files of the code release from which the file is derived

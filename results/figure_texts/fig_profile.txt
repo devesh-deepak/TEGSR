@@ -1,0 +1,30 @@
+λ=0
+λ=0.25
+λ=0.5
+λ=0.9
+λ=1
+θ=0.05
+θ=0.2
+θ=0.5
+θ=0.7
+θ=0.9
+Quality regret, share of the achievable quality range given up (lower is better, square-root axis)
+0
+0.01
+0.05
+0.1
+0.2
+0.3
+0.4
+0.5
+CER of the selected output (log, lower is better)
+0.005
+0.01
+0.02
+0.05
+Test split, 17 SR candidates per image, trust = VLM judge, thin bars = 95% CI of the CER
+scalar score / best λ·trust + (1−λ)·quality
+profile gate / best quality with trust ≥ θ
+same policies with / CLIP-sim as trust
+random selection / (grey line)
+oracle CER = 0 / (off the log axis)

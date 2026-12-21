@@ -1,0 +1,276 @@
+{
+ "n_images": 600,
+ "image_size": [
+  256,
+  256
+ ],
+ "lr_size": [
+  64,
+  64
+ ],
+ "master_seed": 20261210,
+ "dataset_sha256": "c729930eac6ef7cf4070acb88318e228c8cfc9a6e536a9fb57002c3edc0f35c0",
+ "versions": {
+  "python": "3.12.7",
+  "numpy": "2.4.4",
+  "pillow": "12.2.0",
+  "torch": "2.10.0+cu128",
+  "opencv": "4.11.0",
+  "freetype": "2.14.3"
+ },
+ "category": {
+  "random": 168,
+  "twin": 144,
+  "sign": 144,
+  "rnm_cld": 88,
+  "confstr": 56
+ },
+ "bg_type": {
+  "texture": 139,
+  "natural_plate": 116,
+  "gradient": 100,
+  "natural_translucent": 92,
+  "flat": 64,
+  "stripes": 46,
+  "tiles": 43
+ },
+ "has_natural_bg": 208,
+ "case": {
+  "upper": 425,
+  "lower": 140,
+  "title": 35
+ },
+ "n_chars": {
+  "4": 167,
+  "5": 122,
+  "6": 139,
+  "7": 126,
+  "8": 46
+ },
+ "split": {
+  "test": 306,
+  "dev": 294
+ },
+ "n_fonts": 22,
+ "n_font_families": 12,
+ "font_counts": {
+  "LiberationMono-Bold": 34,
+  "NotoSansMono": 32,
+  "DejaVuSerif": 32,
+  "LiberationSerif": 31,
+  "LiberationSans-Bold": 30,
+  "DejaVuSans-Bold": 30,
+  "NotoSansMono-Bold": 30,
+  "NimbusSansNarrow-Bold": 29,
+  "LiberationMono": 29,
+  "DejaVuSans": 28,
+  "LiberationSerif-Bold": 26,
+  "Ubuntu": 26,
+  "C059-Bold": 26,
+  "DejaVuSansMono": 26,
+  "C059-Roman": 25,
+  "URWGothic-Demi": 25,
+  "Ubuntu-Bold": 25,
+  "URWGothic-Book": 25,
+  "LiberationSans": 24,
+  "P052-Roman": 23,
+  "DejaVuSansMono-Bold": 23,
+  "DejaVuSerif-Bold": 21
+ },
+ "font_licences": {
+  "C059-Bold": {
+   "family": "C059 (Century Schoolbook)",
+   "style": "Bold",
+   "licence": "AGPL-3 with font exception (URW++ base-35 fonts)",
+   "source": "Debian pkg fonts-urw-base35 20200910-1; /usr/share/doc/fonts-urw-base35/copyright",
+   "sha256": "75dea10068264324522e7b96612083582eee0158eb728fa9c219279890f33e26",
+   "n_images": 26
+  },
+  "C059-Roman": {
+   "family": "C059 (Century Schoolbook)",
+   "style": "Roman",
+   "licence": "AGPL-3 with font exception (URW++ base-35 fonts)",
+   "source": "Debian pkg fonts-urw-base35 20200910-1; /usr/share/doc/fonts-urw-base35/copyright",
+   "sha256": "e00cc7b88f0cf25ae43f0e48de39d0043fe042b55719a3ac32669ab3369542ec",
+   "n_images": 25
+  },
+  "DejaVuSans": {
+   "family": "DejaVu Sans",
+   "style": "Regular",
+   "licence": "Bitstream Vera licence (DejaVu changes public domain)",
+   "source": "Debian pkg fonts-dejavu-core 2.37-2build1; /usr/share/doc/fonts-dejavu-core/copyright",
+   "sha256": "690243adfefe0ce154b547db6205794bd30ac4277275179517a90994f4980648",
+   "n_images": 28
+  },
+  "DejaVuSans-Bold": {
+   "family": "DejaVu Sans",
+   "style": "Bold",
+   "licence": "Bitstream Vera licence (DejaVu changes public domain)",
+   "source": "Debian pkg fonts-dejavu-core 2.37-2build1; /usr/share/doc/fonts-dejavu-core/copyright",
+   "sha256": "d1c3ff99f1e1ce1827a33efd4dad81f40babda06bff9e43bd7591c86662a287b",
+   "n_images": 30
+  },
+  "DejaVuSansMono": {
+   "family": "DejaVu Sans Mono",
+   "style": "Regular",
+   "licence": "Bitstream Vera licence (DejaVu changes public domain)",
+   "source": "Debian pkg fonts-dejavu-core 2.37-2build1; /usr/share/doc/fonts-dejavu-core/copyright",
+   "sha256": "39c29931201f08dd89fdba4129c76288e6baeecf7c94fe4f6a757f2b50718b1b",
+   "n_images": 26
+  },
+  "DejaVuSansMono-Bold": {
+   "family": "DejaVu Sans Mono",
+   "style": "Bold",
+   "licence": "Bitstream Vera licence (DejaVu changes public domain)",
+   "source": "Debian pkg fonts-dejavu-core 2.37-2build1; /usr/share/doc/fonts-dejavu-core/copyright",
+   "sha256": "f8aa70b5d4210d77624f5b5b5cf094fadf9fd019caf5b528fa5af42fc4ac43a5",
+   "n_images": 23
+  },
+  "DejaVuSerif": {
+   "family": "DejaVu Serif",
+   "style": "Regular",
+   "licence": "Bitstream Vera licence (DejaVu changes public domain)",
+   "source": "Debian pkg fonts-dejavu-core 2.37-2build1; /usr/share/doc/fonts-dejavu-core/copyright",
+   "sha256": "3731a19f2b50d86d81dd1a1effcd81492ed1fa44f6ea904792dd98fdae9b3dfe",
+   "n_images": 32
+  },
+  "DejaVuSerif-Bold": {
+   "family": "DejaVu Serif",
+   "style": "Bold",
+   "licence": "Bitstream Vera licence (DejaVu changes public domain)",
+   "source": "Debian pkg fonts-dejavu-core 2.37-2build1; /usr/share/doc/fonts-dejavu-core/copyright",
+   "sha256": "f81ce497906182460f9a4beb89bec7c1265af2182f8110c25821dfc88486942e",
+   "n_images": 21
+  },
+  "LiberationMono": {
+   "family": "Liberation Mono",
+   "style": "Regular",
+   "licence": "SIL Open Font License 1.1",
+   "source": "Debian pkg fonts-liberation2 2.1.5-1 / fonts-noto-mono 20201225-1build1; /usr/share/doc/<pkg>/copyright",
+   "sha256": "6b3809450cf6253b36d157198dc15004a5fbade9abad5543c377feb7bb29139c",
+   "n_images": 29
+  },
+  "LiberationMono-Bold": {
+   "family": "Liberation Mono",
+   "style": "Bold",
+   "licence": "SIL Open Font License 1.1",
+   "source": "Debian pkg fonts-liberation2 2.1.5-1 / fonts-noto-mono 20201225-1build1; /usr/share/doc/<pkg>/copyright",
+   "sha256": "29534b0aad22fa386843365da6f04102df8d6a076e06a2a5ce270f83dd1bf351",
+   "n_images": 34
+  },
+  "LiberationSans": {
+   "family": "Liberation Sans",
+   "style": "Regular",
+   "licence": "SIL Open Font License 1.1",
+   "source": "Debian pkg fonts-liberation2 2.1.5-1 / fonts-noto-mono 20201225-1build1; /usr/share/doc/<pkg>/copyright",
+   "sha256": "8d91388f1d3604b3b8ae0e3ee2d140e50cd6122f9214514f4aca772540a4076d",
+   "n_images": 24
+  },
+  "LiberationSans-Bold": {
+   "family": "Liberation Sans",
+   "style": "Bold",
+   "licence": "SIL Open Font License 1.1",
+   "source": "Debian pkg fonts-liberation2 2.1.5-1 / fonts-noto-mono 20201225-1build1; /usr/share/doc/<pkg>/copyright",
+   "sha256": "ba0e0dc3f7aca5b0afbc31e800531ee43be3aa79ae35b2ef1f6470a9547765c4",
+   "n_images": 30
+  },
+  "LiberationSerif": {
+   "family": "Liberation Serif",
+   "style": "Regular",
+   "licence": "SIL Open Font License 1.1",
+   "source": "Debian pkg fonts-liberation2 2.1.5-1 / fonts-noto-mono 20201225-1build1; /usr/share/doc/<pkg>/copyright",
+   "sha256": "29d12439831b7f59194efec85872f24f54eff05738933f9a860220d2abff88ba",
+   "n_images": 31
+  },
+  "LiberationSerif-Bold": {
+   "family": "Liberation Serif",
+   "style": "Bold",
+   "licence": "SIL Open Font License 1.1",
+   "source": "Debian pkg fonts-liberation2 2.1.5-1 / fonts-noto-mono 20201225-1build1; /usr/share/doc/<pkg>/copyright",
+   "sha256": "446a4421f297698427170fd7db20e59169a4188baaaf940e9bea58af6341a723",
+   "n_images": 26
+  },
+  "NimbusSansNarrow-Bold": {
+   "family": "Nimbus Sans Narrow",
+   "style": "Bold",
+   "licence": "AGPL-3 with font exception (URW++ base-35 fonts)",
+   "source": "Debian pkg fonts-urw-base35 20200910-1; /usr/share/doc/fonts-urw-base35/copyright",
+   "sha256": "6d7cec07f5a9035e208532dab35a51312aef4a7f26eb524dd614c9fcd97c3264",
+   "n_images": 29
+  },
+  "NotoSansMono": {
+   "family": "Noto Sans Mono",
+   "style": "Regular",
+   "licence": "SIL Open Font License 1.1",
+   "source": "Debian pkg fonts-liberation2 2.1.5-1 / fonts-noto-mono 20201225-1build1; /usr/share/doc/<pkg>/copyright",
+   "sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f",
+   "n_images": 32
+  },
+  "NotoSansMono-Bold": {
+   "family": "Noto Sans Mono",
+   "style": "Bold",
+   "licence": "SIL Open Font License 1.1",
+   "source": "Debian pkg fonts-liberation2 2.1.5-1 / fonts-noto-mono 20201225-1build1; /usr/share/doc/<pkg>/copyright",
+   "sha256": "b22563d5f03b345a62115e78d8789c9ed99c2cfa8059fad6e7a5c4ced288e21e",
+   "n_images": 30
+  },
+  "P052-Roman": {
+   "family": "P052 (Palatino)",
+   "style": "Roman",
+   "licence": "AGPL-3 with font exception (URW++ base-35 fonts)",
+   "source": "Debian pkg fonts-urw-base35 20200910-1; /usr/share/doc/fonts-urw-base35/copyright",
+   "sha256": "f054a7389d8d0e9f4c5f7b4c21feb7e2b14bec8004a1e92778a78d149524eea9",
+   "n_images": 23
+  },
+  "URWGothic-Book": {
+   "family": "URW Gothic",
+   "style": "Book",
+   "licence": "AGPL-3 with font exception (URW++ base-35 fonts)",
+   "source": "Debian pkg fonts-urw-base35 20200910-1; /usr/share/doc/fonts-urw-base35/copyright",
+   "sha256": "04318316cee29950805110c9c8949eea189ef5575132881f4d4d7e03e5299903",
+   "n_images": 25
+  },
+  "URWGothic-Demi": {
+   "family": "URW Gothic",
+   "style": "Demi",
+   "licence": "AGPL-3 with font exception (URW++ base-35 fonts)",
+   "source": "Debian pkg fonts-urw-base35 20200910-1; /usr/share/doc/fonts-urw-base35/copyright",
+   "sha256": "5b009410cf5231dcb1e45b155c1afedcfc63d82042fd8c414d0dd7705c9fbbae",
+   "n_images": 25
+  },
+  "Ubuntu": {
+   "family": "Ubuntu",
+   "style": "Regular",
+   "licence": "Ubuntu Font Licence 1.0 (free to use/redistribute; Debian non-free)",
+   "source": "Debian pkg fonts-ubuntu 0.83-6ubuntu1; /usr/share/doc/fonts-ubuntu/copyright",
+   "sha256": "52c1afa489ae7bfd893af6cdd9f1af258005703600449e70d338caabcff507e5",
+   "n_images": 26
+  },
+  "Ubuntu-Bold": {
+   "family": "Ubuntu",
+   "style": "Bold",
+   "licence": "Ubuntu Font Licence 1.0 (free to use/redistribute; Debian non-free)",
+   "source": "Debian pkg fonts-ubuntu 0.83-6ubuntu1; /usr/share/doc/fonts-ubuntu/copyright",
+   "sha256": "c90e629e932f768909bdce1481ccd259d8aff1490a4bc1cf94d5413492317336",
+   "n_images": 25
+  }
+ },
+ "letter_h_lr": {
+  "min": 4.01,
+  "p10": 4.319,
+  "median": 5.67,
+  "p90": 7.09,
+  "max": 7.49,
+  "mean": 5.68555
+ },
+ "letter_h_hr_mean": 22.742150000000002,
+ "noise_sigma_mean": 1.534285,
+ "blur_sigma_nonzero_frac": 0.595,
+ "unique_strings": 412,
+ "n_with_twin": 376,
+ "natural_sources": 135,
+ "natural_source_datasets": {
+  "bsd100": 70,
+  "urban100": 65
+ }
+}

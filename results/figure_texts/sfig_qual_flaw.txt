@@ -1,0 +1,30 @@
+(a) Urban100 img_018: the clean reference and the seven flawed references (98×98 px crop, enlarged ×4).
+clean reference
+JPEG q70
+JPEG q30
+noise σ4
+noise σ8
+blur σ0.6
+blur σ1.5
+mixture
+(b) Two outputs scored against the clean and the blurred reference: the LPIPS order reverses.
+HAT-L
+reference: clean
+LPIPS 0.562
+DISTS 0.247
+PSNR-Y 24.3 dB
+ESRGAN
+reference: clean
+LPIPS 0.207
+DISTS 0.144
+PSNR-Y 21.0 dB
+HAT-L
+reference: blurred σ1.5
+LPIPS 0.200
+DISTS 0.201
+PSNR-Y 30.1 dB
+ESRGAN
+reference: blurred σ1.5
+LPIPS 0.633
+DISTS 0.259
+PSNR-Y 23.0 dB

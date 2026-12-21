@@ -1,0 +1,5 @@
+scenario,n_pairs_jpeg_used,n_metrics,max_abs_SSI_change,mean_abs_SSI_change,metric_of_max_change,n_side_of_05_changed,n_excl05_status_changed,kendall_tau_ordering_vs_published
+published_jpeg10,472,24,0.0,0.0,niqe,0,0,1.0
+jpeg5,438,24,0.008018867924528217,0.0019523060796645768,lr_cons_psnr,0,0,0.9927536231884059
+jpeg2,310,24,0.02908805031446543,0.008261268343815506,maniqa,0,0,0.9401104411896128
+no_jpeg,0,24,0.09764150943396227,0.021403301886792445,maniqa,0,0,0.891304347826087

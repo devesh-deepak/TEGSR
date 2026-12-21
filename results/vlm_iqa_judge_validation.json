@@ -1,0 +1,351 @@
+{
+ "meta": {
+  "transformers": "5.3.0",
+  "torch": "2.10.0+cu128",
+  "gpu": "NVIDIA H100 NVL MIG 3g.47gb",
+  "date": "2026-12-10 20:16:08",
+  "judge_info": {
+   "model": "Qwen/Qwen3.5-9B",
+   "snapshot": "$HOME/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+   "dtype": "torch.bfloat16",
+   "yes_ids": [
+    7179,
+    9175,
+    9405,
+    13602
+   ],
+   "no_ids": [
+    2083,
+    2233,
+    2665,
+    8725
+   ],
+   "load_seconds": 6.9
+  },
+  "prompts": {
+   "v1": "Image 1 is a reference image. Image 2 is a candidate reconstruction of the same scene. Ignore differences in sharpness, noise, colour or compression artifacts and compare only the CONTENT. Do both images contain exactly the same text (every character identical) and the same objects and structures? Answer with one word: Yes or No.",
+   "v2": "Here are two images of what should be the same scene. Image 1 is the ground truth, Image 2 is a super-resolved version. Is the content of Image 2 identical to Image 1 -- the same text with the same characters, the same objects, shapes, and layout -- apart from possible blur, noise or compression? Answer Yes or No.",
+   "v3": "Do these two images contain exactly the same text and objects? Answer Yes or No.",
+   "v4": "Image 1 is a reference. Image 2 is a candidate that may be blurry or noisy. Compare them carefully: read every character of any text and look at every object. Are ALL characters and objects exactly the same in both images? Answer with one word: Yes or No.",
+   "v5": "Read the text in Image 1 and the text in Image 2 character by character. Is every single character identical (ignore blur, noise and compression)? Answer Yes or No."
+  }
+ },
+ "n_pairs": {
+  "all": 450,
+  "dev": 144,
+  "test": 306
+ },
+ "dev": {
+  "v1:0": {
+   "n": 144,
+   "mean_mass_on_yes_no": 0.9995922032329772,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.15965440968672434,
+    "text/neg_other": 0.013850104622542858,
+    "text/pos": 0.20393959184487662,
+    "nat/neg_other": 0.003333244821988046,
+    "nat/neg_patch": 0.04519020641843478,
+    "nat/pos": 0.38346171710226273
+   },
+   "auroc_overall": 0.8530815972222222,
+   "auroc_text_pos_vs_neg_edit": 0.5255555555555556,
+   "auroc_text_pos_vs_neg_other": 0.9477777777777777,
+   "auroc_nat_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_patch": 1.0,
+   "auroc_text_pos_vs_edit_blur": 0.48,
+   "auroc_text_pos_vs_edit_jpeg": 0.63,
+   "auroc_text_pos_vs_edit_noise": 0.47000000000000003,
+   "sec_per_pair": 0.11332543525430891,
+   "selection_criterion_mean_of(text_edit,nat_patch)": 0.7627777777777778
+  },
+  "v1:512": {
+   "n": 144,
+   "mean_mass_on_yes_no": 0.9997026369803481,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.17133949539468935,
+    "text/neg_other": 0.005101087250902007,
+    "text/pos": 0.8205143014589945,
+    "nat/neg_other": 0.005717483905350996,
+    "nat/neg_patch": 0.027274532735140786,
+    "nat/pos": 0.3333988082077768
+   },
+   "auroc_overall": 0.9542100694444444,
+   "auroc_text_pos_vs_neg_edit": 0.8855555555555555,
+   "auroc_text_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_patch": 1.0,
+   "auroc_text_pos_vs_edit_blur": 0.92,
+   "auroc_text_pos_vs_edit_jpeg": 0.9,
+   "auroc_text_pos_vs_edit_noise": 0.8400000000000001,
+   "sec_per_pair": 0.1639785667260488,
+   "selection_criterion_mean_of(text_edit,nat_patch)": 0.9427777777777777
+  },
+  "v2:0": {
+   "n": 144,
+   "mean_mass_on_yes_no": 0.9985563887490166,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.22429135479032994,
+    "text/neg_other": 0.023419695813208817,
+    "text/pos": 0.27647313897808395,
+    "nat/neg_other": 0.00048391005435001314,
+    "nat/neg_patch": 0.005101952003315091,
+    "nat/pos": 0.38694650928179425
+   },
+   "auroc_overall": 0.8893229166666666,
+   "auroc_text_pos_vs_neg_edit": 0.5655555555555556,
+   "auroc_text_pos_vs_neg_other": 0.9955555555555555,
+   "auroc_nat_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_patch": 1.0,
+   "auroc_text_pos_vs_edit_blur": 0.5599999999999999,
+   "auroc_text_pos_vs_edit_jpeg": 0.61,
+   "auroc_text_pos_vs_edit_noise": 0.49,
+   "sec_per_pair": 0.08812693092558119,
+   "selection_criterion_mean_of(text_edit,nat_patch)": 0.7827777777777778
+  },
+  "v2:512": {
+   "n": 144,
+   "mean_mass_on_yes_no": 0.9992438091172112,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.1401799343759194,
+    "text/neg_other": 0.01025757049016344,
+    "text/pos": 0.6940376152594884,
+    "nat/neg_other": 0.0005113612294533394,
+    "nat/neg_patch": 0.006414915234523101,
+    "nat/pos": 0.4196445867419243
+   },
+   "auroc_overall": 0.9633246527777778,
+   "auroc_text_pos_vs_neg_edit": 0.91,
+   "auroc_text_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_patch": 1.0,
+   "auroc_text_pos_vs_edit_blur": 0.92,
+   "auroc_text_pos_vs_edit_jpeg": 0.92,
+   "auroc_text_pos_vs_edit_noise": 0.8500000000000001,
+   "sec_per_pair": 0.21448785894446903,
+   "selection_criterion_mean_of(text_edit,nat_patch)": 0.9550000000000001
+  },
+  "v3:0": {
+   "n": 144,
+   "mean_mass_on_yes_no": 0.9999314087132612,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.1260566084301293,
+    "text/neg_other": 0.0001337757342146991,
+    "text/pos": 0.2707917751974795,
+    "nat/neg_other": 2.1996248518816072e-05,
+    "nat/neg_patch": 0.015110640126901368,
+    "nat/pos": 0.6546913294328583
+   },
+   "auroc_overall": 0.8754340277777778,
+   "auroc_text_pos_vs_neg_edit": 0.6033333333333333,
+   "auroc_text_pos_vs_neg_other": 0.9577777777777778,
+   "auroc_nat_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_patch": 1.0,
+   "auroc_text_pos_vs_edit_blur": 0.62,
+   "auroc_text_pos_vs_edit_jpeg": 0.63,
+   "auroc_text_pos_vs_edit_noise": 0.5399999999999999,
+   "sec_per_pair": 0.08047372765011257,
+   "selection_criterion_mean_of(text_edit,nat_patch)": 0.8016666666666666
+  },
+  "v3:512": {
+   "n": 144,
+   "mean_mass_on_yes_no": 0.999937019414372,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.16872984920264572,
+    "text/neg_other": 3.539719667363291e-05,
+    "text/pos": 0.8599967817465465,
+    "nat/neg_other": 3.380914060673806e-05,
+    "nat/neg_patch": 0.008829060062352154,
+    "nat/pos": 0.5654262105623881
+   },
+   "auroc_overall": 0.9613715277777778,
+   "auroc_text_pos_vs_neg_edit": 0.9066666666666667,
+   "auroc_text_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_patch": 1.0,
+   "auroc_text_pos_vs_edit_blur": 0.91,
+   "auroc_text_pos_vs_edit_jpeg": 0.97,
+   "auroc_text_pos_vs_edit_noise": 0.8700000000000001,
+   "sec_per_pair": 0.2020159082280265,
+   "selection_criterion_mean_of(text_edit,nat_patch)": 0.9533333333333334
+  },
+  "v4:0": {
+   "n": 144,
+   "mean_mass_on_yes_no": 0.9996837870114379,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.119565932204326,
+    "text/neg_other": 0.024191511142998934,
+    "text/pos": 0.1359024522205194,
+    "nat/neg_other": 0.0007869942467853738,
+    "nat/neg_patch": 0.007503074419219047,
+    "nat/pos": 0.34147954111297923
+   },
+   "auroc_overall": 0.9006076388888888,
+   "auroc_text_pos_vs_neg_edit": 0.5522222222222222,
+   "auroc_text_pos_vs_neg_other": 0.9855555555555556,
+   "auroc_nat_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_patch": 1.0,
+   "auroc_text_pos_vs_edit_blur": 0.56,
+   "auroc_text_pos_vs_edit_jpeg": 0.6,
+   "auroc_text_pos_vs_edit_noise": 0.55,
+   "sec_per_pair": 0.09010123047563764,
+   "selection_criterion_mean_of(text_edit,nat_patch)": 0.7761111111111111
+  },
+  "v4:512": {
+   "n": 144,
+   "mean_mass_on_yes_no": 0.9997710833946863,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.05762050376894574,
+    "text/neg_other": 0.01380223201122135,
+    "text/pos": 0.1848266005516052,
+    "nat/neg_other": 0.0007244532979610893,
+    "nat/neg_patch": 0.0031484649128591022,
+    "nat/pos": 0.3448828077978558
+   },
+   "auroc_overall": 0.9633246527777777,
+   "auroc_text_pos_vs_neg_edit": 0.8544444444444445,
+   "auroc_text_pos_vs_neg_other": 0.9888888888888889,
+   "auroc_nat_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_patch": 1.0,
+   "auroc_text_pos_vs_edit_blur": 0.9,
+   "auroc_text_pos_vs_edit_jpeg": 0.9600000000000001,
+   "auroc_text_pos_vs_edit_noise": 0.9199999999999999,
+   "sec_per_pair": 0.1759872039159139,
+   "selection_criterion_mean_of(text_edit,nat_patch)": 0.9272222222222222
+  },
+  "v5:0": {
+   "n": 144,
+   "mean_mass_on_yes_no": 0.9943332005706098,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.19896178872634968,
+    "text/neg_other": 0.020437960186973213,
+    "text/pos": 0.3014415173480908,
+    "nat/neg_other": 0.03722906640420357,
+    "nat/neg_patch": 0.06314620458417469,
+    "nat/pos": 0.5967510590950648
+   },
+   "auroc_overall": 0.8541666666666667,
+   "auroc_text_pos_vs_neg_edit": 0.5833333333333334,
+   "auroc_text_pos_vs_neg_other": 0.9577777777777777,
+   "auroc_nat_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_patch": 1.0,
+   "auroc_text_pos_vs_edit_blur": 0.56,
+   "auroc_text_pos_vs_edit_jpeg": 0.64,
+   "auroc_text_pos_vs_edit_noise": 0.54,
+   "sec_per_pair": 0.043233594960636564,
+   "selection_criterion_mean_of(text_edit,nat_patch)": 0.7916666666666667
+  },
+  "v5:512": {
+   "n": 144,
+   "mean_mass_on_yes_no": 0.9965266655716631,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.1740549712558277,
+    "text/neg_other": 0.004280658698795984,
+    "text/pos": 0.897426966826121,
+    "nat/neg_other": 0.021334075679381687,
+    "nat/neg_patch": 0.036348937182790704,
+    "nat/pos": 0.5876766708162096
+   },
+   "auroc_overall": 0.9652777777777778,
+   "auroc_text_pos_vs_neg_edit": 0.9188888888888889,
+   "auroc_text_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_patch": 1.0,
+   "auroc_text_pos_vs_edit_blur": 0.91,
+   "auroc_text_pos_vs_edit_jpeg": 0.98,
+   "auroc_text_pos_vs_edit_noise": 0.89,
+   "sec_per_pair": 0.2160404490100013,
+   "selection_criterion_mean_of(text_edit,nat_patch)": 0.9594444444444444
+  }
+ },
+ "test": {
+  "chosen=v5:512": {
+   "n": 306,
+   "mean_mass_on_yes_no": 0.9961834577173968,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.04365003156708554,
+    "text/neg_other": 0.0031416663541070497,
+    "text/pos": 0.8871333599090576,
+    "nat/neg_other": 0.0531494838096911,
+    "nat/neg_patch": 0.09616626528579564,
+    "nat/pos": 0.531154796126343
+   },
+   "auroc_overall": 0.9943291041906959,
+   "auroc_text_pos_vs_neg_edit": 0.9963888888888889,
+   "auroc_text_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_other": 0.9982993197278911,
+   "auroc_nat_pos_vs_neg_patch": 0.9812925170068028,
+   "auroc_text_pos_vs_edit_blur": 1.0,
+   "auroc_text_pos_vs_edit_jpeg": 1.0,
+   "auroc_text_pos_vs_edit_noise": 1.0,
+   "sec_per_pair": 0.22728844483693442
+  },
+  "chosen=v5:512_symmetric": {
+   "n": 306,
+   "mean_mass_on_yes_no": 0.9958957994685453,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.07099507019932692,
+    "text/neg_other": 0.003235530992484807,
+    "text/pos": 0.8657241925597191,
+    "nat/neg_other": 0.05083746748000738,
+    "nat/neg_patch": 0.13730878806451247,
+    "nat/pos": 0.5665096142107532
+   },
+   "auroc_overall": 0.990916955017301,
+   "auroc_text_pos_vs_neg_edit": 0.9916666666666667,
+   "auroc_text_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_patch": 0.9801587301587302,
+   "auroc_text_pos_vs_edit_blur": 1.0,
+   "auroc_text_pos_vs_edit_jpeg": 1.0,
+   "auroc_text_pos_vs_edit_noise": 0.9924999999999999,
+   "sec_per_pair": 0.4484944795471391
+  },
+  "baseline=v3:0": {
+   "n": 306,
+   "mean_mass_on_yes_no": 0.999925535488752,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.12294905879177047,
+    "text/neg_other": 0.0005021163035659507,
+    "text/pos": 0.24219601292085524,
+    "nat/neg_other": 0.0005308866988657645,
+    "nat/neg_patch": 0.013527974986659717,
+    "nat/pos": 0.6421012484601566
+   },
+   "auroc_overall": 0.9061899269511726,
+   "auroc_text_pos_vs_neg_edit": 0.6802777777777778,
+   "auroc_text_pos_vs_neg_other": 0.981111111111111,
+   "auroc_nat_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_patch": 1.0,
+   "auroc_text_pos_vs_edit_blur": 0.675,
+   "auroc_text_pos_vs_edit_jpeg": 0.6475,
+   "auroc_text_pos_vs_edit_noise": 0.7075,
+   "sec_per_pair": 0.0919745467067544
+  },
+  "baseline=v3:0_symmetric": {
+   "n": 306,
+   "mean_mass_on_yes_no": 0.9998990365492753,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.23086888664514238,
+    "text/neg_other": 0.006042569276640582,
+    "text/pos": 0.34461117126629687,
+    "nat/neg_other": 0.00028850358767753973,
+    "nat/neg_patch": 0.028150342695187732,
+    "nat/pos": 0.6195989547386056
+   },
+   "auroc_overall": 0.9310361399461745,
+   "auroc_text_pos_vs_neg_edit": 0.7141666666666665,
+   "auroc_text_pos_vs_neg_other": 0.9916666666666667,
+   "auroc_nat_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_patch": 0.9994331065759637,
+   "auroc_text_pos_vs_edit_blur": 0.7375,
+   "auroc_text_pos_vs_edit_jpeg": 0.72,
+   "auroc_text_pos_vs_edit_noise": 0.7050000000000001,
+   "sec_per_pair": 0.18097031038571026
+  }
+ },
+ "chosen_config_by_dev": {
+  "prompt": "v5",
+  "min_side": 512
+ },
+ "identity_pairs_mean_p": 0.987896304577589
+}

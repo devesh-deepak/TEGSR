@@ -1,0 +1,67 @@
+{
+  "set5": {
+    "dataset": "set5",
+    "hf_repo": "eugenesiow/Set5",
+    "hf_commit": "d8b579a20afde95b4d8ed6bf6383447d33027295",
+    "archive": "data/Set5_HR.tar.gz",
+    "url": "https://huggingface.co/datasets/eugenesiow/Set5/resolve/main/data/Set5_HR.tar.gz",
+    "archive_bytes": 852139,
+    "archive_sha256": "260fc447296333f6c2716bcd65513968c33b666f21a905537ee3330c51a1945b",
+    "homepage": "http://people.rennes.inria.fr/Aline.Roumy/results/SR_BMVC12.html",
+    "licence": "HF dataset card: license=other (original: Bevilacqua et al., BMVC 2012); research use",
+    "expected_count": 5,
+    "found_count": 5
+  },
+  "set14": {
+    "dataset": "set14",
+    "hf_repo": "eugenesiow/Set14",
+    "hf_commit": "5afcf80d267dba61cdfa9a32b1a6fe4cca57b6d7",
+    "archive": "data/Set14_HR.tar.gz",
+    "url": "https://huggingface.co/datasets/eugenesiow/Set14/resolve/main/data/Set14_HR.tar.gz",
+    "archive_bytes": 4978135,
+    "archive_sha256": "f9624340e0467734ae5c3f1fc346d2b8a8e2e1319f452f113e5f33b02f225ed3",
+    "homepage": "https://sites.google.com/site/romanzeyde/research-interests",
+    "licence": "HF dataset card: license=other (original: Zeyde et al., 2010); research use",
+    "expected_count": 14,
+    "found_count": 14
+  },
+  "bsd100": {
+    "dataset": "bsd100",
+    "hf_repo": "eugenesiow/BSD100",
+    "hf_commit": "7a20e0a3c51c5e5153a4416c8606a1476565fa74",
+    "archive": "data/BSD100_HR.tar.gz",
+    "url": "https://huggingface.co/datasets/eugenesiow/BSD100/resolve/main/data/BSD100_HR.tar.gz",
+    "archive_bytes": 27186832,
+    "archive_sha256": "333495ccded04a0db52b33361140821ea7e0d8af8dfb54b58df79a00010858d6",
+    "homepage": "https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/bsds/",
+    "licence": "HF dataset card: license=other (BSDS300 test set, Martin et al., ICCV 2001); research use",
+    "expected_count": 100,
+    "found_count": 100
+  },
+  "urban100": {
+    "dataset": "urban100",
+    "hf_repo": "eugenesiow/Urban100",
+    "hf_commit": "fb0d8a4c6b2471d32bd133de40bb8bb10dde69b9",
+    "archive": "data/Urban100_HR.tar.gz",
+    "url": "https://huggingface.co/datasets/eugenesiow/Urban100/resolve/main/data/Urban100_HR.tar.gz",
+    "archive_bytes": 135388067,
+    "archive_sha256": "25b929945e053de19bf8f575bd0821abab1eac7f5f6c5c7980221d8ed13066c6",
+    "homepage": "https://github.com/jbhuang0604/SelfExSR",
+    "licence": "HF dataset card: cc-by-4.0 (Flickr CC images, Huang et al., CVPR 2015)",
+    "expected_count": 100,
+    "found_count": 100
+  },
+  "div2k_val": {
+    "dataset": "div2k_val",
+    "hf_repo": "deepinv/DIV2K",
+    "hf_commit": "7c7ec3ce2d21e61e9791b4756920d08f8fd8ea46",
+    "archive": "DIV2K_valid_HR.zip",
+    "url": "https://huggingface.co/datasets/deepinv/DIV2K/resolve/main/DIV2K_valid_HR.zip",
+    "archive_bytes": 448993893,
+    "archive_sha256": "20dd31fd84d777bc1cf5d6b7654a3f569c0aec74458ae094122ad1d0489900fc",
+    "homepage": "https://data.vision.ee.ethz.ch/cvl/DIV2K/",
+    "licence": "DIV2K: academic research use only; copyright belongs to the original image owners (licence text of the eugenesiow/Div2k loader script); deepinv/DIV2K card has no licence field",
+    "expected_count": 100,
+    "found_count": 100
+  }
+}

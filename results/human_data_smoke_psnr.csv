@@ -1,0 +1,9 @@
+dataset,group,n,srcc_pooled,srcc_mean_per_content,n_contents
+sriqa_bench,diffusion,500,0.1030,-0.3550,100
+sriqa_bench,gan,300,-0.0266,-0.3550,100
+sriqa_bench,psnr_oriented,200,0.1038,,0
+sriqa_bench,ALL_SR,1000,-0.1354,-0.6855,100
+pipal,gan,4800,0.2952,0.1849,200
+pipal,other,2400,0.4839,0.7335,200
+pipal,psnr_oriented,5200,0.4329,0.6046,200
+pipal,ALL_SR,12400,0.4144,0.4490,200

@@ -1,0 +1,63 @@
+{
+ "engine_version": "1.0",
+ "date": "2026-12-11T03:05:35",
+ "argv": [
+  "lead_run_lite.py",
+  "--models",
+  "all"
+ ],
+ "sr_dir": "$SRQ_SCR/sr/bicubic/set14",
+ "hr_dir": "$SRQ_SCR/data/set14/HR",
+ "lr_dir": null,
+ "metrics": [
+  "nrqm",
+  "pi"
+ ],
+ "n_images": 14,
+ "seconds_total": 9.5,
+ "versions": {
+  "python": "3.12.7",
+  "torch": "2.10.0",
+  "torchvision": "0.25.0",
+  "pyiqa": "0.1.14.1",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "scipy": "1.17.1",
+  "timm": "1.0.25",
+  "lpips": "0.1.4",
+  "openai-clip": "1.0.1",
+  "scikit-image": "0.26.0",
+  "pillow": "12.2.0",
+  "cuda": "12.8",
+  "gpu": "NVIDIA H100 NVL MIG 3g.47gb"
+ },
+ "mean_seconds_per_metric": {
+  "nrqm": 0.5506,
+  "pi": 0.4478
+ },
+ "nan_counts": {
+  "nrqm": 0,
+  "pi": 0
+ },
+ "last_error_per_metric": {},
+ "weights": {
+  "nrqm": [
+   {
+    "name": "NRQM_model.mat",
+    "sha256": "4142385df9f7f3e91647673f6400aa4da567539ebfc92bfb8b97486df5122d31"
+   }
+  ],
+  "pi": [
+   {
+    "name": "NRQM_model.mat",
+    "sha256": "4142385df9f7f3e91647673f6400aa4da567539ebfc92bfb8b97486df5122d31"
+   },
+   {
+    "name": "niqe_modelparameters.mat",
+    "sha256": "fa2aa4d12dd9595c3fb6bf8b4e1a15c79d5d1469238d0901c88dead195be578d"
+   }
+  ]
+ },
+ "weights_only_fallbacks": {},
+ "psnr_cap_db": 100.0
+}

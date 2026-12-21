@@ -1,0 +1,25 @@
+check_id,check,n_values,max_abs_difference,tolerance,passed,note
+V01,benchmark model means recomputed from H1_01_benchmark_per_image.csv vs results/bench_model_means_ci.csv,425,2.842170943040401e-14,1e-12,True,
+V02,"H1 Kendall tau with the PSNR ranking and its image-bootstrap interval, recomputed from H1_01_benchmark_per_image.csv vs results/bench_h1_tau_vs_psnr.csv",72,1.1102230246251565e-16,1e-12,True,
+V03,"every rank statistic and bootstrap bound of results/human_alignment.csv recomputed from D1_04_item_metric_values.csv and the licensed opinion scores (n_boot 1,000, seed 0, as code/an_human.py)",3315,2.886579864025407e-15,1e-12,True,"opinion scores read from the human-data index files, not exported"
+V04,"Pearson correlation after the four-parameter logistic mapping, same recomputation",255,0.00016003802963299174,0.0005,True,"iterative nonlinear least-squares fit whose end point depends on the numerical library. 252 of 255 values agree within 1e-6, and the largest difference, for BRISQUE on all contents of PIPAL, changes no value at three decimals"
+V05,A-FINE SRCC recomputed from D1_04_item_metric_values.csv and the licensed opinion scores vs results/afine/d1_human.csv,18,5.551115123125783e-17,1e-12,True,
+V06,SRCC of the transfer analysis on sriqa_bench vs results/human_alignment.csv,28,8.326672684688674e-17,1e-12,True,
+V07,SRCC of the transfer analysis on disrqad vs results/human_alignment.csv,14,5.551115123125783e-17,1e-12,True,
+V08,SRCC of the transfer analysis on pipal vs results/human_alignment.csv,23,5.551115123125783e-17,1e-12,True,
+V09,SRCC of the transfer analysis on ma2017 vs results/human_alignment.csv,12,0.0,1e-12,True,
+V10,D2 reversal rates and 95 percent intervals recomputed from D2_03_flip_counts_per_image.csv vs results/robust_gtflaw_ci.csv (all rows),441,9.8879238130678e-17,1e-12,True,
+V11,"A-FINE reversal rates and intervals (B = 5,000) recomputed from D2_03_flip_counts_per_image.csv vs results/afine/d2_reversal_rates.csv",96,9.71445146547012e-17,1e-12,True,
+V12,D2 per-benchmark flips and comparisons sum to the pooled rates of all 139 images,63,9.194034422677078e-17,1e-12,True,
+V13,"text-probe counts of the article: images, readable ground truths (all, dev, test), usable and kept edit pairs (all, dev, test)",8,0.0,1e-12,True,
+V14,semantic sensitivity index of the primary analysis recomputed from D3_02_edit_pairs.csv and D3_03_edit_metric_values.csv vs results/textprobe_edit_metric_response.csv,24,1.1102230246251565e-16,1e-12,True,point estimates; the intervals of the article use seed 20261210
+V15,CER per model on the 566 readable images recomputed from D3_05_ocr_readouts.csv vs results/halluc_model_summary.csv,17,9.71445146547012e-17,1e-12,True,
+V16,"number of erroneous readings and the shares of the article (3,354, 95, 5 and 3 percent) from D3_05_ocr_readouts.csv",4,0.0,0.0,True,
+V17,"selection CER, random CER, paired difference with interval and oracle CER of every pool, recomputed from D3_05_ocr_readouts.csv and D3_07_sr_metric_values.csv vs results/robustness/c5_matched_selection.csv",1008,9.8879238130678e-17,1e-12,True,
+V18,NTIRE-25 official score per model recomputed from H1_01_benchmark_per_image.csv vs results/fragility_ntire_scores.csv,17,4.440892098500626e-16,1e-12,True,
+V19,NTIRE-25 per-image mean per model vs results/fragility_ntire_scores.csv,17,0.0,1e-12,True,
+V20,"share of flat Dirichlet draws whose winner differs from the equal-weight winner, from D4_02_weight_draws.csv vs results/fragility_weights.csv (raw, arith)",1,0.0,1e-12,True,
+V21,"winner probabilities of the flat draws vs results/fragility_winners.csv (raw, arith)",3,0.0,1e-12,True,
+V22,"smallest weight change for the runner-up, greedy solution vs a grid search over two-term moves (step 0.0001)",1,8.1615059039062e-05,0.0001,True,
+V23,claims of the article recomputed from the package files that differ from the printed value after rounding,1,0.0,0.0,True,"676 claims, see 00_claims_ledger.csv"
+V24,printed values of the claim ledger that do not occur in the section of main.tex they are assigned to,1,0.0,0.0,True,

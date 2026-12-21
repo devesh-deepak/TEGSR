@@ -1,0 +1,43 @@
+script,check,max_abs_difference,tolerance,passed
+robust_c2_multiplicity.py,C2 sriqa_bench pooled SRCC,8.326672684688674e-17,1e-09,True
+robust_c2_multiplicity.py,C2 disrqad pooled SRCC,5.551115123125783e-17,1e-09,True
+robust_c2_multiplicity.py,C2 pipal pooled SRCC,5.551115123125783e-17,1e-09,True
+robust_c2_multiplicity.py,C2 ma2017 pooled SRCC,0.0,1e-09,True
+robust_c3_threshold.py,C3 sriqa_bench A_m at 0.5 sd,5.551115123125783e-17,1e-09,True
+robust_c3_threshold.py,C3 disrqad A_m at 0.5 sd,5.551115123125783e-17,1e-09,True
+robust_c3_threshold.py,C3 pipal A_m at 0.5 sd,0.0,1e-09,True
+robust_c3_threshold.py,C3 ma2017 A_m at 0.5 sd,1.1102230246251563e-16,1e-09,True
+robust_c4_jpeg.py,C4 published rule: pooled SSI of keep_easy,0.0,1e-09,True
+robust_c4_jpeg.py,C4 published rule: n images,0.0,1e-09,True
+robust_c5_matched.py,"C5 all17 pool: selection CER, pair accuracy, within-image rho (point estimates) vs published halluc_metric_detection.csv",0.0,1e-09,True
+robust_c6_probe_background.py,C6 pooled SSI of all keep_easy pairs vs published,0.0,1e-09,True
+robust_c6_probe_background.py,C6 selection CER / pair accuracy / rho of all images vs published halluc_metric_detection.csv,0.0,1e-09,True
+robust_c8_trust_clip.py,C8 anchor N_raw,0.0,1e-09,True
+robust_c8_trust_clip.py,C8 anchor F_raw,0.0,1e-09,True
+robust_c8_trust_clip.py,C8 anchor Tdino_raw,0.0,1e-09,True
+robust_c8_trust_clip.py,C8 anchor FLR_raw,0.0,1e-09,True
+robust_c8_trust_clip.py,"C8 composite_human.csv (test rows, B=500) vs published",0.0,1e-09,True
+robust_c8_trust_clip.py,"C8 composite_textprobe.csv (test rows, B=2000) vs published",0.0,1e-09,True
+robust_c1_bootstrap.py,D1 ma2017 point estimate srcc,0.0,1e-09,True
+robust_c1_bootstrap.py,D1 ma2017 point estimate within_srcc,0.0,1e-09,True
+robust_c1_bootstrap.py,D1 ma2017 point estimate pair_acc,1.1102230246251563e-16,1e-09,True
+robust_c1_bootstrap.py,D1 ma2017 point estimate n,0.0,1e-09,True
+robust_c1_bootstrap.py,D1 sriqa_bench point estimate srcc,8.326672684688674e-17,1e-09,True
+robust_c1_bootstrap.py,D1 sriqa_bench point estimate within_srcc,8.326672684688674e-17,1e-09,True
+robust_c1_bootstrap.py,D1 sriqa_bench point estimate pair_acc,5.551115123125783e-17,1e-09,True
+robust_c1_bootstrap.py,D1 sriqa_bench point estimate n,0.0,1e-09,True
+robust_c1_bootstrap.py,D1 disrqad point estimate srcc,5.551115123125783e-17,1e-09,True
+robust_c1_bootstrap.py,D1 disrqad point estimate within_srcc,8.326672684688674e-17,1e-09,True
+robust_c1_bootstrap.py,D1 disrqad point estimate pair_acc,5.551115123125783e-17,1e-09,True
+robust_c1_bootstrap.py,D1 disrqad point estimate n,0.0,1e-09,True
+robust_c1_bootstrap.py,D1 pipal point estimate srcc,5.551115123125783e-17,1e-09,True
+robust_c1_bootstrap.py,D1 pipal point estimate within_srcc,8.326672684688674e-17,1e-09,True
+robust_c1_bootstrap.py,D1 pipal point estimate pair_acc,1.1102230246251563e-16,1e-09,True
+robust_c1_bootstrap.py,D1 pipal point estimate n,0.0,1e-09,True
+robust_c1_bootstrap.py,D3 selection table (B=2000) vs published halluc_metric_detection.csv,0.0,1e-09,True
+robust_c1_bootstrap.py,"D3 SSI table (B=5000, seed 20261210) vs published textprobe_edit_metric_response.csv",0.0,1e-09,True
+robust_c1_bootstrap.py,D2 point estimates (B=5000) vs published robust_gtflaw_ci.csv,0.0,1e-09,True
+analyse_afine.py,D3 selection: point estimates of the existing metrics vs published halluc_metric_detection.csv,0.0,1e-09,True
+analyse_afine.py,"bench: tau(PSNR, LPIPS) and interval vs published bench_h1_tau_vs_psnr.csv",0.0,1e-09,True
+analyse_afine.py,"D2 code path: LPIPS flaw rates and intervals (B=2000, seed 0) vs published robust_gtflaw_ci.csv",0.0,1e-09,True
+analyse_afine.py,D2 floor code path: LPIPS seed-noise floor (B=2000) vs published,0.0,1e-09,True

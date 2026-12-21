@@ -1,0 +1,74 @@
+{
+ "judge": {
+  "model": "Qwen/Qwen3.5-9B",
+  "snapshot": "$HOME/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "dtype": "torch.bfloat16",
+  "prompt_id": "v3",
+  "question": "Do these two images contain exactly the same text and objects? Answer Yes or No.",
+  "yes_ids": [
+   7179,
+   9175,
+   9405,
+   13602
+  ],
+  "no_ids": [
+   2083,
+   2233,
+   2665,
+   8725
+  ],
+  "min_side": 512,
+  "max_side": null,
+  "load_seconds": 8.6,
+  "linear_attention_kernels": "fla-triton"
+ },
+ "date": "2026-12-11 04:06:12",
+ "production_pairs": {
+  "n": 200,
+  "mean_p_ref_first": 0.6416627081167826,
+  "mean_p_cand_first": 0.6905931938569847,
+  "mean_abs_diff": 0.10796917300969654,
+  "spearman": 0.8629792024648931,
+  "pearson": 0.8581990108278642,
+  "decision_flip_rate_at_0.5": 0.12,
+  "frac_p>0.5_ref_first": 0.715,
+  "frac_p>0.5_cand_first": 0.775,
+  "paired_diff_swapped_minus_forward_mean": 0.04893048574020213,
+  "wilcoxon_p": 0.0006579064255866472,
+  "fla_reference_values_in_csv_vs_recomputed_max_abs_diff": 4.9833297732782e-07,
+  "by_model_mean_abs_diff": {
+   "bicubic": 0.09320800999800365,
+   "bsrgan": 0.07807226059958339,
+   "bsrnet": 0.2108601170281569,
+   "edsr": 0.10893876478075981,
+   "esrgan": 0.13321610785071522,
+   "hat_l": 0.02168354121121493,
+   "ldm_sr": 0.09682479514906715,
+   "osediff": 0.12629236825383627,
+   "realesrgan": 0.11958384815564689,
+   "realesrnet": 0.08857602301577572,
+   "resshift": 0.10881828169027964,
+   "rrdb_psnr": 0.09019707962870598,
+   "sd_x4": 0.07632442601025105,
+   "seesr": 0.12752065949792846,
+   "swin2sr_cls": 0.0687252189964056,
+   "swinir_cls": 0.042703734503851995,
+   "swinir_gan": 0.20035031624138355
+  }
+ },
+ "edit_pairs": {
+  "n_sem": 100,
+  "n_benign": 100,
+  "auroc_ref_first": 0.9914999999999999,
+  "auroc_cand_first": 0.9991,
+  "auroc_average_of_both_orders": 0.9993,
+  "mean_p_sem_fwd_swapped": [
+   0.02625126845646264,
+   0.021269324334284648
+  ],
+  "mean_p_benign_fwd_swapped": [
+   0.9007222190499306,
+   0.9081749439239502
+  ]
+ }
+}

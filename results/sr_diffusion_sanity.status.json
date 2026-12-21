@@ -1,0 +1,422 @@
+[
+ {
+  "model": "bicubic_ref",
+  "dataset": "set5",
+  "expected": 5,
+  "found": 5,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "bicubic_ref",
+  "dataset": "set14",
+  "expected": 14,
+  "found": 14,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "bicubic_ref",
+  "dataset": "bsd100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "bicubic_ref",
+  "dataset": "urban100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "bicubic_ref",
+  "dataset": "div2k_val",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "ldm_sr",
+  "dataset": "set5",
+  "expected": 5,
+  "found": 5,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "ldm_sr",
+  "dataset": "set14",
+  "expected": 14,
+  "found": 14,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "ldm_sr",
+  "dataset": "bsd100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "ldm_sr",
+  "dataset": "urban100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "ldm_sr",
+  "dataset": "div2k_val",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "sd_x4",
+  "dataset": "set5",
+  "expected": 5,
+  "found": 5,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "sd_x4",
+  "dataset": "set14",
+  "expected": 14,
+  "found": 14,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "sd_x4",
+  "dataset": "bsd100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "sd_x4",
+  "dataset": "urban100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "sd_x4",
+  "dataset": "div2k_val",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "seesr",
+  "dataset": "set5",
+  "expected": 5,
+  "found": 5,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "seesr",
+  "dataset": "set14",
+  "expected": 14,
+  "found": 14,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "seesr",
+  "dataset": "bsd100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "seesr",
+  "dataset": "urban100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "seesr",
+  "dataset": "div2k_val",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "osediff",
+  "dataset": "set5",
+  "expected": 5,
+  "found": 5,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "osediff",
+  "dataset": "set14",
+  "expected": 14,
+  "found": 14,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "osediff",
+  "dataset": "bsd100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "osediff",
+  "dataset": "urban100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "osediff",
+  "dataset": "div2k_val",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "resshift",
+  "dataset": "set5",
+  "expected": 5,
+  "found": 5,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "resshift",
+  "dataset": "set14",
+  "expected": 14,
+  "found": 14,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "resshift",
+  "dataset": "bsd100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "resshift",
+  "dataset": "urban100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "resshift",
+  "dataset": "div2k_val",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "edsr",
+  "dataset": "set5",
+  "expected": 5,
+  "found": 5,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "edsr",
+  "dataset": "set14",
+  "expected": 14,
+  "found": 14,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "edsr",
+  "dataset": "bsd100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "edsr",
+  "dataset": "urban100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "edsr",
+  "dataset": "div2k_val",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "hat_l",
+  "dataset": "set5",
+  "expected": 5,
+  "found": 5,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "hat_l",
+  "dataset": "set14",
+  "expected": 14,
+  "found": 14,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "hat_l",
+  "dataset": "bsd100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "hat_l",
+  "dataset": "urban100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "hat_l",
+  "dataset": "div2k_val",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "swinir_cls",
+  "dataset": "set5",
+  "expected": 5,
+  "found": 5,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "swinir_cls",
+  "dataset": "set14",
+  "expected": 14,
+  "found": 14,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "swinir_cls",
+  "dataset": "bsd100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "swinir_cls",
+  "dataset": "urban100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "swinir_cls",
+  "dataset": "div2k_val",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "realesrgan",
+  "dataset": "set5",
+  "expected": 5,
+  "found": 5,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "realesrgan",
+  "dataset": "set14",
+  "expected": 14,
+  "found": 14,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "realesrgan",
+  "dataset": "bsd100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "realesrgan",
+  "dataset": "urban100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "realesrgan",
+  "dataset": "div2k_val",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "esrgan",
+  "dataset": "set5",
+  "expected": 5,
+  "found": 5,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "esrgan",
+  "dataset": "set14",
+  "expected": 14,
+  "found": 14,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "esrgan",
+  "dataset": "bsd100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "esrgan",
+  "dataset": "urban100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "esrgan",
+  "dataset": "div2k_val",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "bsrgan",
+  "dataset": "set5",
+  "expected": 5,
+  "found": 5,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "bsrgan",
+  "dataset": "set14",
+  "expected": 14,
+  "found": 14,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "bsrgan",
+  "dataset": "bsd100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "bsrgan",
+  "dataset": "urban100",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ },
+ {
+  "model": "bsrgan",
+  "dataset": "div2k_val",
+  "expected": 40,
+  "found": 40,
+  "bad_size_or_mode": 0
+ }
+]

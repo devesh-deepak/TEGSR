@@ -1,0 +1,31 @@
+{
+ "benchmark": "urban100/img_022",
+ "window_yx": [
+  208,
+  104
+ ],
+ "window_px": 192,
+ "detail_yx": [
+  284,
+  180
+ ],
+ "detail_px": 32,
+ "flaws": [
+  "blur1.5",
+  "noise8",
+  "jpeg30",
+  "mix"
+ ],
+ "probe": "tp_0007",
+ "probe_window_y_x_h_w": [
+  106,
+  69,
+  57,
+  114
+ ],
+ "models": [
+  "hat_l",
+  "esrgan",
+  "osediff"
+ ]
+}

@@ -1,0 +1,1766 @@
+model,dataset,id,seed,lr_h,lr_w,sec,peak_gib,tags,prompt,pre_resized,finished
+ldm_sr,bsd100,101085,1914032033,120,80,2.433,1.86,,,,2026-12-10 20:02:52
+ldm_sr,bsd100,101087,471576205,120,80,2.399,1.86,,,,2026-12-10 20:02:54
+ldm_sr,bsd100,102061,2035190232,120,80,2.385,1.86,,,,2026-12-10 20:02:57
+ldm_sr,bsd100,103070,804188010,80,120,2.491,1.86,,,,2026-12-10 20:02:59
+ldm_sr,bsd100,105025,127447164,80,120,2.478,1.86,,,,2026-12-10 20:03:02
+ldm_sr,bsd100,106024,1646931716,80,120,2.453,1.86,,,,2026-12-10 20:03:04
+ldm_sr,bsd100,108005,1204029987,80,120,2.401,1.86,,,,2026-12-10 20:03:07
+ldm_sr,bsd100,108070,2028955755,80,120,2.386,1.86,,,,2026-12-10 20:03:09
+ldm_sr,bsd100,108082,293148040,80,120,2.406,1.86,,,,2026-12-10 20:03:12
+ldm_sr,bsd100,109053,1802255414,80,120,2.391,1.86,,,,2026-12-10 20:03:14
+ldm_sr,bsd100,119082,346381149,80,120,2.45,1.86,,,,2026-12-10 20:03:16
+ldm_sr,bsd100,12084,302119903,80,120,2.534,1.86,,,,2026-12-10 20:03:19
+ldm_sr,bsd100,123074,1380153363,80,120,3.646,1.86,,,,2026-12-10 20:03:23
+ldm_sr,bsd100,126007,869617500,80,120,3.473,1.86,,,,2026-12-10 20:03:26
+ldm_sr,bsd100,130026,1861184292,80,120,3.629,1.86,,,,2026-12-10 20:03:30
+ldm_sr,bsd100,134035,1637850248,80,120,3.512,1.86,,,,2026-12-10 20:03:33
+ldm_sr,bsd100,14037,1301752946,80,120,3.63,1.86,,,,2026-12-10 20:03:37
+ldm_sr,bsd100,143090,1156408356,80,120,3.55,1.86,,,,2026-12-10 20:03:41
+ldm_sr,bsd100,145086,301903756,80,120,3.69,1.86,,,,2026-12-10 20:03:44
+ldm_sr,bsd100,147091,1015596005,80,120,3.71,1.86,,,,2026-12-10 20:03:48
+ldm_sr,bsd100,148026,427532251,120,80,3.726,1.86,,,,2026-12-10 20:03:52
+ldm_sr,bsd100,148089,1932225216,80,120,3.759,1.86,,,,2026-12-10 20:03:56
+ldm_sr,bsd100,156065,966874598,80,120,3.373,1.86,,,,2026-12-10 20:03:59
+ldm_sr,bsd100,157055,707813696,80,120,3.729,1.86,,,,2026-12-10 20:04:03
+ldm_sr,bsd100,159008,1227464331,80,120,3.363,1.86,,,,2026-12-10 20:04:06
+ldm_sr,bsd100,160068,635112535,80,120,3.748,1.86,,,,2026-12-10 20:04:10
+ldm_sr,bsd100,16077,66200061,80,120,3.403,1.86,,,,2026-12-10 20:04:13
+ldm_sr,bsd100,163085,1465709194,80,120,3.724,1.86,,,,2026-12-10 20:04:17
+ldm_sr,bsd100,167062,1490673136,80,120,3.345,1.86,,,,2026-12-10 20:04:20
+ldm_sr,bsd100,167083,828227816,120,80,3.72,1.86,,,,2026-12-10 20:04:24
+ldm_sr,bsd100,170057,589917109,80,120,3.527,1.86,,,,2026-12-10 20:04:28
+ldm_sr,bsd100,175032,851953806,120,80,3.679,1.86,,,,2026-12-10 20:04:31
+ldm_sr,bsd100,175043,176254687,80,120,3.735,1.86,,,,2026-12-10 20:04:35
+ldm_sr,bsd100,182053,203288822,80,120,3.421,1.86,,,,2026-12-10 20:04:39
+ldm_sr,bsd100,189080,2008766464,120,80,3.708,1.86,,,,2026-12-10 20:04:42
+ldm_sr,bsd100,19021,1334141147,80,120,3.432,1.86,,,,2026-12-10 20:04:46
+ldm_sr,bsd100,196073,204024979,80,120,3.738,1.86,,,,2026-12-10 20:04:50
+ldm_sr,bsd100,197017,1705125993,80,120,3.514,1.86,,,,2026-12-10 20:04:53
+ldm_sr,bsd100,208001,1178451092,120,80,3.817,1.86,,,,2026-12-10 20:04:57
+ldm_sr,bsd100,210088,267161447,120,80,3.684,1.86,,,,2026-12-10 20:05:01
+ldm_sr,div2k_val,0801,1972348252,128,128,3.713,1.86,,,,2026-12-10 20:07:57
+ldm_sr,div2k_val,0802,1820783846,128,128,4.067,1.86,,,,2026-12-10 20:08:02
+ldm_sr,div2k_val,0803,461489264,128,128,3.795,1.86,,,,2026-12-10 20:08:05
+ldm_sr,div2k_val,0804,98914771,128,128,4.028,1.86,,,,2026-12-10 20:08:09
+ldm_sr,div2k_val,0805,1927438661,128,128,4.594,1.86,,,,2026-12-10 20:08:14
+ldm_sr,div2k_val,0806,1810575615,128,128,4.358,1.86,,,,2026-12-10 20:08:18
+ldm_sr,div2k_val,0807,485228649,128,128,4.609,1.86,,,,2026-12-10 20:08:23
+ldm_sr,div2k_val,0808,206773752,128,128,4.366,1.86,,,,2026-12-10 20:08:28
+ldm_sr,div2k_val,0809,2069114222,128,128,4.694,1.86,,,,2026-12-10 20:08:32
+ldm_sr,div2k_val,0810,462660747,128,128,5.632,1.86,,,,2026-12-10 20:08:38
+ldm_sr,div2k_val,0811,1821676573,128,128,5.53,1.86,,,,2026-12-10 20:08:43
+ldm_sr,div2k_val,0812,1973274023,128,128,5.538,1.86,,,,2026-12-10 20:08:49
+ldm_sr,div2k_val,0813,43709745,128,128,5.423,1.86,,,,2026-12-10 20:08:54
+ldm_sr,div2k_val,0814,486432914,128,128,5.656,1.86,,,,2026-12-10 20:09:00
+ldm_sr,div2k_val,0815,1811501060,128,128,5.596,1.86,,,,2026-12-10 20:09:06
+ldm_sr,div2k_val,0816,1928331710,128,128,5.75,1.86,,,,2026-12-10 20:09:12
+ldm_sr,div2k_val,0817,100086056,128,128,5.661,1.86,,,,2026-12-10 20:09:17
+ldm_sr,div2k_val,0818,357051577,128,128,5.64,1.86,,,,2026-12-10 20:09:23
+ldm_sr,div2k_val,0819,1649351727,128,128,5.607,1.86,,,,2026-12-10 20:09:29
+ldm_sr,div2k_val,0820,817821512,128,128,5.444,1.86,,,,2026-12-10 20:09:34
+ldm_sr,div2k_val,0821,1203357662,128,128,5.726,1.86,,,,2026-12-10 20:09:40
+ldm_sr,div2k_val,0822,1588631140,128,128,5.491,1.86,,,,2026-12-10 20:09:45
+ldm_sr,div2k_val,0823,699901682,128,128,5.744,1.86,,,,2026-12-10 20:09:51
+ldm_sr,div2k_val,0824,936588113,128,128,5.623,1.86,,,,2026-12-10 20:09:57
+ldm_sr,div2k_val,0825,1087636423,128,128,5.768,1.86,,,,2026-12-10 20:10:03
+ldm_sr,div2k_val,0826,1507676797,128,128,5.757,1.86,,,,2026-12-10 20:10:08
+ldm_sr,div2k_val,0827,786064107,128,128,5.555,1.86,,,,2026-12-10 20:10:14
+ldm_sr,div2k_val,0828,1046839162,128,128,5.757,1.86,,,,2026-12-10 20:10:20
+ldm_sr,div2k_val,0829,1231179756,128,128,5.582,1.86,,,,2026-12-10 20:10:25
+ldm_sr,div2k_val,0830,698729993,128,128,5.723,1.86,,,,2026-12-10 20:10:31
+ldm_sr,div2k_val,0831,1587738271,128,128,5.482,1.86,,,,2026-12-10 20:10:37
+ldm_sr,div2k_val,0832,1202431781,128,128,5.656,1.86,,,,2026-12-10 20:10:42
+ldm_sr,div2k_val,0833,816617395,128,128,5.645,1.86,,,,2026-12-10 20:10:48
+ldm_sr,div2k_val,0834,784859664,128,128,5.479,1.86,,,,2026-12-10 20:10:54
+ldm_sr,div2k_val,0835,1506751110,128,128,5.664,1.86,,,,2026-12-10 20:10:59
+ldm_sr,div2k_val,0836,1086743356,128,128,5.474,1.86,,,,2026-12-10 20:11:05
+ldm_sr,div2k_val,0837,935416746,128,128,5.657,1.86,,,,2026-12-10 20:11:10
+ldm_sr,div2k_val,0838,662588987,128,128,5.459,1.86,,,,2026-12-10 20:11:16
+ldm_sr,div2k_val,0839,1350139565,128,128,5.667,1.86,,,,2026-12-10 20:11:22
+ldm_sr,div2k_val,0840,1726238926,128,128,5.166,1.86,,,,2026-12-10 20:11:27
+ldm_sr,set14,baboon,1248319917,120,125,3.187,1.86,,,,2026-12-10 20:02:06
+ldm_sr,set14,barbara,1048132039,128,128,3.511,1.86,,,,2026-12-10 20:02:10
+ldm_sr,set14,bridge,1769475999,128,128,3.604,1.86,,,,2026-12-10 20:02:14
+ldm_sr,set14,coastguard,1656903909,72,88,2.962,1.86,,,,2026-12-10 20:02:17
+ldm_sr,set14,comic,1535026602,90,62,2.856,1.86,,,,2026-12-10 20:02:20
+ldm_sr,set14,face,85228391,69,69,2.945,1.86,,,,2026-12-10 20:02:22
+ldm_sr,set14,flowers,2108629760,90,125,3.38,1.86,,,,2026-12-10 20:02:26
+ldm_sr,set14,foreman,362930554,72,88,2.943,1.86,,,,2026-12-10 20:02:29
+ldm_sr,set14,lenna,362453933,128,128,3.483,1.86,,,,2026-12-10 20:02:32
+ldm_sr,set14,man,1772263384,128,128,3.494,1.86,,,,2026-12-10 20:02:36
+ldm_sr,set14,monarch,1912306606,128,128,3.468,1.86,,,,2026-12-10 20:02:39
+ldm_sr,set14,pepper,1920799585,128,128,3.467,1.86,,,,2026-12-10 20:02:43
+ldm_sr,set14,ppt3,1779026484,128,128,3.493,1.86,,,,2026-12-10 20:02:46
+ldm_sr,set14,zebra,358047158,97,128,3.185,1.86,,,,2026-12-10 20:02:50
+ldm_sr,set5,baby,124551486,128,128,3.143,1.86,,,,2026-12-10 20:01:55
+ldm_sr,set5,bird,549170702,72,72,2.245,1.86,,,,2026-12-10 20:01:57
+ldm_sr,set5,butterfly,1150767900,64,64,1.958,1.86,,,,2026-12-10 20:01:59
+ldm_sr,set5,head,670299804,70,70,2.154,1.86,,,,2026-12-10 20:02:01
+ldm_sr,set5,woman,2021024349,86,57,2.113,1.86,,,,2026-12-10 20:02:03
+ldm_sr,textprobe,tp_0000,435512819,64,64,4.963,0.97,,,,2026-12-10 20:24:06
+ldm_sr,textprobe,tp_0001,1861375333,64,64,4.374,0.97,,,,2026-12-10 20:24:10
+ldm_sr,textprobe,tp_0002,2012939487,64,64,4.404,0.97,,,,2026-12-10 20:24:14
+ldm_sr,textprobe,tp_0003,16528457,64,64,4.188,0.97,,,,2026-12-10 20:24:19
+ldm_sr,textprobe,tp_0004,513319402,64,64,4.375,0.97,,,,2026-12-10 20:24:23
+ldm_sr,textprobe,tp_0005,1772065148,64,64,4.213,0.97,,,,2026-12-10 20:24:27
+ldm_sr,textprobe,tp_0006,1888927942,64,64,4.379,0.97,,,,2026-12-10 20:24:32
+ldm_sr,textprobe,tp_0007,127004752,64,64,4.22,0.97,,,,2026-12-10 20:24:36
+ldm_sr,textprobe,tp_0008,388951489,64,64,4.399,0.97,,,,2026-12-10 20:24:40
+ldm_sr,textprobe,tp_0009,1613356375,64,64,4.325,0.97,,,,2026-12-10 20:24:45
+ldm_sr,textprobe,tp_0010,15619250,64,64,4.273,0.97,,,,2026-12-10 20:24:49
+ldm_sr,textprobe,tp_0011,2011784228,64,64,4.381,0.97,,,,2026-12-10 20:24:53
+ldm_sr,textprobe,tp_0012,1860187550,64,64,4.18,0.97,,,,2026-12-10 20:24:57
+ldm_sr,textprobe,tp_0013,434570504,64,64,4.405,0.97,,,,2026-12-10 20:25:02
+ldm_sr,textprobe,tp_0014,126062763,64,64,4.178,0.97,,,,2026-12-10 20:25:06
+ldm_sr,textprobe,tp_0015,1887739965,64,64,4.345,0.97,,,,2026-12-10 20:25:10
+ldm_sr,textprobe,tp_0016,1770910087,64,64,4.234,0.97,,,,2026-12-10 20:25:15
+ldm_sr,textprobe,tp_0017,512409873,64,64,3.94,0.97,,,,2026-12-10 20:25:19
+ldm_sr,textprobe,tp_0018,238410880,64,64,4.011,0.97,,,,2026-12-10 20:25:23
+ldm_sr,textprobe,tp_0019,2033380374,64,64,3.872,0.97,,,,2026-12-10 20:25:27
+ldm_sr,textprobe,tp_0020,734201713,64,64,4.062,0.97,,,,2026-12-10 20:25:31
+ldm_sr,textprobe,tp_0021,1556363239,64,64,3.819,0.97,,,,2026-12-10 20:25:34
+ldm_sr,textprobe,tp_0022,1171088989,64,64,4.17,0.97,,,,2026-12-10 20:25:39
+ldm_sr,textprobe,tp_0023,852121291,64,64,4.466,0.97,,,,2026-12-10 20:25:43
+ldm_sr,textprobe,tp_0024,749650792,64,64,4.646,0.97,,,,2026-12-10 20:25:48
+ldm_sr,textprobe,tp_0025,1537864702,64,64,3.626,0.97,,,,2026-12-10 20:25:51
+ldm_sr,textprobe,tp_0026,1117823556,64,64,3.598,0.97,,,,2026-12-10 20:25:55
+ldm_sr,textprobe,tp_0027,900174546,64,64,3.849,0.97,,,,2026-12-10 20:25:59
+ldm_sr,textprobe,tp_0028,622366531,64,64,3.537,0.97,,,,2026-12-10 20:26:02
+ldm_sr,textprobe,tp_0029,1377812437,64,64,3.807,0.97,,,,2026-12-10 20:26:06
+ldm_sr,textprobe,tp_0030,853030448,64,64,3.801,0.97,,,,2026-12-10 20:26:10
+ldm_sr,textprobe,tp_0031,1172244134,64,64,3.917,0.97,,,,2026-12-10 20:26:14
+ldm_sr,textprobe,tp_0032,1557550876,64,64,4.583,0.97,,,,2026-12-10 20:26:19
+ldm_sr,textprobe,tp_0033,735143818,64,64,4.3,0.97,,,,2026-12-10 20:26:23
+ldm_sr,textprobe,tp_0034,901116457,64,64,4.376,0.97,,,,2026-12-10 20:26:27
+ldm_sr,textprobe,tp_0035,1119011519,64,64,4.37,0.97,,,,2026-12-10 20:26:32
+ldm_sr,textprobe,tp_0036,1539019525,64,64,4.454,0.97,,,,2026-12-10 20:26:36
+ldm_sr,textprobe,tp_0037,750560147,64,64,4.604,0.97,,,,2026-12-10 20:26:41
+ldm_sr,textprobe,tp_0038,1006878210,64,64,4.463,0.97,,,,2026-12-10 20:26:45
+ldm_sr,textprobe,tp_0039,1258589844,64,64,4.625,0.97,,,,2026-12-10 20:26:50
+ldm_sr,textprobe,tp_0040,2107220215,64,64,4.386,0.97,,,,2026-12-10 20:26:54
+ldm_sr,textprobe,tp_0041,178163809,64,64,4.514,0.97,,,,2026-12-10 20:26:59
+ldm_sr,textprobe,tp_0042,328712667,64,64,4.294,0.97,,,,2026-12-10 20:27:03
+ldm_sr,textprobe,tp_0043,1687220557,64,64,4.536,0.97,,,,2026-12-10 20:27:08
+ldm_sr,textprobe,tp_0044,2062836974,64,64,4.47,0.97,,,,2026-12-10 20:27:12
+ldm_sr,textprobe,tp_0045,234050680,64,64,4.42,0.97,,,,2026-12-10 20:27:16
+ldm_sr,textprobe,tp_0046,351929794,64,64,4.623,0.97,,,,2026-12-10 20:27:21
+ldm_sr,textprobe,tp_0047,1677538644,64,64,4.461,0.97,,,,2026-12-10 20:27:26
+ldm_sr,textprobe,tp_0048,1933715653,64,64,4.627,0.97,,,,2026-12-10 20:27:30
+ldm_sr,textprobe,tp_0049,71637075,64,64,4.429,0.97,,,,2026-12-10 20:27:35
+ldm_sr,textprobe,tp_0050,1686278582,64,64,4.609,0.97,,,,2026-12-10 20:27:39
+ldm_sr,textprobe,tp_0051,327524640,64,64,4.497,0.97,,,,2026-12-10 20:27:44
+ldm_sr,textprobe,tp_0052,177008794,64,64,3.53,0.97,,,,2026-12-10 20:27:47
+ldm_sr,textprobe,tp_0053,2106310668,64,64,3.428,0.97,,,,2026-12-10 20:27:51
+ldm_sr,urban100,img_001,631745852,128,128,4.213,1.86,,,,2026-12-10 20:05:05
+ldm_sr,urban100,img_002,1018100870,128,128,3.848,1.86,,,,2026-12-10 20:05:09
+ldm_sr,urban100,img_003,1269419024,128,128,3.748,1.86,,,,2026-12-10 20:05:12
+ldm_sr,urban100,img_004,1439521203,128,128,3.761,1.86,,,,2026-12-10 20:05:16
+ldm_sr,urban100,img_005,583690533,128,128,3.796,1.86,,,,2026-12-10 20:05:20
+ldm_sr,urban100,img_006,1002649759,128,128,3.727,1.86,,,,2026-12-10 20:05:24
+ldm_sr,urban100,img_007,1287915529,128,128,3.792,1.86,,,,2026-12-10 20:05:28
+ldm_sr,urban100,img_008,1551570328,128,128,3.748,1.86,,,,2026-12-10 20:05:31
+ldm_sr,urban100,img_009,729556238,128,128,3.848,1.86,,,,2026-12-10 20:05:35
+ldm_sr,urban100,img_010,1270590699,128,128,3.801,1.86,,,,2026-12-10 20:05:39
+ldm_sr,urban100,img_011,1018993789,128,128,3.873,1.86,,,,2026-12-10 20:05:43
+ldm_sr,urban100,img_012,632671687,128,128,4.131,1.86,,,,2026-12-10 20:05:47
+ldm_sr,urban100,img_013,1387461969,128,128,4.231,1.86,,,,2026-12-10 20:05:52
+ldm_sr,urban100,img_014,1289119986,128,128,4.543,1.86,,,,2026-12-10 20:05:56
+ldm_sr,urban100,img_015,1003575396,128,128,4.503,1.86,,,,2026-12-10 20:06:01
+ldm_sr,urban100,img_016,584583646,128,128,4.783,1.86,,,,2026-12-10 20:06:05
+ldm_sr,urban100,img_017,1440692552,128,128,4.581,1.86,,,,2026-12-10 20:06:10
+ldm_sr,urban100,img_018,1163928793,128,128,4.543,1.86,,,,2026-12-10 20:06:15
+ldm_sr,urban100,img_019,845616207,128,128,4.611,1.86,,,,2026-12-10 20:06:19
+ldm_sr,urban100,img_020,1620508456,128,128,4.33,1.86,,,,2026-12-10 20:06:24
+ldm_sr,urban100,img_021,395431870,128,128,4.582,1.86,,,,2026-12-10 20:06:28
+ldm_sr,urban100,img_022,244882948,128,128,4.373,1.86,,,,2026-12-10 20:06:33
+ldm_sr,urban100,img_023,2040508050,128,128,4.594,1.86,,,,2026-12-10 20:06:37
+ldm_sr,urban100,img_024,1744517937,128,128,4.546,1.86,,,,2026-12-10 20:06:42
+ldm_sr,urban100,img_025,284953511,128,128,4.383,1.86,,,,2026-12-10 20:06:46
+ldm_sr,urban100,img_026,167074333,128,128,4.587,1.86,,,,2026-12-10 20:06:51
+ldm_sr,urban100,img_027,2129816203,128,128,4.367,1.86,,,,2026-12-10 20:06:55
+ldm_sr,urban100,img_028,1850570522,128,128,4.605,1.86,,,,2026-12-10 20:07:00
+ldm_sr,urban100,img_029,424298380,128,128,4.363,1.86,,,,2026-12-10 20:07:04
+ldm_sr,urban100,img_030,2039336553,128,128,4.604,1.86,,,,2026-12-10 20:07:09
+ldm_sr,urban100,img_031,243990271,128,128,4.606,1.86,,,,2026-12-10 20:07:14
+ldm_sr,urban100,img_032,394506053,128,128,4.354,1.86,,,,2026-12-10 20:07:18
+ldm_sr,urban100,img_033,1619304403,128,128,4.595,1.86,,,,2026-12-10 20:07:23
+ldm_sr,urban100,img_034,2128611952,128,128,4.334,1.86,,,,2026-12-10 20:07:27
+ldm_sr,urban100,img_035,166148838,128,128,4.571,1.86,,,,2026-12-10 20:07:32
+ldm_sr,urban100,img_036,284060508,128,128,4.348,1.86,,,,2026-12-10 20:07:36
+ldm_sr,urban100,img_037,1743346634,128,128,4.582,1.86,,,,2026-12-10 20:07:41
+ldm_sr,urban100,img_038,2002142811,128,128,4.587,1.86,,,,2026-12-10 20:07:45
+ldm_sr,urban100,img_039,5338829,128,128,4.329,1.86,,,,2026-12-10 20:07:50
+ldm_sr,urban100,img_040,919361710,128,128,4.091,1.86,,,,2026-12-10 20:07:54
+ldm_sr_s2,set14,baboon,1021540295,120,125,5.396,1.86,,,,2026-12-10 20:26:41
+ldm_sr_s2,set14,barbara,1574106954,128,128,5.529,1.86,,,,2026-12-10 20:26:47
+ldm_sr_s2,set14,bridge,1097214454,128,128,5.376,1.86,,,,2026-12-10 20:26:52
+ldm_sr_s2,set14,coastguard,1179538810,72,88,4.642,1.86,,,,2026-12-10 20:26:57
+ldm_sr_s2,set14,comic,1582170089,90,62,4.458,1.86,,,,2026-12-10 20:27:02
+ldm_sr_s2,set14,face,1978047091,69,69,4.48,1.86,,,,2026-12-10 20:27:06
+ldm_sr_s2,set14,flowers,380631798,90,125,5.34,1.86,,,,2026-12-10 20:27:11
+ldm_sr_s2,set14,foreman,1371377491,72,88,4.439,1.86,,,,2026-12-10 20:27:16
+ldm_sr_s2,set14,lenna,1033950270,128,128,5.56,1.86,,,,2026-12-10 20:27:21
+ldm_sr_s2,set14,man,1798146411,128,128,5.401,1.86,,,,2026-12-10 20:27:27
+ldm_sr_s2,set14,monarch,1529727009,128,128,5.568,1.86,,,,2026-12-10 20:27:33
+ldm_sr_s2,set14,pepper,1747050213,128,128,5.387,1.86,,,,2026-12-10 20:27:38
+ldm_sr_s2,set14,ppt3,96794965,128,128,5.512,1.86,,,,2026-12-10 20:27:43
+ldm_sr_s2,set14,zebra,1436964458,97,128,4.21,1.86,,,,2026-12-10 20:27:48
+ldm_sr_s2,set5,baby,637960183,128,128,6.31,1.86,,,,2026-12-10 20:26:18
+ldm_sr_s2,set5,bird,147252570,72,72,4.551,1.86,,,,2026-12-10 20:26:23
+ldm_sr_s2,set5,butterfly,78537011,64,64,4.448,1.86,,,,2026-12-10 20:26:27
+ldm_sr_s2,set5,head,2083821373,70,70,4.431,1.86,,,,2026-12-10 20:26:32
+ldm_sr_s2,set5,woman,1688621860,86,57,4.505,1.86,,,,2026-12-10 20:26:36
+osediff,bsd100,101085,1914032033,120,80,0.361,4.31,"face, sculpture, stand, statue","face, sculpture, stand, statue, ,",True,2026-12-10 20:02:11
+osediff,bsd100,101087,471576205,120,80,0.346,4.31,"paddle, dress, spear, man, oar, pole, stand, water, woman, yellow","paddle, dress, spear, man, oar, pole, stand, water, woman, yellow, ,",True,2026-12-10 20:02:11
+osediff,bsd100,102061,2035190232,120,80,0.339,4.31,"building, castle, lake, moat, palace, pond, residence, surround, water","building, castle, lake, moat, palace, pond, residence, surround, water, ,",True,2026-12-10 20:02:11
+osediff,bsd100,103070,804188010,80,120,0.374,4.31,"bird, couple, floor, nest, stone, seabird, sit, stand","bird, couple, floor, nest, stone, seabird, sit, stand, ,",True,2026-12-10 20:02:12
+osediff,bsd100,105025,127447164,80,120,0.356,4.31,"animal, bear, boulder, brown, lay, stone, sleep, tree","animal, bear, boulder, brown, lay, stone, sleep, tree, ,",True,2026-12-10 20:02:12
+osediff,bsd100,106024,1646931716,80,120,0.363,4.31,"beak, sea, penguin, stone, stand","beak, sea, penguin, stone, stand, ,",True,2026-12-10 20:02:13
+osediff,bsd100,108005,1204029987,80,120,0.342,4.31,"animal, area, bengal tiger, forest, habitat, stone, stand, tiger, tree, walk, wood","animal, area, bengal tiger, forest, habitat, stone, stand, tiger, tree, walk, wood, ,",True,2026-12-10 20:02:13
+osediff,bsd100,108070,2028955755,80,120,0.344,4.31,"animal, bengal tiger, floor, grass, habitat, lay, lush, tiger","animal, bengal tiger, floor, grass, habitat, lay, lush, tiger, ,",True,2026-12-10 20:02:13
+osediff,bsd100,108082,293148040,80,120,0.387,4.31,"animal, bengal tiger, floor, forest, lay, relax, tiger, tree, wood","animal, bengal tiger, floor, forest, lay, relax, tiger, tree, wood, ,",True,2026-12-10 20:02:14
+osediff,bsd100,109053,1802255414,80,120,0.348,4.31,"animal, dog, forest, mouth, stand, tree, walk, wood","animal, dog, forest, mouth, stand, tree, walk, wood, ,",True,2026-12-10 20:02:14
+osediff,bsd100,119082,346381149,80,120,0.352,4.31,"bow tie, briefcase, building, business suit, car, cocktail dress, man, palm tree, sedan, stand, suit, tie","bow tie, briefcase, building, business suit, car, cocktail dress, man, palm tree, sedan, stand, suit, tie, ,",True,2026-12-10 20:02:14
+osediff,bsd100,12084,302119903,80,120,0.318,4.31,"close-up, coral, coral reef, fish, sea, red, reef, underwater","close-up, coral, coral reef, fish, sea, red, reef, underwater, ,",True,2026-12-10 20:02:15
+osediff,bsd100,123074,1380153363,80,120,0.355,4.31,"boulder, chipmunk, ground squirrel, stone, sit, squirrel","boulder, chipmunk, ground squirrel, stone, sit, squirrel, ,",True,2026-12-10 20:02:15
+osediff,bsd100,126007,869617500,80,120,0.35,4.31,"clock, bell tower, building, church, church tower, mountain, peak, tower, sky, spire","clock, bell tower, building, church, church tower, mountain, peak, tower, sky, spire, ,",True,2026-12-10 20:02:16
+osediff,bsd100,130026,1861184292,80,120,0.365,4.31,"floor, lay, sun, tree","floor, lay, sun, tree, ,",True,2026-12-10 20:02:16
+osediff,bsd100,134035,1637850248,80,120,0.35,4.31,"branch, leopard, sit, stand, tree, tree branch","branch, leopard, sit, stand, tree, tree branch, ,",True,2026-12-10 20:02:16
+osediff,bsd100,14037,1301752946,80,120,0.302,4.31,"arm, cliff, person, ledge, man, mountain, peak, stone, sky, stand","arm, cliff, person, ledge, man, mountain, peak, stone, sky, stand, ,",True,2026-12-10 20:02:17
+osediff,bsd100,143090,1156408356,80,120,0.346,4.31,"calm, island, lake, sea, reflection, stone, rock formation, shoreline, sky, water","calm, island, lake, sea, reflection, stone, rock formation, shoreline, sky, water, ,",True,2026-12-10 20:02:17
+osediff,bsd100,145086,301903756,80,120,0.345,4.31,"catch, flag, person, man, red, sky, stand","catch, flag, person, man, red, sky, stand, ,",True,2026-12-10 20:02:17
+osediff,bsd100,147091,1015596005,80,120,0.346,4.31,"blue, cloud, cloudy, green, hill, hillside, lush, sky, tree","blue, cloud, cloudy, green, hill, hillside, lush, sky, tree, ,",True,2026-12-10 20:02:18
+osediff,bsd100,148026,427532251,120,80,0.344,4.31,"building, lush, surround, tree","building, lush, surround, tree, ,",True,2026-12-10 20:02:18
+osediff,bsd100,148089,1932225216,80,120,0.322,4.31,"arch, archway, building, car, city, city street, person, road, walk","arch, archway, building, car, city, city street, person, road, walk, ,",True,2026-12-10 20:02:18
+osediff,bsd100,156065,966874598,80,120,0.347,4.31,"coral, coral reef, diver, hide, person, man, sea, reef, snorkel, swim, underwater","coral, coral reef, diver, hide, person, man, sea, reef, snorkel, swim, underwater, ,",True,2026-12-10 20:02:19
+osediff,bsd100,157055,707813696,80,120,0.348,4.31,"catch, conversation, couple, dress, man, stand, talk, woman","catch, conversation, couple, dress, man, stand, talk, woman, ,",True,2026-12-10 20:02:19
+osediff,bsd100,159008,1227464331,80,120,0.347,4.31,"animal, bush, couple, cub, den, floor, fox, log, tree","animal, bush, couple, cub, den, floor, fox, log, tree, ,",True,2026-12-10 20:02:20
+osediff,bsd100,160068,635112535,80,120,0.324,4.31,"branch, break, lay, limb, log, relax, sit, tree, tree branch","branch, break, lay, limb, log, relax, sit, tree, tree branch, ,",True,2026-12-10 20:02:20
+osediff,bsd100,16077,66200061,80,120,0.335,4.31,"stand, water","stand, water, ,",True,2026-12-10 20:02:20
+osediff,bsd100,163085,1465709194,80,120,0.36,4.31,"bird, floor, grass, hay, nest, sit, stand, straw","bird, floor, grass, hay, nest, sit, stand, straw, ,",True,2026-12-10 20:02:21
+osediff,bsd100,167062,1490673136,80,120,0.357,4.31,"animal, blanket, gray, hill, hillside, snow, tree, walk","animal, blanket, gray, hill, hillside, snow, tree, walk, ,",True,2026-12-10 20:02:21
+osediff,bsd100,167083,828227816,120,80,0.347,4.31,"blanket, climber, lake, mountain, snowy","blanket, climber, lake, mountain, snowy, ,",True,2026-12-10 20:02:21
+osediff,bsd100,170057,589917109,80,120,0.323,4.31,"field, hill, hillside, person, man, walk","field, hill, hillside, person, man, walk, ,",True,2026-12-10 20:02:22
+osediff,bsd100,175032,851953806,120,80,0.357,4.31,"floor, grass, snake","floor, grass, snake, ,",True,2026-12-10 20:02:22
+osediff,bsd100,175043,176254687,80,120,0.354,4.31,"floor, green, stone, snake, tail, worm","floor, green, stone, snake, tail, worm, ,",True,2026-12-10 20:02:22
+osediff,bsd100,182053,203288822,80,120,0.36,4.31,"blanket, bridge, dam, passenger train, railroad bridge, snow, snowy, train, train track, travel, viaduct, winter","blanket, bridge, dam, passenger train, railroad bridge, snow, snowy, train, train track, travel, viaduct, winter, ,",True,2026-12-10 20:02:23
+osediff,bsd100,189080,2008766464,120,80,0.349,4.31,"face, hat, head, man, red, wear","face, hat, head, man, red, wear, ,",True,2026-12-10 20:02:23
+osediff,bsd100,19021,1334141147,80,120,0.307,4.31,"cactus, daisy, desert, flower, green, plant, stem, vegetation, white","cactus, daisy, desert, flower, green, plant, stem, vegetation, white, ,",True,2026-12-10 20:02:23
+osediff,bsd100,196073,204024979,80,120,0.347,4.31,"sand, snake","sand, snake, ,",True,2026-12-10 20:02:24
+osediff,bsd100,197017,1705125993,80,120,0.35,4.31,"brown, couple, field, horse, grass, grassy, graze, green, lush, open, pasture, sky, stand","brown, couple, field, horse, grass, grassy, graze, green, lush, open, pasture, sky, stand, ,",True,2026-12-10 20:02:24
+osediff,bsd100,208001,1178451092,120,80,0.345,4.31,"fern, floor, forest, forest floor, fungi, green, grow, moss, mushroom, plant, vegetation, white","fern, floor, forest, forest floor, fungi, green, grow, moss, mushroom, plant, vegetation, white, ,",True,2026-12-10 20:02:25
+osediff,bsd100,210088,267161447,120,80,0.352,4.31,"anemone, close-up, joker, clown fish, coral, coral reef, fish, hide, sea, red, reef","anemone, close-up, joker, clown fish, coral, coral reef, fish, hide, sea, red, reef, ,",True,2026-12-10 20:02:25
+osediff,div2k_val,0801,1972348252,128,128,0.265,4.31,"beak, penguin, stone, stand","beak, penguin, stone, stand, ,",False,2026-12-10 20:02:37
+osediff,div2k_val,0802,1820783846,128,128,0.233,4.31,"citrus fruit, fruit, green, lemon, lime, tangerine","citrus fruit, fruit, green, lemon, lime, tangerine, ,",False,2026-12-10 20:02:37
+osediff,div2k_val,0803,461489264,128,128,0.271,4.31,"flower, green, greenery, plant, red, stem","flower, green, greenery, plant, red, stem, ,",False,2026-12-10 20:02:38
+osediff,div2k_val,0804,98914771,128,128,0.273,4.31,"cowboy hat, jeans, man, rodeo, shirt, stand, wear","cowboy hat, jeans, man, rodeo, shirt, stand, wear, ,",False,2026-12-10 20:02:38
+osediff,div2k_val,0805,1927438661,128,128,0.28,4.31,"animal, close-up, eye, gray, nose, stare, white, wolf","animal, close-up, eye, gray, nose, stare, white, wolf, ,",False,2026-12-10 20:02:38
+osediff,div2k_val,0806,1810575615,128,128,0.269,4.31,"beach, beach chair, coast, sea, palm tree, sand, sky, tropic, turquoise, water","beach, beach chair, coast, sea, palm tree, sand, sky, tropic, turquoise, water, ,",False,2026-12-10 20:02:39
+osediff,div2k_val,0807,485228649,128,128,0.27,4.31,"blue, boat, calm, lagoon, lake, sea, surround, turquoise, vessel, water","blue, boat, calm, lagoon, lake, sea, surround, turquoise, vessel, water, ,",False,2026-12-10 20:02:39
+osediff,div2k_val,0808,206773752,128,128,0.26,4.31,"shed, barn, boat house, building, dock, house exterior, hut, lake, mountain, red, water","shed, barn, boat house, building, dock, house exterior, hut, lake, mountain, red, water, ,",False,2026-12-10 20:02:39
+osediff,div2k_val,0809,2069114222,128,128,0.277,4.31,"animal, close-up, grass, green, lion, man, mane, mouth","animal, close-up, grass, green, lion, man, mane, mouth, ,",False,2026-12-10 20:02:40
+osediff,div2k_val,0810,462660747,128,128,0.266,4.31,"animal, close-up","animal, close-up, ,",False,2026-12-10 20:02:40
+osediff,div2k_val,0811,1821676573,128,128,0.271,4.31,"blanket, blue, hill, hillside, person, man, mountain biker, ride, terrain","blanket, blue, hill, hillside, person, man, mountain biker, ride, terrain, ,",False,2026-12-10 20:02:40
+osediff,div2k_val,0812,1973274023,128,128,0.275,4.31,"bronze statue, building, pillar, commander, footstall, man, sculpture, stand, statue","bronze statue, building, pillar, commander, footstall, man, sculpture, stand, statue, ,",False,2026-12-10 20:02:40
+osediff,div2k_val,0813,43709745,128,128,0.258,4.31,"chair, person, man, sit, stool, uniform, wheelchair","chair, person, man, sit, stool, uniform, wheelchair, ,",False,2026-12-10 20:02:41
+osediff,div2k_val,0814,486432914,128,128,0.254,4.31,"building, city, city skyline, city view, hotel, illuminate, night, night view, tower, rise building, skyline, skyscraper","building, city, city skyline, city view, hotel, illuminate, night, night view, tower, rise building, skyline, skyscraper, ,",False,2026-12-10 20:02:41
+osediff,div2k_val,0815,1811501060,128,128,0.276,4.31,"close-up, floor, fungi, grass, mushroom, yellow","close-up, floor, fungi, grass, mushroom, yellow, ,",False,2026-12-10 20:02:41
+osediff,div2k_val,0816,1928331710,128,128,0.272,4.31,"carve, pillar, relief, stone, sculpture, stone carving","carve, pillar, relief, stone, sculpture, stone carving, ,",False,2026-12-10 20:02:42
+osediff,div2k_val,0817,100086056,128,128,0.275,4.31,bottle,"bottle, ,",False,2026-12-10 20:02:42
+osediff,div2k_val,0818,357051577,128,128,0.273,4.31,"building, sculpture, shrine, temple, worship","building, sculpture, shrine, temple, worship, ,",False,2026-12-10 20:02:42
+osediff,div2k_val,0819,1649351727,128,128,0.245,4.31,"army, camouflage, catch, gun, machine gun, man, rifle, shotgun, soldier, uniform, weapon","army, camouflage, catch, gun, machine gun, man, rifle, shotgun, soldier, uniform, weapon, ,",False,2026-12-10 20:02:43
+osediff,div2k_val,0820,817821512,128,128,0.265,4.31,"passenger train, rail, railroad, railway station, station, track, train, train car, train track","passenger train, rail, railroad, railway station, station, track, train, train car, train track, ,",False,2026-12-10 20:02:43
+osediff,div2k_val,0821,1203357662,128,128,0.262,4.31,"ceiling, glass window, sky, stain, yellow","ceiling, glass window, sky, stain, yellow, ,",False,2026-12-10 20:02:43
+osediff,div2k_val,0822,1588631140,128,128,0.274,4.31,"basket, fill, mushroom, nest","basket, fill, mushroom, nest, ,",False,2026-12-10 20:02:43
+osediff,div2k_val,0823,699901682,128,128,0.275,4.31,"beautiful, blue, building, church, city, coast, hill, hillside, island, sea, town, water, white","beautiful, blue, building, church, city, coast, hill, hillside, island, sea, town, water, white, ,",False,2026-12-10 20:02:44
+osediff,div2k_val,0824,936588113,128,128,0.276,4.31,"boat, steering wheel, tire, wagon wheel, wheel","boat, steering wheel, tire, wagon wheel, wheel, ,",False,2026-12-10 20:02:44
+osediff,div2k_val,0825,1087636423,128,128,0.239,4.31,"band, drum, drummer, person, instrument, man, marching band, music, play, shirt, stair, white","band, drum, drummer, person, instrument, man, marching band, music, play, shirt, stair, white, ,",False,2026-12-10 20:02:44
+osediff,div2k_val,0826,1507676797,128,128,0.26,4.31,"archway, building, ceiling, pillar, structure, temple, worship, writing","archway, building, ceiling, pillar, structure, temple, worship, writing, ,",False,2026-12-10 20:02:45
+osediff,div2k_val,0827,786064107,128,128,0.275,4.31,"car, city street, drive, highway, road","car, city street, drive, highway, road, ,",False,2026-12-10 20:02:45
+osediff,div2k_val,0828,1046839162,128,128,0.272,4.31,sky,"sky, ,",False,2026-12-10 20:02:45
+osediff,div2k_val,0829,1231179756,128,128,0.274,4.31,"brown, bug, butterfly, close-up, leaf, green, insect, moth, wing","brown, bug, butterfly, close-up, leaf, green, insect, moth, wing, ,",False,2026-12-10 20:02:46
+osediff,div2k_val,0830,698729993,128,128,0.268,4.31,"building, castle, lake, moat, palace, residence, water","building, castle, lake, moat, palace, residence, water, ,",False,2026-12-10 20:02:46
+osediff,div2k_val,0831,1587738271,128,128,0.236,4.31,"lamp, canopy, ceiling, hang, market, stall","lamp, canopy, ceiling, hang, market, stall, ,",False,2026-12-10 20:02:46
+osediff,div2k_val,0832,1202431781,128,128,0.274,4.31,"athletic, man, shake, wrestle","athletic, man, shake, wrestle, ,",False,2026-12-10 20:02:46
+osediff,div2k_val,0833,816617395,128,128,0.268,4.31,"table, plate, food, peak, platter, sit, stack","table, plate, food, peak, platter, sit, stack, ,",False,2026-12-10 20:02:47
+osediff,div2k_val,0834,784859664,128,128,0.274,4.31,"building, flower","building, flower, ,",False,2026-12-10 20:02:47
+osediff,div2k_val,0835,1506751110,128,128,0.272,4.31,"blanket, frozen, ice, icicle, snow, waterfall, winter","blanket, frozen, ice, icicle, snow, waterfall, winter, ,",False,2026-12-10 20:02:47
+osediff,div2k_val,0836,1086743356,128,128,0.276,4.31,"building, color, draw, house, hut, laundry, shutter","building, color, draw, house, hut, laundry, shutter, ,",False,2026-12-10 20:02:48
+osediff,div2k_val,0837,935416746,128,128,0.242,4.31,"food, market, stool, store","food, market, stool, store, ,",False,2026-12-10 20:02:48
+osediff,div2k_val,0838,662588987,128,128,0.276,4.31,"close-up, eye, face, mouth, nose, woman, wrinkle","close-up, eye, face, mouth, nose, woman, wrinkle, ,",False,2026-12-10 20:02:48
+osediff,div2k_val,0839,1350139565,128,128,0.273,4.31,"close-up, fungi, mushroom","close-up, fungi, mushroom, ,",False,2026-12-10 20:02:48
+osediff,div2k_val,0840,1726238926,128,128,0.274,4.31,"close-up, fern, leaf, green, plant, vegetation","close-up, fern, leaf, green, plant, vegetation, ,",False,2026-12-10 20:02:49
+osediff,set14,baboon,1248319917,120,125,0.3,4.31,"animal, blue, close-up, eye, face, monkey, red, stare","animal, blue, close-up, eye, face, monkey, red, stare, ,",True,2026-12-10 20:02:06
+osediff,set14,barbara,1048132039,128,128,0.295,4.31,"blanket, cloth, table, floor, scarf, shawl, sit, stool, tablecloth, wear, woman","blanket, cloth, table, floor, scarf, shawl, sit, stool, tablecloth, wear, woman, ,",False,2026-12-10 20:02:07
+osediff,set14,bridge,1769475999,128,128,0.275,4.31,"bridge, creek, cross, river, water, waterway, white","bridge, creek, cross, river, water, waterway, white, ,",False,2026-12-10 20:02:07
+osediff,set14,coastguard,1656903909,72,88,0.339,4.31,"boat, calm, person, motorboat, lake, man, sea, ride, speedboat, vessel, water","boat, calm, person, motorboat, lake, man, sea, ride, speedboat, vessel, water, ,",True,2026-12-10 20:02:07
+osediff,set14,comic,1535026602,90,62,0.353,4.31,"boy, child, dress, wear","boy, child, dress, wear, ,",True,2026-12-10 20:02:08
+osediff,set14,face,85228391,69,69,0.254,4.31,"child, close-up, face, girl, hair, stare","child, close-up, face, girl, hair, stare, ,",True,2026-12-10 20:02:08
+osediff,set14,flowers,2108629760,90,125,0.345,4.31,"bouquet, clear, fill, floral arrangement, flower, glass vase, vase","bouquet, clear, fill, floral arrangement, flower, glass vase, vase, ,",True,2026-12-10 20:02:08
+osediff,set14,foreman,362930554,72,88,0.314,4.31,"building, hat, man, pink, selfie, wear, white, yellow","building, hat, man, pink, selfie, wear, white, yellow, ,",True,2026-12-10 20:02:08
+osediff,set14,lenna,362453933,128,128,0.268,4.31,"beautiful, cowboy hat, dress, feather, girl, hat, pose, stand, straw hat, sun hat, wear, woman","beautiful, cowboy hat, dress, feather, girl, hat, pose, stand, straw hat, sun hat, wear, woman, ,",False,2026-12-10 20:02:09
+osediff,set14,man,1772263384,128,128,0.274,4.31,"pigtail, dress, floor, food, headdress, person, man, pirate, sit, sun hat, wear","pigtail, dress, floor, food, headdress, person, man, pirate, sit, sun hat, wear, ,",False,2026-12-10 20:02:09
+osediff,set14,monarch,1912306606,128,128,0.247,4.31,"butterfly, flower, monarch, nectar, perch, pink, yellow","butterfly, flower, monarch, nectar, perch, pink, yellow, ,",False,2026-12-10 20:02:09
+osediff,set14,pepper,1920799585,128,128,0.256,4.31,"bell pepper, food, fruit, green, pepper, red, tomato, vegetable","bell pepper, food, fruit, green, pepper, red, tomato, vegetable, ,",False,2026-12-10 20:02:10
+osediff,set14,ppt3,1779026484,128,128,0.274,4.31,"flyer, pencil, poster","flyer, pencil, poster, ,",False,2026-12-10 20:02:10
+osediff,set14,zebra,358047158,97,128,0.339,4.31,"bend, field, grass, grassy, graze, green, lush, stand, zebra","bend, field, grass, grassy, graze, green, lush, stand, zebra, ,",True,2026-12-10 20:02:10
+osediff,set5,baby,124551486,128,128,0.999,4.21,"baby, child, eye, green, hat, knit, scarf, stare, wear","baby, child, eye, green, hat, knit, scarf, stare, wear, ,",False,2026-12-10 20:02:05
+osediff,set5,bird,549170702,72,72,0.273,4.21,"beak, bill, bird, branch, parrot, perch, sit, toucan, tree, tree branch, tropic, yellow","beak, bill, bird, branch, parrot, perch, sit, toucan, tree, tree branch, tropic, yellow, ,",True,2026-12-10 20:02:05
+osediff,set5,butterfly,1150767900,64,64,0.268,4.21,"butterfly, flower, monarch, nectar, perch, pink","butterfly, flower, monarch, nectar, perch, pink, ,",True,2026-12-10 20:02:05
+osediff,set5,head,670299804,70,70,0.271,4.21,"child, close-up, face, girl, hair, stare","child, close-up, face, girl, hair, stare, ,",True,2026-12-10 20:02:06
+osediff,set5,woman,2021024349,86,57,0.332,4.31,"headscarf, cosmetic, crochet, head, wear, woman","headscarf, cosmetic, crochet, head, wear, woman, ,",True,2026-12-10 20:02:06
+osediff,textprobe,tp_0000,435512819,64,64,1.728,4.21,"stone, sign","stone, sign, ,",True,2026-12-10 20:14:34
+osediff,textprobe,tp_0001,1861375333,64,64,0.549,4.21,"writing, yellow","writing, yellow, ,",True,2026-12-10 20:14:35
+osediff,textprobe,tp_0002,2012939487,64,64,0.543,4.21,"blue, yellow","blue, yellow, ,",True,2026-12-10 20:14:35
+osediff,textprobe,tp_0003,16528457,64,64,0.571,4.21,"building, city, flower, red, sign, skyscraper, street sign, tulip","building, city, flower, red, sign, skyscraper, street sign, tulip, ,",True,2026-12-10 20:14:36
+osediff,textprobe,tp_0004,513319402,64,64,0.577,4.21,"text, yellow","text, yellow, ,",True,2026-12-10 20:14:36
+osediff,textprobe,tp_0005,1772065148,64,64,0.567,4.21,"purple, text","purple, text, ,",True,2026-12-10 20:14:37
+osediff,textprobe,tp_0006,1888927942,64,64,0.605,4.21,"green, writing","green, writing, ,",True,2026-12-10 20:14:37
+osediff,textprobe,tp_0007,127004752,64,64,0.597,4.21,text,"text, ,",True,2026-12-10 20:14:38
+osediff,textprobe,tp_0008,388951489,64,64,0.649,4.21,"brand, red, text","brand, red, text, ,",True,2026-12-10 20:14:39
+osediff,textprobe,tp_0009,1613356375,64,64,0.613,4.21,"building, office building, sign, street sign","building, office building, sign, street sign, ,",True,2026-12-10 20:14:39
+osediff,textprobe,tp_0010,15619250,64,64,0.625,4.21,writing,"writing, ,",True,2026-12-10 20:14:40
+osediff,textprobe,tp_0011,2011784228,64,64,0.634,4.21,"brand, logo, text","brand, logo, text, ,",True,2026-12-10 20:14:41
+osediff,textprobe,tp_0012,1860187550,64,64,0.64,4.21,text,"text, ,",True,2026-12-10 20:14:41
+osediff,textprobe,tp_0013,434570504,64,64,0.652,4.21,"face, hat, man, selfie, sign, wear","face, hat, man, selfie, sign, wear, ,",True,2026-12-10 20:14:42
+osediff,textprobe,tp_0014,126062763,64,64,0.663,4.21,"wall, carpet, ceiling, chair, couch, doorway, floor, hardwood, hardwood floor, living room, room","wall, carpet, ceiling, chair, couch, doorway, floor, hardwood, hardwood floor, living room, room, ,",True,2026-12-10 20:14:43
+osediff,textprobe,tp_0015,1887739965,64,64,0.664,4.21,"bird, branch, eagle, owl, perch, sit, sky, tree, tree branch","bird, branch, eagle, owl, perch, sit, sky, tree, tree branch, ,",True,2026-12-10 20:14:43
+osediff,textprobe,tp_0016,1770910087,64,64,0.659,4.21,green,"green, ,",True,2026-12-10 20:14:44
+osediff,textprobe,tp_0017,512409873,64,64,0.609,4.21,"building, sign, street sign","building, sign, street sign, ,",True,2026-12-10 20:14:45
+osediff,textprobe,tp_0018,238410880,64,64,0.638,4.21,"floor, patch, plant, red, stone, sign, writing","floor, patch, plant, red, stone, sign, writing, ,",True,2026-12-10 20:14:45
+osediff,textprobe,tp_0019,2033380374,64,64,0.572,4.21,"sign, street sign","sign, street sign, ,",True,2026-12-10 20:14:46
+osediff,textprobe,tp_0020,734201713,64,64,0.629,4.21,"blue, writing, yellow","blue, writing, yellow, ,",True,2026-12-10 20:14:46
+osediff,textprobe,tp_0021,1556363239,64,64,0.652,4.21,"green, text","green, text, ,",True,2026-12-10 20:14:47
+osediff,textprobe,tp_0022,1171088989,64,64,0.651,4.21,"cloudy, fly, sky, writing","cloudy, fly, sky, writing, ,",True,2026-12-10 20:14:48
+osediff,textprobe,tp_0023,852121291,64,64,0.647,4.21,"attach, building, green, hang, office building, pole, sign, street sign","attach, building, green, hang, office building, pole, sign, street sign, ,",True,2026-12-10 20:14:48
+osediff,textprobe,tp_0024,749650792,64,64,0.642,4.21,"cloud, cloudy, sky, writing","cloud, cloudy, sky, writing, ,",True,2026-12-10 20:14:49
+osediff,textprobe,tp_0025,1537864702,64,64,0.628,4.21,"building, headquarter, logo, office building, sign, sky, street sign","building, headquarter, logo, office building, sign, sky, street sign, ,",True,2026-12-10 20:14:50
+osediff,textprobe,tp_0026,1117823556,64,64,0.651,4.21,"brand, logo, text","brand, logo, text, ,",True,2026-12-10 20:14:50
+osediff,textprobe,tp_0027,900174546,64,64,0.648,4.21,"purple, text, white","purple, text, white, ,",True,2026-12-10 20:14:51
+osediff,textprobe,tp_0028,622366531,64,64,0.587,4.21,"attach, clock, building, office building, peak, pole, tower, sign, sky, skyscraper, street sign","attach, clock, building, office building, peak, pole, tower, sign, sky, skyscraper, street sign, ,",True,2026-12-10 20:14:52
+osediff,textprobe,tp_0029,1377812437,64,64,0.61,4.21,"mark, office building, sign, writing, yellow","mark, office building, sign, writing, yellow, ,",True,2026-12-10 20:14:52
+osediff,textprobe,tp_0030,853030448,64,64,0.649,4.21,"attach, blue, building, office building, pole, sign, street sign","attach, blue, building, office building, pole, sign, street sign, ,",True,2026-12-10 20:14:53
+osediff,textprobe,tp_0031,1172244134,64,64,0.636,4.21,"green, text","green, text, ,",True,2026-12-10 20:14:53
+osediff,textprobe,tp_0032,1557550876,64,64,0.621,4.21,"building, person, man, stand","building, person, man, stand, ,",True,2026-12-10 20:14:54
+osediff,textprobe,tp_0033,735143818,64,64,0.649,4.21,"text, writing","text, writing, ,",True,2026-12-10 20:14:55
+osediff,textprobe,tp_0034,901116457,64,64,0.619,4.21,,", ,",True,2026-12-10 20:14:55
+osediff,textprobe,tp_0035,1119011519,64,64,0.574,4.21,"brand, logo, text","brand, logo, text, ,",True,2026-12-10 20:14:56
+osediff,textprobe,tp_0036,1539019525,64,64,0.646,4.21,"anemone, close-up, clown fish, coral, coral reef, sea, reef, sign","anemone, close-up, clown fish, coral, coral reef, sea, reef, sign, ,",True,2026-12-10 20:14:57
+osediff,textprobe,tp_0037,750560147,64,64,0.654,4.21,"purple, text","purple, text, ,",True,2026-12-10 20:14:57
+osediff,textprobe,tp_0038,1006878210,64,64,0.648,4.21,"attach, building, office building, pole, sign, street sign, yellow","attach, building, office building, pole, sign, street sign, yellow, ,",True,2026-12-10 20:14:58
+osediff,urban100,img_001,631745852,128,128,0.243,4.31,"building, office building, rise building, window","building, office building, rise building, window, ,",False,2026-12-10 20:02:25
+osediff,urban100,img_002,1018100870,128,128,0.272,4.31,"building, ceiling","building, ceiling, ,",False,2026-12-10 20:02:26
+osediff,urban100,img_003,1269419024,128,128,0.261,4.31,"balustrade, building, catch, rail, sculpture, stair, stand, statue","balustrade, building, catch, rail, sculpture, stair, stand, statue, ,",False,2026-12-10 20:02:26
+osediff,urban100,img_004,1439521203,128,128,0.255,4.31,"ceiling, subway","ceiling, subway, ,",False,2026-12-10 20:02:26
+osediff,urban100,img_005,583690533,128,128,0.268,4.31,"blue, building, modern, office building, rise building, sky, skyscraper","blue, building, modern, office building, rise building, sky, skyscraper, ,",False,2026-12-10 20:02:26
+osediff,urban100,img_006,1002649759,128,128,0.262,4.31,"building, ceiling, office building, red","building, ceiling, office building, red, ,",False,2026-12-10 20:02:27
+osediff,urban100,img_007,1287915529,128,128,0.249,4.31,"dress, girl, heel, pose, railroad, railroad bridge, red, sandal, shoe, stand, train bridge, train track, wear, white, woman","dress, girl, heel, pose, railroad, railroad bridge, red, sandal, shoe, stand, train bridge, train track, wear, white, woman, ,",False,2026-12-10 20:02:27
+osediff,urban100,img_008,1551570328,128,128,0.262,4.31,"atrium, building, ceiling, pillar, corridor, escalator, hall, person, mall, skylight, subway station, walk","atrium, building, ceiling, pillar, corridor, escalator, hall, person, mall, skylight, subway station, walk, ,",False,2026-12-10 20:02:27
+osediff,urban100,img_009,729556238,128,128,0.262,4.31,"balustrade, boot, catch, dress, girl, pink, red, shape, stair, stairwell, stand, umbrella, woman","balustrade, boot, catch, dress, girl, pink, red, shape, stair, stairwell, stand, umbrella, woman, ,",False,2026-12-10 20:02:28
+osediff,urban100,img_010,1270590699,128,128,0.269,4.31,"building, modern, office building, rise building, sky, window","building, modern, office building, rise building, sky, window, ,",False,2026-12-10 20:02:28
+osediff,urban100,img_011,1018993789,128,128,0.26,4.31,"black, building, office building, rise building, sky, white","black, building, office building, rise building, sky, white, ,",False,2026-12-10 20:02:28
+osediff,urban100,img_012,632671687,128,128,0.248,4.31,"building, city, city skyline, city view, office building, tower, rise building, sky, skyscraper","building, city, city skyline, city view, office building, tower, rise building, sky, skyscraper, ,",False,2026-12-10 20:02:28
+osediff,urban100,img_013,1387461969,128,128,0.252,4.31,"building, window","building, window, ,",False,2026-12-10 20:02:29
+osediff,urban100,img_014,1289119986,128,128,0.277,4.31,"clock, building, office building, peak, tower, sky","clock, building, office building, peak, tower, sky, ,",False,2026-12-10 20:02:29
+osediff,urban100,img_015,1003575396,128,128,0.265,4.31,"building, illuminate, night, night view, office building, rise building, sky","building, illuminate, night, night view, office building, rise building, sky, ,",False,2026-12-10 20:02:29
+osediff,urban100,img_016,584583646,128,128,0.274,4.31,"blue, building, office building, sky","blue, building, office building, sky, ,",False,2026-12-10 20:02:30
+osediff,urban100,img_017,1440692552,128,128,0.275,4.31,"building, cloudy, pillar, palace, sky","building, cloudy, pillar, palace, sky, ,",False,2026-12-10 20:02:30
+osediff,urban100,img_018,1163928793,128,128,0.245,4.31,"wall, building","wall, building, ,",False,2026-12-10 20:02:30
+osediff,urban100,img_019,845616207,128,128,0.265,4.31,"building, cloud, cloudy, office building, tower, rise building, sky, skyscraper","building, cloud, cloudy, office building, tower, rise building, sky, skyscraper, ,",False,2026-12-10 20:02:31
+osediff,urban100,img_020,1620508456,128,128,0.274,4.31,"building, city, tower, red, skyscraper","building, city, tower, red, skyscraper, ,",False,2026-12-10 20:02:31
+osediff,urban100,img_021,395431870,128,128,0.278,4.31,"black, floor, tile, white","black, floor, tile, white, ,",False,2026-12-10 20:02:31
+osediff,urban100,img_022,244882948,128,128,0.272,4.31,"clock, bell tower, building, illuminate, night, night view, palace, tower, spire","clock, bell tower, building, illuminate, night, night view, palace, tower, spire, ,",False,2026-12-10 20:02:31
+osediff,urban100,img_023,2040508050,128,128,0.276,4.31,"building, cloud, cloudy, glass building, office building, reflect, reflection, sky, window","building, cloud, cloudy, glass building, office building, reflect, reflection, sky, window, ,",False,2026-12-10 20:02:32
+osediff,urban100,img_024,1744517937,128,128,0.25,4.31,"bicycle, biker, boardwalk, bridge, path, person, man, overpass, pedestrian bridge, rail, ride, walk","bicycle, biker, boardwalk, bridge, path, person, man, overpass, pedestrian bridge, rail, ride, walk, ,",False,2026-12-10 20:02:32
+osediff,urban100,img_025,284953511,128,128,0.283,4.31,"building, office building, window","building, office building, window, ,",False,2026-12-10 20:02:32
+osediff,urban100,img_026,167074333,128,128,0.266,4.31,"building, glass building, modern, office building, sky, window","building, glass building, modern, office building, sky, window, ,",False,2026-12-10 20:02:33
+osediff,urban100,img_027,2129816203,128,128,0.274,4.31,"building, cloudy, concrete, office building, sky","building, cloudy, concrete, office building, sky, ,",False,2026-12-10 20:02:33
+osediff,urban100,img_028,1850570522,128,128,0.27,4.31,"black, boardwalk, dress, floor, sea, stand, walk, white, woman","black, boardwalk, dress, floor, sea, stand, walk, white, woman, ,",False,2026-12-10 20:02:33
+osediff,urban100,img_029,424298380,128,128,0.271,4.31,"building, glass building, office building, reflect, reflection, sky","building, glass building, office building, reflect, reflection, sky, ,",False,2026-12-10 20:02:34
+osediff,urban100,img_030,2039336553,128,128,0.251,4.31,"building, glass building, modern, office building, rise building, sky, skyscraper, window","building, glass building, modern, office building, rise building, sky, skyscraper, window, ,",False,2026-12-10 20:02:34
+osediff,urban100,img_031,243990271,128,128,0.269,4.31,"building, lamp, christmas light, city, hang, light, illuminate, night, skyscraper","building, lamp, christmas light, city, hang, light, illuminate, night, skyscraper, ,",False,2026-12-10 20:02:34
+osediff,urban100,img_032,394506053,128,128,0.266,4.31,"boardwalk, dock, path, person, rail, sun, walk, woman","boardwalk, dock, path, person, rail, sun, walk, woman, ,",False,2026-12-10 20:02:34
+osediff,urban100,img_033,1619304403,128,128,0.274,4.31,"building, city, office building, tower, rise building, sky, skyscraper","building, city, office building, tower, rise building, sky, skyscraper, ,",False,2026-12-10 20:02:35
+osediff,urban100,img_034,2128611952,128,128,0.275,4.31,"brick building, building, red, sky, window","brick building, building, red, sky, window, ,",False,2026-12-10 20:02:35
+osediff,urban100,img_035,166148838,128,128,0.271,4.31,"blue, building, cloud, cloudy, glass building, modern, office building, reflect, reflection, rise building, sky, window","blue, building, cloud, cloudy, glass building, modern, office building, reflect, reflection, rise building, sky, window, ,",False,2026-12-10 20:02:35
+osediff,urban100,img_036,284060508,128,128,0.232,4.31,"building, office building, window","building, office building, window, ,",False,2026-12-10 20:02:36
+osediff,urban100,img_037,1743346634,128,128,0.283,4.31,"bride, groom, couple, man, newlywed, pose, railroad, sit, train track, wedding, wedding couple, wedding photo, woman","bride, groom, couple, man, newlywed, pose, railroad, sit, train track, wedding, wedding couple, wedding photo, woman, ,",False,2026-12-10 20:02:36
+osediff,urban100,img_038,2002142811,128,128,0.266,4.31,"alley, brick building, wall, building, corridor, path, narrow, pavement, red, side","alley, brick building, wall, building, corridor, path, narrow, pavement, red, side, ,",False,2026-12-10 20:02:36
+osediff,urban100,img_039,5338829,128,128,0.269,4.31,"building, glass building, modern, office building, tower, rise building, sky, skyscraper","building, glass building, modern, office building, tower, rise building, sky, skyscraper, ,",False,2026-12-10 20:02:37
+osediff,urban100,img_040,919361710,128,128,0.272,4.31,"blind, building, white","blind, building, white, ,",False,2026-12-10 20:02:37
+resshift,bsd100,101085,1914032033,120,80,0.936,2.64,,,,2026-12-10 20:06:04
+resshift,bsd100,101087,471576205,120,80,0.927,2.64,,,,2026-12-10 20:06:05
+resshift,bsd100,102061,2035190232,120,80,0.901,2.64,,,,2026-12-10 20:06:06
+resshift,bsd100,103070,804188010,80,120,0.935,2.64,,,,2026-12-10 20:06:07
+resshift,bsd100,105025,127447164,80,120,0.903,2.64,,,,2026-12-10 20:06:08
+resshift,bsd100,106024,1646931716,80,120,0.936,2.64,,,,2026-12-10 20:06:08
+resshift,bsd100,108005,1204029987,80,120,0.938,2.64,,,,2026-12-10 20:06:09
+resshift,bsd100,108070,2028955755,80,120,0.667,2.64,,,,2026-12-10 20:06:10
+resshift,bsd100,108082,293148040,80,120,0.848,2.64,,,,2026-12-10 20:06:11
+resshift,bsd100,109053,1802255414,80,120,0.916,2.64,,,,2026-12-10 20:06:12
+resshift,bsd100,119082,346381149,80,120,0.866,2.64,,,,2026-12-10 20:06:13
+resshift,bsd100,12084,302119903,80,120,0.904,2.64,,,,2026-12-10 20:06:14
+resshift,bsd100,123074,1380153363,80,120,0.866,2.64,,,,2026-12-10 20:06:15
+resshift,bsd100,126007,869617500,80,120,0.902,2.64,,,,2026-12-10 20:06:16
+resshift,bsd100,130026,1861184292,80,120,0.902,2.64,,,,2026-12-10 20:06:16
+resshift,bsd100,134035,1637850248,80,120,0.855,2.64,,,,2026-12-10 20:06:17
+resshift,bsd100,14037,1301752946,80,120,0.901,2.64,,,,2026-12-10 20:06:18
+resshift,bsd100,143090,1156408356,80,120,0.866,2.64,,,,2026-12-10 20:06:19
+resshift,bsd100,145086,301903756,80,120,0.889,2.64,,,,2026-12-10 20:06:20
+resshift,bsd100,147091,1015596005,80,120,0.734,2.64,,,,2026-12-10 20:06:21
+resshift,bsd100,148026,427532251,120,80,0.785,2.64,,,,2026-12-10 20:06:22
+resshift,bsd100,148089,1932225216,80,120,0.906,2.64,,,,2026-12-10 20:06:23
+resshift,bsd100,156065,966874598,80,120,0.864,2.64,,,,2026-12-10 20:06:23
+resshift,bsd100,157055,707813696,80,120,0.89,2.64,,,,2026-12-10 20:06:24
+resshift,bsd100,159008,1227464331,80,120,0.905,2.64,,,,2026-12-10 20:06:25
+resshift,bsd100,160068,635112535,80,120,0.842,2.64,,,,2026-12-10 20:06:26
+resshift,bsd100,16077,66200061,80,120,0.898,2.64,,,,2026-12-10 20:06:27
+resshift,bsd100,163085,1465709194,80,120,0.905,2.64,,,,2026-12-10 20:06:28
+resshift,bsd100,167062,1490673136,80,120,0.866,2.64,,,,2026-12-10 20:06:29
+resshift,bsd100,167083,828227816,120,80,0.903,2.64,,,,2026-12-10 20:06:30
+resshift,bsd100,170057,589917109,80,120,0.85,2.64,,,,2026-12-10 20:06:31
+resshift,bsd100,175032,851953806,120,80,0.757,2.64,,,,2026-12-10 20:06:31
+resshift,bsd100,175043,176254687,80,120,0.815,2.64,,,,2026-12-10 20:06:32
+resshift,bsd100,182053,203288822,80,120,0.884,2.64,,,,2026-12-10 20:06:33
+resshift,bsd100,189080,2008766464,120,80,0.893,2.64,,,,2026-12-10 20:06:34
+resshift,bsd100,19021,1334141147,80,120,0.867,2.64,,,,2026-12-10 20:06:35
+resshift,bsd100,196073,204024979,80,120,0.901,2.64,,,,2026-12-10 20:06:36
+resshift,bsd100,197017,1705125993,80,120,0.889,2.64,,,,2026-12-10 20:06:37
+resshift,bsd100,208001,1178451092,120,80,0.872,2.64,,,,2026-12-10 20:06:38
+resshift,bsd100,210088,267161447,120,80,0.902,2.64,,,,2026-12-10 20:06:39
+resshift,bsd100,21077,1501914004,80,120,1.769,2.64,,,,2026-12-10 20:08:10
+resshift,bsd100,216081,1398499359,80,120,0.862,2.64,,,,2026-12-10 20:08:11
+resshift,bsd100,219090,1696889246,80,120,0.899,2.64,,,,2026-12-10 20:08:11
+resshift,bsd100,220075,828741061,80,120,0.852,2.64,,,,2026-12-10 20:08:12
+resshift,bsd100,223061,1034342259,80,120,0.904,2.64,,,,2026-12-10 20:08:13
+resshift,bsd100,227092,743773521,120,80,0.904,2.64,,,,2026-12-10 20:08:14
+resshift,bsd100,229036,822628081,80,120,0.847,2.64,,,,2026-12-10 20:08:15
+resshift,bsd100,236037,588007297,80,120,0.67,2.64,,,,2026-12-10 20:08:16
+resshift,bsd100,24077,1851495334,80,120,0.866,2.64,,,,2026-12-10 20:08:17
+resshift,bsd100,241004,1054843217,80,120,0.893,2.64,,,,2026-12-10 20:08:18
+resshift,bsd100,241048,1392846974,80,120,0.918,2.64,,,,2026-12-10 20:08:18
+resshift,bsd100,253027,42562386,80,120,0.862,2.64,,,,2026-12-10 20:08:19
+resshift,bsd100,253055,600212665,80,120,0.904,2.64,,,,2026-12-10 20:08:20
+resshift,bsd100,260058,140651834,80,120,0.892,2.64,,,,2026-12-10 20:08:21
+resshift,bsd100,271035,626374868,120,80,0.865,2.64,,,,2026-12-10 20:08:22
+resshift,bsd100,285079,1170026877,120,80,0.916,2.64,,,,2026-12-10 20:08:23
+resshift,bsd100,291000,1092788729,80,120,0.856,2.64,,,,2026-12-10 20:08:24
+resshift,bsd100,295087,419244293,80,120,0.897,2.64,,,,2026-12-10 20:08:25
+resshift,bsd100,296007,1116802275,80,120,0.906,2.64,,,,2026-12-10 20:08:26
+resshift,bsd100,296059,1482610081,80,120,0.582,2.64,,,,2026-12-10 20:08:26
+resshift,bsd100,299086,623683115,80,120,0.922,2.64,,,,2026-12-10 20:08:27
+resshift,bsd100,300091,421002391,80,120,0.892,2.64,,,,2026-12-10 20:08:28
+resshift,bsd100,302008,452999153,120,80,0.915,2.64,,,,2026-12-10 20:08:29
+resshift,bsd100,304034,485521349,80,120,0.926,2.64,,,,2026-12-10 20:08:30
+resshift,bsd100,304074,2023535297,120,80,0.861,2.64,,,,2026-12-10 20:08:31
+resshift,bsd100,306005,1792269339,80,120,0.925,2.64,,,,2026-12-10 20:08:32
+resshift,bsd100,3096,646936032,80,120,0.987,2.64,,,,2026-12-10 20:08:33
+resshift,bsd100,33039,1295542956,120,80,1.101,2.64,,,,2026-12-10 20:08:34
+resshift,bsd100,351093,121992622,80,120,1.131,2.64,,,,2026-12-10 20:08:35
+resshift,bsd100,361010,288740556,80,120,1.088,2.64,,,,2026-12-10 20:08:36
+resshift,bsd100,37073,1189335521,80,120,1.131,2.64,,,,2026-12-10 20:08:37
+resshift,bsd100,376043,1442603066,120,80,0.966,2.64,,,,2026-12-10 20:08:38
+resshift,bsd100,38082,1847586286,80,120,1.071,2.64,,,,2026-12-10 20:08:39
+resshift,bsd100,38092,1996807343,80,120,1.061,2.64,,,,2026-12-10 20:08:41
+resshift,bsd100,385039,1787635676,80,120,1.058,2.64,,,,2026-12-10 20:08:42
+resshift,bsd100,41033,902076201,80,120,1.086,2.64,,,,2026-12-10 20:08:43
+resshift,bsd100,41069,677808754,80,120,1.106,2.64,,,,2026-12-10 20:08:44
+resshift,bsd100,42012,1648388819,120,80,1.028,2.64,,,,2026-12-10 20:08:45
+resshift,bsd100,42049,149243678,80,120,1.077,2.64,,,,2026-12-10 20:08:46
+resshift,bsd100,43074,1707413253,80,120,1.046,2.64,,,,2026-12-10 20:08:47
+resshift,bsd100,45096,807607419,80,120,1.058,2.64,,,,2026-12-10 20:08:48
+resshift,bsd100,54082,730441718,120,80,1.091,2.64,,,,2026-12-10 20:08:49
+resshift,bsd100,55073,1672146122,120,80,1.034,2.64,,,,2026-12-10 20:08:50
+resshift,bsd100,58060,298996972,80,120,0.911,2.64,,,,2026-12-10 20:08:51
+resshift,bsd100,62096,1463056290,80,120,1.1,2.64,,,,2026-12-10 20:08:52
+resshift,bsd100,65033,1080447774,80,120,1.051,2.64,,,,2026-12-10 20:08:53
+resshift,bsd100,66053,76110710,80,120,1.09,2.64,,,,2026-12-10 20:08:55
+resshift,bsd100,69015,1373973265,120,80,1.044,2.64,,,,2026-12-10 20:08:56
+resshift,bsd100,69020,178424925,80,120,1.1,2.64,,,,2026-12-10 20:08:57
+resshift,bsd100,69040,1559768027,80,120,1.1,2.64,,,,2026-12-10 20:08:58
+resshift,bsd100,76053,971600582,80,120,1.035,2.64,,,,2026-12-10 20:08:59
+resshift,bsd100,78004,975528979,120,80,1.129,2.64,,,,2026-12-10 20:09:00
+resshift,bsd100,8023,1645272997,80,120,1.085,2.64,,,,2026-12-10 20:09:01
+resshift,bsd100,85048,667263536,80,120,1.124,2.64,,,,2026-12-10 20:09:02
+resshift,bsd100,86000,1606893800,120,80,1.135,2.64,,,,2026-12-10 20:09:03
+resshift,bsd100,86016,801100956,80,120,0.875,2.64,,,,2026-12-10 20:09:04
+resshift,bsd100,86068,122056540,80,120,1.136,2.64,,,,2026-12-10 20:09:06
+resshift,bsd100,87046,1786005436,80,120,1.139,2.64,,,,2026-12-10 20:09:07
+resshift,bsd100,89072,652978005,120,80,1.08,2.64,,,,2026-12-10 20:09:08
+resshift,bsd100,97033,1748962372,80,120,1.12,2.64,,,,2026-12-10 20:09:09
+resshift,div2k_val,0801,1972348252,128,128,0.904,2.64,,,,2026-12-10 20:07:15
+resshift,div2k_val,0802,1820783846,128,128,0.854,2.64,,,,2026-12-10 20:07:16
+resshift,div2k_val,0803,461489264,128,128,0.893,2.64,,,,2026-12-10 20:07:17
+resshift,div2k_val,0804,98914771,128,128,0.886,2.64,,,,2026-12-10 20:07:18
+resshift,div2k_val,0805,1927438661,128,128,0.892,2.64,,,,2026-12-10 20:07:19
+resshift,div2k_val,0806,1810575615,128,128,0.894,2.64,,,,2026-12-10 20:07:20
+resshift,div2k_val,0807,485228649,128,128,0.851,2.64,,,,2026-12-10 20:07:21
+resshift,div2k_val,0808,206773752,128,128,0.902,2.64,,,,2026-12-10 20:07:22
+resshift,div2k_val,0809,2069114222,128,128,0.89,2.64,,,,2026-12-10 20:07:23
+resshift,div2k_val,0810,462660747,128,128,0.878,2.64,,,,2026-12-10 20:07:24
+resshift,div2k_val,0811,1821676573,128,128,0.838,2.64,,,,2026-12-10 20:07:24
+resshift,div2k_val,0812,1973274023,128,128,0.697,2.64,,,,2026-12-10 20:07:25
+resshift,div2k_val,0813,43709745,128,128,0.891,2.64,,,,2026-12-10 20:07:26
+resshift,div2k_val,0814,486432914,128,128,0.904,2.64,,,,2026-12-10 20:07:27
+resshift,div2k_val,0815,1811501060,128,128,0.882,2.64,,,,2026-12-10 20:07:28
+resshift,div2k_val,0816,1928331710,128,128,0.898,2.64,,,,2026-12-10 20:07:29
+resshift,div2k_val,0817,100086056,128,128,0.841,2.64,,,,2026-12-10 20:07:30
+resshift,div2k_val,0818,357051577,128,128,0.904,2.64,,,,2026-12-10 20:07:31
+resshift,div2k_val,0819,1649351727,128,128,0.919,2.64,,,,2026-12-10 20:07:32
+resshift,div2k_val,0820,817821512,128,128,0.846,2.64,,,,2026-12-10 20:07:33
+resshift,div2k_val,0821,1203357662,128,128,0.894,2.64,,,,2026-12-10 20:07:33
+resshift,div2k_val,0822,1588631140,128,128,0.857,2.64,,,,2026-12-10 20:07:34
+resshift,div2k_val,0823,699901682,128,128,0.801,2.64,,,,2026-12-10 20:07:35
+resshift,div2k_val,0824,936588113,128,128,0.811,2.64,,,,2026-12-10 20:07:36
+resshift,div2k_val,0825,1087636423,128,128,0.847,2.64,,,,2026-12-10 20:07:37
+resshift,div2k_val,0826,1507676797,128,128,0.897,2.64,,,,2026-12-10 20:07:38
+resshift,div2k_val,0827,786064107,128,128,0.866,2.64,,,,2026-12-10 20:07:39
+resshift,div2k_val,0828,1046839162,128,128,0.899,2.64,,,,2026-12-10 20:07:40
+resshift,div2k_val,0829,1231179756,128,128,0.907,2.64,,,,2026-12-10 20:07:41
+resshift,div2k_val,0830,698729993,128,128,0.86,2.64,,,,2026-12-10 20:07:42
+resshift,div2k_val,0831,1587738271,128,128,0.903,2.64,,,,2026-12-10 20:07:42
+resshift,div2k_val,0832,1202431781,128,128,0.847,2.64,,,,2026-12-10 20:07:43
+resshift,div2k_val,0833,816617395,128,128,0.898,2.64,,,,2026-12-10 20:07:44
+resshift,div2k_val,0834,784859664,128,128,0.918,2.64,,,,2026-12-10 20:07:45
+resshift,div2k_val,0835,1506751110,128,128,0.683,2.64,,,,2026-12-10 20:07:46
+resshift,div2k_val,0836,1086743356,128,128,0.832,2.64,,,,2026-12-10 20:07:47
+resshift,div2k_val,0837,935416746,128,128,0.866,2.64,,,,2026-12-10 20:07:48
+resshift,div2k_val,0838,662588987,128,128,0.898,2.64,,,,2026-12-10 20:07:49
+resshift,div2k_val,0839,1350139565,128,128,0.914,2.64,,,,2026-12-10 20:07:50
+resshift,div2k_val,0840,1726238926,128,128,0.846,2.64,,,,2026-12-10 20:07:50
+resshift,div2k_val,0841,300114008,128,128,1.118,2.64,,,,2026-12-10 20:10:17
+resshift,div2k_val,0842,149565922,128,128,1.087,2.64,,,,2026-12-10 20:10:18
+resshift,div2k_val,0843,2146238836,128,128,1.109,2.64,,,,2026-12-10 20:10:19
+resshift,div2k_val,0844,1636406487,128,128,1.137,2.64,,,,2026-12-10 20:10:21
+resshift,div2k_val,0845,378446913,128,128,1.068,2.64,,,,2026-12-10 20:10:22
+resshift,div2k_val,0846,260568571,128,128,1.121,2.64,,,,2026-12-10 20:10:23
+resshift,div2k_val,0847,2021705069,128,128,0.955,2.64,,,,2026-12-10 20:10:24
+resshift,div2k_val,0848,1749014780,128,128,1.087,2.64,,,,2026-12-10 20:10:25
+resshift,div2k_val,0849,523823210,128,128,1.13,2.64,,,,2026-12-10 20:10:26
+resshift,div2k_val,0850,2147443087,128,128,1.083,2.64,,,,2026-12-10 20:10:27
+resshift,div2k_val,0851,150491417,128,128,1.116,2.64,,,,2026-12-10 20:10:28
+resshift,div2k_val,0852,301007011,128,128,1.116,2.64,,,,2026-12-10 20:10:30
+resshift,div2k_val,0853,1727410229,128,128,1.059,2.64,,,,2026-12-10 20:10:31
+resshift,div2k_val,0854,2022876566,128,128,1.109,2.64,,,,2026-12-10 20:10:32
+resshift,div2k_val,0855,261461248,128,128,1.062,2.64,,,,2026-12-10 20:10:33
+resshift,div2k_val,0856,379372730,128,128,1.11,2.64,,,,2026-12-10 20:10:34
+resshift,div2k_val,0857,1637610540,128,128,1.096,2.64,,,,2026-12-10 20:10:35
+resshift,div2k_val,0858,1898244541,128,128,0.992,2.64,,,,2026-12-10 20:10:36
+resshift,div2k_val,0859,103012651,128,128,0.995,2.64,,,,2026-12-10 20:10:37
+resshift,div2k_val,0860,1423061580,128,128,1.064,2.64,,,,2026-12-10 20:10:38
+resshift,div2k_val,0861,601162458,128,128,1.106,2.64,,,,2026-12-10 20:10:39
+resshift,div2k_val,0862,987517792,128,128,1.101,2.64,,,,2026-12-10 20:10:41
+resshift,div2k_val,0863,1306223606,128,128,1.075,2.64,,,,2026-12-10 20:10:42
+resshift,div2k_val,0864,1405089365,128,128,1.124,2.64,,,,2026-12-10 20:10:43
+resshift,div2k_val,0865,616089283,128,128,1.067,2.64,,,,2026-12-10 20:10:44
+resshift,div2k_val,0866,1035048825,128,128,1.085,2.64,,,,2026-12-10 20:10:45
+resshift,div2k_val,0867,1253484527,128,128,1.105,2.64,,,,2026-12-10 20:10:46
+resshift,div2k_val,0868,1510587006,128,128,1.059,2.64,,,,2026-12-10 20:10:47
+resshift,div2k_val,0869,755927784,128,128,1.113,2.64,,,,2026-12-10 20:10:48
+resshift,div2k_val,0870,1305019149,128,128,0.974,2.64,,,,2026-12-10 20:10:49
+resshift,div2k_val,0871,986592155,128,128,1.032,2.64,,,,2026-12-10 20:10:51
+resshift,div2k_val,0872,600269345,128,128,1.09,2.64,,,,2026-12-10 20:10:52
+resshift,div2k_val,0873,1421890231,128,128,1.067,2.64,,,,2026-12-10 20:10:53
+resshift,div2k_val,0874,1252312852,128,128,1.108,2.64,,,,2026-12-10 20:10:54
+resshift,div2k_val,0875,1034155906,128,128,1.097,2.64,,,,2026-12-10 20:10:55
+resshift,div2k_val,0876,615163448,128,128,1.067,2.64,,,,2026-12-10 20:10:56
+resshift,div2k_val,0877,1403885230,128,128,1.099,2.64,,,,2026-12-10 20:10:57
+resshift,div2k_val,0878,1125288767,128,128,1.056,2.64,,,,2026-12-10 20:10:58
+resshift,div2k_val,0879,873839529,128,128,1.118,2.64,,,,2026-12-10 20:11:00
+resshift,div2k_val,0880,1246830530,128,128,1.092,2.64,,,,2026-12-10 20:11:01
+resshift,div2k_val,0881,1029058388,128,128,1.063,2.64,,,,2026-12-10 20:11:02
+resshift,div2k_val,0882,610238190,128,128,0.95,2.64,,,,2026-12-10 20:11:03
+resshift,div2k_val,0883,1398296184,128,128,1.036,2.64,,,,2026-12-10 20:11:04
+resshift,div2k_val,0884,1295834075,128,128,1.123,2.64,,,,2026-12-10 20:11:05
+resshift,div2k_val,0885,977005389,128,128,1.11,2.64,,,,2026-12-10 20:11:06
+resshift,div2k_val,0886,590527223,128,128,1.059,2.64,,,,2026-12-10 20:11:07
+resshift,div2k_val,0887,1412794977,128,128,1.101,2.64,,,,2026-12-10 20:11:08
+resshift,div2k_val,0888,1149933552,128,128,1.079,2.64,,,,2026-12-10 20:11:09
+resshift,div2k_val,0889,864921446,128,128,1.102,2.64,,,,2026-12-10 20:11:11
+resshift,div2k_val,0890,1397370499,128,128,1.103,2.64,,,,2026-12-10 20:11:12
+resshift,div2k_val,0891,609033749,128,128,1.064,2.64,,,,2026-12-10 20:11:13
+resshift,div2k_val,0892,1027887023,128,128,1.094,2.64,,,,2026-12-10 20:11:14
+resshift,div2k_val,0893,1245937465,128,128,1.076,2.64,,,,2026-12-10 20:11:15
+resshift,div2k_val,0894,1411902106,128,128,0.908,2.64,,,,2026-12-10 20:11:16
+resshift,div2k_val,0895,589355532,128,128,1.103,2.64,,,,2026-12-10 20:11:17
+resshift,div2k_val,0896,975801270,128,128,1.061,2.64,,,,2026-12-10 20:11:18
+resshift,div2k_val,0897,1294908192,128,128,1.105,2.64,,,,2026-12-10 20:11:19
+resshift,div2k_val,0898,1569826481,128,128,1.093,2.64,,,,2026-12-10 20:11:20
+resshift,div2k_val,0899,714511911,128,128,1.101,2.64,,,,2026-12-10 20:11:22
+resshift,div2k_val,0900,55246845,128,128,1.113,2.64,,,,2026-12-10 20:11:23
+resshift,set14,baboon,1248319917,120,125,0.894,2.64,,,,2026-12-10 20:05:51
+resshift,set14,barbara,1048132039,128,128,0.891,2.64,,,,2026-12-10 20:05:52
+resshift,set14,bridge,1769475999,128,128,0.899,2.64,,,,2026-12-10 20:05:53
+resshift,set14,coastguard,1656903909,72,88,0.855,2.64,,,,2026-12-10 20:05:54
+resshift,set14,comic,1535026602,90,62,0.781,2.64,,,,2026-12-10 20:05:55
+resshift,set14,face,85228391,69,69,0.893,2.64,,,,2026-12-10 20:05:56
+resshift,set14,flowers,2108629760,90,125,0.88,2.64,,,,2026-12-10 20:05:56
+resshift,set14,foreman,362930554,72,88,0.905,2.64,,,,2026-12-10 20:05:57
+resshift,set14,lenna,362453933,128,128,0.882,2.64,,,,2026-12-10 20:05:58
+resshift,set14,man,1772263384,128,128,0.753,2.64,,,,2026-12-10 20:05:59
+resshift,set14,monarch,1912306606,128,128,0.905,2.64,,,,2026-12-10 20:06:00
+resshift,set14,pepper,1920799585,128,128,0.908,2.64,,,,2026-12-10 20:06:01
+resshift,set14,ppt3,1779026484,128,128,0.936,2.64,,,,2026-12-10 20:06:02
+resshift,set14,zebra,358047158,97,128,0.905,2.64,,,,2026-12-10 20:06:03
+resshift,set5,baby,124551486,128,128,1.718,2.64,,,,2026-12-10 20:05:47
+resshift,set5,bird,549170702,72,72,0.9,2.64,,,,2026-12-10 20:05:48
+resshift,set5,butterfly,1150767900,64,64,0.649,2.64,,,,2026-12-10 20:05:48
+resshift,set5,head,670299804,70,70,0.813,2.64,,,,2026-12-10 20:05:49
+resshift,set5,woman,2021024349,86,57,0.93,2.64,,,,2026-12-10 20:05:50
+resshift,textprobe,tp_0000,435512819,64,64,1.944,1.32,,,,2026-12-10 20:15:57
+resshift,textprobe,tp_0001,1861375333,64,64,0.937,1.32,,,,2026-12-10 20:15:58
+resshift,textprobe,tp_0002,2012939487,64,64,0.924,1.32,,,,2026-12-10 20:15:59
+resshift,textprobe,tp_0003,16528457,64,64,0.95,1.32,,,,2026-12-10 20:16:00
+resshift,textprobe,tp_0004,513319402,64,64,0.948,1.32,,,,2026-12-10 20:16:01
+resshift,textprobe,tp_0005,1772065148,64,64,0.718,1.32,,,,2026-12-10 20:16:02
+resshift,textprobe,tp_0006,1888927942,64,64,0.96,1.32,,,,2026-12-10 20:16:03
+resshift,textprobe,tp_0007,127004752,64,64,0.938,1.32,,,,2026-12-10 20:16:04
+resshift,textprobe,tp_0008,388951489,64,64,0.903,1.32,,,,2026-12-10 20:16:05
+resshift,textprobe,tp_0009,1613356375,64,64,0.957,1.32,,,,2026-12-10 20:16:06
+resshift,textprobe,tp_0010,15619250,64,64,0.945,1.32,,,,2026-12-10 20:16:07
+resshift,textprobe,tp_0011,2011784228,64,64,0.911,1.32,,,,2026-12-10 20:16:08
+resshift,textprobe,tp_0012,1860187550,64,64,0.95,1.32,,,,2026-12-10 20:16:08
+resshift,textprobe,tp_0013,434570504,64,64,0.948,1.32,,,,2026-12-10 20:16:09
+resshift,textprobe,tp_0014,126062763,64,64,0.906,1.32,,,,2026-12-10 20:16:10
+resshift,textprobe,tp_0015,1887739965,64,64,0.95,1.32,,,,2026-12-10 20:16:11
+resshift,textprobe,tp_0016,1770910087,64,64,0.846,1.32,,,,2026-12-10 20:16:12
+resshift,textprobe,tp_0017,512409873,64,64,0.835,1.32,,,,2026-12-10 20:16:13
+resshift,textprobe,tp_0018,238410880,64,64,0.951,1.32,,,,2026-12-10 20:16:14
+resshift,textprobe,tp_0019,2033380374,64,64,0.948,1.32,,,,2026-12-10 20:16:15
+resshift,textprobe,tp_0020,734201713,64,64,0.906,1.32,,,,2026-12-10 20:16:16
+resshift,textprobe,tp_0021,1556363239,64,64,0.95,1.32,,,,2026-12-10 20:16:17
+resshift,textprobe,tp_0022,1171088989,64,64,0.943,1.32,,,,2026-12-10 20:16:18
+resshift,textprobe,tp_0023,852121291,64,64,0.91,1.32,,,,2026-12-10 20:16:19
+resshift,textprobe,tp_0024,749650792,64,64,0.944,1.32,,,,2026-12-10 20:16:20
+resshift,textprobe,tp_0025,1537864702,64,64,0.942,1.32,,,,2026-12-10 20:16:21
+resshift,textprobe,tp_0026,1117823556,64,64,0.925,1.32,,,,2026-12-10 20:16:22
+resshift,textprobe,tp_0027,900174546,64,64,0.95,1.32,,,,2026-12-10 20:16:22
+resshift,textprobe,tp_0028,622366531,64,64,0.773,1.32,,,,2026-12-10 20:16:23
+resshift,textprobe,tp_0029,1377812437,64,64,0.91,1.32,,,,2026-12-10 20:16:24
+resshift,textprobe,tp_0030,853030448,64,64,0.952,1.32,,,,2026-12-10 20:16:25
+resshift,textprobe,tp_0031,1172244134,64,64,0.944,1.32,,,,2026-12-10 20:16:26
+resshift,textprobe,tp_0032,1557550876,64,64,0.914,1.32,,,,2026-12-10 20:16:27
+resshift,textprobe,tp_0033,735143818,64,64,0.944,1.32,,,,2026-12-10 20:16:28
+resshift,textprobe,tp_0034,901116457,64,64,0.941,1.32,,,,2026-12-10 20:16:29
+resshift,textprobe,tp_0035,1119011519,64,64,0.911,1.32,,,,2026-12-10 20:16:30
+resshift,textprobe,tp_0036,1539019525,64,64,0.948,1.32,,,,2026-12-10 20:16:31
+resshift,textprobe,tp_0037,750560147,64,64,0.946,1.32,,,,2026-12-10 20:16:32
+resshift,textprobe,tp_0038,1006878210,64,64,0.923,1.32,,,,2026-12-10 20:16:33
+resshift,textprobe,tp_0039,1258589844,64,64,0.809,1.32,,,,2026-12-10 20:16:33
+resshift,textprobe,tp_0040,2107220215,64,64,0.902,1.32,,,,2026-12-10 20:16:34
+resshift,textprobe,tp_0041,178163809,64,64,0.929,1.32,,,,2026-12-10 20:16:35
+resshift,textprobe,tp_0042,328712667,64,64,0.947,1.32,,,,2026-12-10 20:16:36
+resshift,textprobe,tp_0043,1687220557,64,64,0.935,1.32,,,,2026-12-10 20:16:37
+resshift,textprobe,tp_0044,2062836974,64,64,0.908,1.32,,,,2026-12-10 20:16:38
+resshift,textprobe,tp_0045,234050680,64,64,0.955,1.32,,,,2026-12-10 20:16:39
+resshift,textprobe,tp_0046,351929794,64,64,0.936,1.32,,,,2026-12-10 20:16:40
+resshift,textprobe,tp_0047,1677538644,64,64,0.914,1.32,,,,2026-12-10 20:16:41
+resshift,textprobe,tp_0048,1933715653,64,64,0.962,1.32,,,,2026-12-10 20:16:42
+resshift,textprobe,tp_0049,71637075,64,64,0.945,1.32,,,,2026-12-10 20:16:43
+resshift,textprobe,tp_0050,1686278582,64,64,0.868,1.32,,,,2026-12-10 20:16:44
+resshift,textprobe,tp_0051,327524640,64,64,0.82,1.32,,,,2026-12-10 20:16:45
+resshift,textprobe,tp_0052,177008794,64,64,0.948,1.32,,,,2026-12-10 20:16:46
+resshift,textprobe,tp_0053,2106310668,64,64,0.923,1.32,,,,2026-12-10 20:16:47
+resshift,textprobe,tp_0054,1676629423,64,64,0.944,1.32,,,,2026-12-10 20:16:47
+resshift,textprobe,tp_0055,350774585,64,64,0.942,1.32,,,,2026-12-10 20:16:48
+resshift,textprobe,tp_0056,232862851,64,64,0.915,1.32,,,,2026-12-10 20:16:49
+resshift,textprobe,tp_0057,2061894677,64,64,0.946,1.32,,,,2026-12-10 20:16:50
+resshift,textprobe,tp_0058,1784224132,64,64,0.948,1.32,,,,2026-12-10 20:16:51
+resshift,textprobe,tp_0059,492710162,64,64,0.901,1.32,,,,2026-12-10 20:16:52
+resshift,textprobe,tp_0060,1336918645,64,64,0.973,1.32,,,,2026-12-10 20:16:53
+resshift,textprobe,tp_0061,950596323,64,64,0.943,1.32,,,,2026-12-10 20:16:54
+resshift,textprobe,tp_0062,564241241,64,64,0.734,1.32,,,,2026-12-10 20:16:55
+resshift,textprobe,tp_0063,1453757391,64,64,0.929,1.32,,,,2026-12-10 20:16:56
+resshift,textprobe,tp_0064,1220675180,64,64,0.945,1.32,,,,2026-12-10 20:16:57
+resshift,textprobe,tp_0065,1069889274,64,64,0.888,1.32,,,,2026-12-10 20:16:58
+resshift,textprobe,tp_0066,650929984,64,64,0.954,1.32,,,,2026-12-10 20:16:59
+resshift,textprobe,tp_0067,1372280790,64,64,0.94,1.32,,,,2026-12-10 20:17:00
+resshift,textprobe,tp_0068,1098140231,64,64,0.92,1.32,,,,2026-12-10 20:17:00
+resshift,textprobe,tp_0069,913537745,64,64,0.95,1.32,,,,2026-12-10 20:17:01
+resshift,textprobe,tp_0070,1454699316,64,64,0.943,1.32,,,,2026-12-10 20:17:02
+resshift,textprobe,tp_0071,565429154,64,64,0.899,1.32,,,,2026-12-10 20:17:03
+resshift,textprobe,tp_0072,951751192,64,64,0.938,1.32,,,,2026-12-10 20:17:04
+resshift,textprobe,tp_0073,1337827982,64,64,0.881,1.32,,,,2026-12-10 20:17:05
+resshift,textprobe,tp_0074,1373189933,64,64,0.812,1.32,,,,2026-12-10 20:17:06
+resshift,textprobe,tp_0075,652085179,64,64,0.953,1.32,,,,2026-12-10 20:17:07
+resshift,textprobe,tp_0076,1071076865,64,64,0.959,1.32,,,,2026-12-10 20:17:08
+resshift,textprobe,tp_0077,1221617303,64,64,0.944,1.32,,,,2026-12-10 20:17:09
+resshift,textprobe,tp_0078,1483700998,64,64,0.965,1.32,,,,2026-12-10 20:17:10
+resshift,textprobe,tp_0079,795364240,64,64,0.953,1.32,,,,2026-12-10 20:17:11
+resshift,textprobe,tp_0080,1361899515,64,64,0.931,1.32,,,,2026-12-10 20:17:12
+resshift,textprobe,tp_0081,640409453,64,64,0.963,1.32,,,,2026-12-10 20:17:13
+resshift,textprobe,tp_0082,1059229399,64,64,0.957,1.32,,,,2026-12-10 20:17:14
+resshift,textprobe,tp_0083,1210433089,64,64,0.944,1.32,,,,2026-12-10 20:17:15
+resshift,textprobe,tp_0084,1447111650,64,64,0.966,1.32,,,,2026-12-10 20:17:16
+resshift,textprobe,tp_0085,558242676,64,64,0.795,1.32,,,,2026-12-10 20:17:16
+resshift,textprobe,tp_0086,944720590,64,64,0.906,1.32,,,,2026-12-10 20:17:17
+resshift,textprobe,tp_0087,1330149976,64,64,0.969,1.32,,,,2026-12-10 20:17:18
+resshift,textprobe,tp_0088,1610049481,64,64,0.96,1.32,,,,2026-12-10 20:17:19
+resshift,textprobe,tp_0089,686839647,64,64,0.945,1.32,,,,2026-12-10 20:17:20
+resshift,textprobe,tp_0090,1211621050,64,64,0.969,1.32,,,,2026-12-10 20:17:21
+resshift,textprobe,tp_0091,1060171308,64,64,0.962,1.32,,,,2026-12-10 20:17:22
+resshift,textprobe,tp_0092,641318806,64,64,0.94,1.32,,,,2026-12-10 20:17:23
+resshift,textprobe,tp_0093,1363054336,64,64,0.97,1.32,,,,2026-12-10 20:17:24
+resshift,textprobe,tp_0094,1331305123,64,64,0.956,1.32,,,,2026-12-10 20:17:25
+resshift,textprobe,tp_0095,945629749,64,64,0.93,1.32,,,,2026-12-10 20:17:26
+resshift,textprobe,tp_0096,559184783,64,64,0.89,1.32,,,,2026-12-10 20:17:27
+resshift,textprobe,tp_0097,1448299289,64,64,0.859,1.32,,,,2026-12-10 20:17:28
+resshift,textprobe,tp_0098,1189893768,64,64,0.929,1.32,,,,2026-12-10 20:17:29
+resshift,textprobe,tp_0099,837510686,64,64,0.962,1.32,,,,2026-12-10 20:17:30
+resshift,textprobe,tp_0100,406261700,64,64,0.966,1.32,,,,2026-12-10 20:17:31
+resshift,textprobe,tp_0101,1865432914,64,64,0.931,1.32,,,,2026-12-10 20:17:32
+resshift,textprobe,tp_0102,1983475432,64,64,0.962,1.32,,,,2026-12-10 20:17:33
+resshift,textprobe,tp_0103,20864638,64,64,0.959,1.32,,,,2026-12-10 20:17:33
+resshift,textprobe,tp_0104,526044125,64,64,0.916,1.32,,,,2026-12-10 20:17:34
+resshift,textprobe,tp_0105,1750989643,64,64,0.962,1.32,,,,2026-12-10 20:17:35
+resshift,textprobe,tp_0106,1901374193,64,64,0.97,1.32,,,,2026-12-10 20:17:36
+resshift,textprobe,tp_0107,106142311,64,64,0.924,1.32,,,,2026-12-10 20:17:37
+resshift,textprobe,tp_0108,384600054,64,64,0.806,1.32,,,,2026-12-10 20:17:38
+resshift,textprobe,tp_0109,1642837856,64,64,0.958,1.32,,,,2026-12-10 20:17:39
+resshift,textprobe,tp_0110,19676805,64,64,0.939,1.32,,,,2026-12-10 20:17:40
+resshift,textprobe,tp_0111,1982533139,64,64,0.958,1.32,,,,2026-12-10 20:17:41
+resshift,textprobe,tp_0112,1864523689,64,64,0.96,1.32,,,,2026-12-10 20:17:42
+resshift,textprobe,tp_0113,405106495,64,64,0.94,1.32,,,,2026-12-10 20:17:43
+resshift,textprobe,tp_0114,104987292,64,64,0.963,1.32,,,,2026-12-10 20:17:44
+resshift,textprobe,tp_0115,1900464650,64,64,0.968,1.32,,,,2026-12-10 20:17:45
+resshift,textprobe,tp_0116,1750047664,64,64,0.939,1.32,,,,2026-12-10 20:17:46
+resshift,textprobe,tp_0117,524856102,64,64,0.963,1.32,,,,2026-12-10 20:17:47
+resshift,textprobe,tp_0118,267892407,64,64,0.951,1.32,,,,2026-12-10 20:17:48
+resshift,textprobe,tp_0119,2029028897,64,64,0.857,1.32,,,,2026-12-10 20:17:49
+resshift,textprobe,tp_0120,704736582,64,64,0.822,1.32,,,,2026-12-10 20:17:49
+resshift,textprobe,tp_0121,1560698320,64,64,0.961,1.32,,,,2026-12-10 20:17:50
+resshift,textprobe,tp_0122,1141836906,64,64,0.929,1.32,,,,2026-12-10 20:17:51
+resshift,textprobe,tp_0123,856177916,64,64,0.964,1.32,,,,2026-12-10 20:17:52
+resshift,textprobe,tp_0124,762095967,64,64,0.964,1.32,,,,2026-12-10 20:17:53
+resshift,textprobe,tp_0125,1517001161,64,64,0.955,1.32,,,,2026-12-10 20:17:54
+resshift,textprobe,tp_0126,1130547315,64,64,0.957,1.32,,,,2026-12-10 20:17:55
+resshift,textprobe,tp_0127,879098085,64,64,0.95,1.32,,,,2026-12-10 20:17:56
+resshift,textprobe,tp_0128,618325364,64,64,0.917,1.32,,,,2026-12-10 20:17:57
+resshift,textprobe,tp_0129,1407047138,64,64,0.966,1.32,,,,2026-12-10 20:17:58
+resshift,textprobe,tp_0130,857365511,64,64,0.97,1.32,,,,2026-12-10 20:17:59
+resshift,textprobe,tp_0131,1142779025,64,64,0.808,1.32,,,,2026-12-10 20:18:00
+resshift,textprobe,tp_0132,1561607467,64,64,0.933,1.32,,,,2026-12-10 20:18:01
+resshift,textprobe,tp_0133,705891773,64,64,0.953,1.32,,,,2026-12-10 20:18:02
+resshift,textprobe,tp_0134,880252958,64,64,0.933,1.32,,,,2026-12-10 20:18:03
+resshift,textprobe,tp_0135,1131456648,64,64,0.966,1.32,,,,2026-12-10 20:18:04
+resshift,textprobe,tp_0136,1517943090,64,64,0.954,1.32,,,,2026-12-10 20:18:05
+resshift,textprobe,tp_0137,763283876,64,64,0.934,1.32,,,,2026-12-10 20:18:06
+resshift,textprobe,tp_0138,1036112949,64,64,0.96,1.32,,,,2026-12-10 20:18:07
+resshift,textprobe,tp_0139,1254548643,64,64,0.951,1.32,,,,2026-12-10 20:18:08
+resshift,textprobe,tp_0140,2086390464,64,64,0.949,1.32,,,,2026-12-10 20:18:08
+resshift,textprobe,tp_0141,190642774,64,64,0.948,1.32,,,,2026-12-10 20:18:09
+resshift,textprobe,tp_0142,307604460,64,64,0.921,1.32,,,,2026-12-10 20:18:10
+resshift,textprobe,tp_0143,1699912570,64,64,0.786,1.32,,,,2026-12-10 20:18:11
+resshift,textprobe,tp_0144,2067140313,64,64,0.966,1.32,,,,2026-12-10 20:18:12
+resshift,textprobe,tp_0145,204553807,64,64,0.955,1.32,,,,2026-12-10 20:18:13
+resshift,textprobe,tp_0146,356020213,64,64,0.929,1.32,,,,2026-12-10 20:18:14
+resshift,textprobe,tp_0147,1648320355,64,64,0.97,1.32,,,,2026-12-10 20:18:15
+resshift,textprobe,tp_0148,1921008370,64,64,0.965,1.32,,,,2026-12-10 20:18:16
+resshift,textprobe,tp_0149,92762724,64,64,0.926,1.32,,,,2026-12-10 20:18:17
+resshift,textprobe,tp_0150,1698757505,64,64,0.966,1.32,,,,2026-12-10 20:18:18
+resshift,textprobe,tp_0151,306694935,64,64,0.963,1.32,,,,2026-12-10 20:18:19
+resshift,textprobe,tp_0152,189700781,64,64,0.935,1.32,,,,2026-12-10 20:18:20
+resshift,textprobe,tp_0153,2085202491,64,64,0.965,1.32,,,,2026-12-10 20:18:21
+resshift,textprobe,tp_0154,1647132568,64,64,0.824,1.32,,,,2026-12-10 20:18:22
+resshift,textprobe,tp_0155,355077902,64,64,0.887,1.32,,,,2026-12-10 20:18:23
+resshift,textprobe,tp_0156,203644596,64,64,0.962,1.32,,,,2026-12-10 20:18:24
+resshift,textprobe,tp_0157,2065985058,64,64,0.961,1.32,,,,2026-12-10 20:18:24
+resshift,textprobe,tp_0158,1805349811,64,64,0.933,1.32,,,,2026-12-10 20:18:25
+resshift,textprobe,tp_0159,480002853,64,64,0.965,1.32,,,,2026-12-10 20:18:26
+resshift,textprobe,tp_0160,1315809346,64,64,0.952,1.32,,,,2026-12-10 20:18:27
+resshift,textprobe,tp_0161,963287252,64,64,0.923,1.32,,,,2026-12-10 20:18:28
+resshift,textprobe,tp_0162,543410542,64,64,0.972,1.32,,,,2026-12-10 20:18:29
+resshift,textprobe,tp_0163,1466235384,64,64,0.967,1.32,,,,2026-12-10 20:18:30
+resshift,textprobe,tp_0164,1224764507,64,64,0.92,1.32,,,,2026-12-10 20:18:31
+resshift,textprobe,tp_0165,1040669901,64,64,0.93,1.32,,,,2026-12-10 20:18:32
+resshift,textprobe,tp_0166,655232375,64,64,0.834,1.32,,,,2026-12-10 20:18:33
+resshift,textprobe,tp_0167,1342782945,64,64,0.928,1.32,,,,2026-12-10 20:18:34
+resshift,textprobe,tp_0168,1085677680,64,64,0.961,1.32,,,,2026-12-10 20:18:35
+resshift,textprobe,tp_0169,934351078,64,64,0.962,1.32,,,,2026-12-10 20:18:36
+resshift,textprobe,tp_0170,1467390211,64,64,0.938,1.32,,,,2026-12-10 20:18:37
+resshift,textprobe,tp_0171,544319893,64,64,0.966,1.32,,,,2026-12-10 20:18:38
+resshift,textprobe,tp_0172,964229167,64,64,0.971,1.32,,,,2026-12-10 20:18:39
+resshift,textprobe,tp_0173,1316997305,64,64,0.936,1.32,,,,2026-12-10 20:18:40
+resshift,textprobe,tp_0174,1343970586,64,64,0.967,1.32,,,,2026-12-10 20:18:41
+resshift,textprobe,tp_0175,656174476,64,64,0.953,1.32,,,,2026-12-10 20:18:42
+resshift,textprobe,tp_0176,1041579062,64,64,0.924,1.32,,,,2026-12-10 20:18:43
+resshift,textprobe,tp_0177,1225919648,64,64,0.818,1.32,,,,2026-12-10 20:18:43
+resshift,textprobe,tp_0178,1504514353,64,64,0.957,1.32,,,,2026-12-10 20:18:44
+resshift,textprobe,tp_0179,782901671,64,64,0.906,1.32,,,,2026-12-10 20:18:45
+resshift,textprobe,tp_0180,1357809100,64,64,0.96,1.32,,,,2026-12-10 20:18:46
+resshift,textprobe,tp_0181,669627738,64,64,0.962,1.32,,,,2026-12-10 20:18:47
+resshift,textprobe,tp_0182,1054926048,64,64,0.951,1.32,,,,2026-12-10 20:18:48
+resshift,textprobe,tp_0183,1239929974,64,64,0.949,1.32,,,,2026-12-10 20:18:49
+resshift,textprobe,tp_0184,1468219861,64,64,0.962,1.32,,,,2026-12-10 20:18:50
+resshift,textprobe,tp_0185,545550659,64,64,0.926,1.32,,,,2026-12-10 20:18:51
+resshift,textprobe,tp_0186,965550329,64,64,0.971,1.32,,,,2026-12-10 20:18:52
+resshift,textprobe,tp_0187,1317671023,64,64,0.977,1.32,,,,2026-12-10 20:18:53
+resshift,textprobe,tp_0188,1580535294,64,64,0.912,1.32,,,,2026-12-10 20:18:54
+resshift,textprobe,tp_0189,691158376,64,64,0.884,1.32,,,,2026-12-10 20:18:55
+resshift,textprobe,tp_0190,1240839309,64,64,0.982,1.32,,,,2026-12-10 20:18:56
+resshift,textprobe,tp_0191,1056080923,64,64,0.955,1.32,,,,2026-12-10 20:18:57
+resshift,textprobe,tp_0192,670815649,64,64,0.965,1.32,,,,2026-12-10 20:18:58
+resshift,textprobe,tp_0193,1358751031,64,64,0.952,1.32,,,,2026-12-10 20:18:59
+resshift,textprobe,tp_0194,1318613140,64,64,0.933,1.32,,,,2026-12-10 20:19:00
+resshift,textprobe,tp_0195,966737922,64,64,1.005,1.32,,,,2026-12-10 20:19:01
+resshift,textprobe,tp_0196,546705848,64,64,0.961,1.32,,,,2026-12-10 20:19:02
+resshift,textprobe,tp_0197,1469129006,64,64,0.928,1.32,,,,2026-12-10 20:19:03
+resshift,textprobe,tp_0198,1194212543,64,64,0.969,1.32,,,,2026-12-10 20:19:04
+resshift,textprobe,tp_0199,807996457,64,64,0.954,1.32,,,,2026-12-10 20:19:05
+resshift,textprobe,tp_0200,443658653,64,64,0.769,1.32,,,,2026-12-10 20:19:05
+resshift,textprobe,tp_0201,1836482827,64,64,0.952,1.32,,,,2026-12-10 20:19:06
+resshift,textprobe,tp_0202,1954533553,64,64,0.947,1.32,,,,2026-12-10 20:19:07
+resshift,textprobe,tp_0203,58253351,64,64,0.94,1.32,,,,2026-12-10 20:19:08
+resshift,textprobe,tp_0204,488404356,64,64,0.971,1.32,,,,2026-12-10 20:19:09
+resshift,textprobe,tp_0205,1780172050,64,64,0.956,1.32,,,,2026-12-10 20:19:10
+resshift,textprobe,tp_0206,1930564776,64,64,0.939,1.32,,,,2026-12-10 20:19:11
+resshift,textprobe,tp_0207,68494398,64,64,0.961,1.32,,,,2026-12-10 20:19:12
+resshift,textprobe,tp_0208,346700207,64,64,0.941,1.32,,,,2026-12-10 20:19:13
+resshift,textprobe,tp_0209,1672284473,64,64,0.944,1.32,,,,2026-12-10 20:19:14
+resshift,textprobe,tp_0210,57311452,64,64,0.975,1.32,,,,2026-12-10 20:19:15
+resshift,textprobe,tp_0211,1953345610,64,64,0.899,1.32,,,,2026-12-10 20:19:16
+resshift,textprobe,tp_0212,1835327984,64,64,0.806,1.32,,,,2026-12-10 20:19:17
+resshift,textprobe,tp_0213,442749286,64,64,0.962,1.32,,,,2026-12-10 20:19:18
+resshift,textprobe,tp_0214,67585221,64,64,0.956,1.32,,,,2026-12-10 20:19:19
+resshift,textprobe,tp_0215,1929409619,64,64,0.925,1.32,,,,2026-12-10 20:19:19
+resshift,textprobe,tp_0216,1778984425,64,64,0.981,1.32,,,,2026-12-10 20:19:20
+resshift,textprobe,tp_0217,487462271,64,64,0.955,1.32,,,,2026-12-10 20:19:21
+resshift,textprobe,tp_0218,229705966,64,64,0.931,1.32,,,,2026-12-10 20:19:22
+resshift,textprobe,tp_0219,2058762360,64,64,0.972,1.32,,,,2026-12-10 20:19:23
+resshift,textprobe,tp_0220,675795743,64,64,0.96,1.32,,,,2026-12-10 20:19:24
+resshift,textprobe,tp_0221,1598088073,64,64,0.931,1.32,,,,2026-12-10 20:19:25
+resshift,textprobe,tp_0222,1179234867,64,64,0.983,1.32,,,,2026-12-10 20:19:26
+resshift,textprobe,tp_0223,827228837,64,64,0.807,1.32,,,,2026-12-10 20:19:27
+resshift,textprobe,tp_0224,791287558,64,64,0.932,1.32,,,,2026-12-10 20:19:28
+resshift,textprobe,tp_0225,1479354256,64,64,0.967,1.32,,,,2026-12-10 20:19:29
+resshift,textprobe,tp_0226,1092908586,64,64,0.956,1.32,,,,2026-12-10 20:19:30
+resshift,textprobe,tp_0227,908281532,64,64,0.935,1.32,,,,2026-12-10 20:19:31
+resshift,textprobe,tp_0228,647781165,64,64,0.959,1.32,,,,2026-12-10 20:19:32
+resshift,textprobe,tp_0229,1369140155,64,64,0.955,1.32,,,,2026-12-10 20:19:33
+resshift,textprobe,tp_0230,828170846,64,64,0.945,1.32,,,,2026-12-10 20:19:34
+resshift,textprobe,tp_0231,1180422856,64,64,0.962,1.32,,,,2026-12-10 20:19:35
+resshift,textprobe,tp_0232,1599243122,64,64,0.954,1.32,,,,2026-12-10 20:19:36
+resshift,textprobe,tp_0233,676705252,64,64,0.937,1.32,,,,2026-12-10 20:19:37
+resshift,textprobe,tp_0234,909190727,64,64,0.895,1.32,,,,2026-12-10 20:19:38
+resshift,textprobe,tp_0235,1094063825,64,64,0.866,1.32,,,,2026-12-10 20:19:38
+resshift,textprobe,tp_0236,1480542059,64,64,0.93,1.32,,,,2026-12-10 20:19:39
+resshift,textprobe,tp_0237,792229885,64,64,0.965,1.32,,,,2026-12-10 20:19:40
+resshift,textprobe,tp_0238,1065839212,64,64,0.958,1.32,,,,2026-12-10 20:19:41
+resshift,textprobe,tp_0239,1216371450,64,64,0.93,1.32,,,,2026-12-10 20:19:42
+resshift,textprobe,tp_0240,2115859609,64,64,0.97,1.32,,,,2026-12-10 20:19:43
+resshift,textprobe,tp_0241,152716303,64,64,0.957,1.32,,,,2026-12-10 20:19:44
+resshift,textprobe,tp_0242,269686197,64,64,0.933,1.32,,,,2026-12-10 20:19:45
+resshift,textprobe,tp_0243,1729373475,64,64,0.968,1.32,,,,2026-12-10 20:19:46
+resshift,textprobe,tp_0244,2037428352,64,64,0.95,1.32,,,,2026-12-10 20:19:47
+resshift,textprobe,tp_0245,242712598,64,64,0.931,1.32,,,,2026-12-10 20:19:48
+resshift,textprobe,tp_0246,394187180,64,64,0.791,1.32,,,,2026-12-10 20:19:49
+resshift,textprobe,tp_0247,1618600250,64,64,0.973,1.32,,,,2026-12-10 20:19:50
+resshift,textprobe,tp_0248,1892089003,64,64,0.922,1.32,,,,2026-12-10 20:19:51
+resshift,textprobe,tp_0249,130141245,64,64,0.969,1.32,,,,2026-12-10 20:19:52
+resshift,textprobe,tp_0250,1728464344,64,64,0.966,1.32,,,,2026-12-10 20:19:53
+resshift,textprobe,tp_0251,268531022,64,64,0.932,1.32,,,,2026-12-10 20:19:54
+resshift,textprobe,tp_0252,151528692,64,64,0.964,1.32,,,,2026-12-10 20:19:55
+resshift,textprobe,tp_0253,2114917474,64,64,0.964,1.32,,,,2026-12-10 20:19:56
+resshift,textprobe,tp_0254,1617658305,64,64,0.928,1.32,,,,2026-12-10 20:19:57
+resshift,textprobe,tp_0255,392999255,64,64,0.966,1.32,,,,2026-12-10 20:19:58
+resshift,textprobe,tp_0256,241557741,64,64,0.959,1.32,,,,2026-12-10 20:19:58
+resshift,textprobe,tp_0257,2036519035,64,64,0.829,1.32,,,,2026-12-10 20:19:59
+resshift,textprobe,tp_0258,1776143850,64,64,0.913,1.32,,,,2026-12-10 20:20:00
+resshift,textprobe,tp_0259,517668220,64,64,0.95,1.32,,,,2026-12-10 20:20:01
+resshift,textprobe,tp_0260,1277892123,64,64,0.932,1.32,,,,2026-12-10 20:20:02
+resshift,textprobe,tp_0261,992749197,64,64,0.971,1.32,,,,2026-12-10 20:20:03
+resshift,textprobe,tp_0262,572880695,64,64,0.969,1.32,,,,2026-12-10 20:20:04
+resshift,textprobe,tp_0263,1428309921,64,64,0.933,1.32,,,,2026-12-10 20:20:05
+resshift,textprobe,tp_0264,1262932482,64,64,0.968,1.32,,,,2026-12-10 20:20:06
+resshift,textprobe,tp_0265,1010950804,64,64,0.955,1.32,,,,2026-12-10 20:20:07
+resshift,textprobe,tp_0266,625521454,64,64,0.936,1.32,,,,2026-12-10 20:20:08
+resshift,textprobe,tp_0267,1380942776,64,64,0.966,1.32,,,,2026-12-10 20:20:09
+resshift,textprobe,tp_0268,1123065385,64,64,0.948,1.32,,,,2026-12-10 20:20:10
+resshift,textprobe,tp_0269,905424575,64,64,0.773,1.32,,,,2026-12-10 20:20:11
+resshift,textprobe,tp_0270,1429219162,64,64,0.961,1.32,,,,2026-12-10 20:20:12
+resshift,textprobe,tp_0271,574035916,64,64,0.962,1.32,,,,2026-12-10 20:20:13
+resshift,textprobe,tp_0272,993937014,64,64,0.939,1.32,,,,2026-12-10 20:20:14
+resshift,textprobe,tp_0273,1278834400,64,64,0.971,1.32,,,,2026-12-10 20:20:15
+resshift,textprobe,tp_0274,1381884739,64,64,0.956,1.32,,,,2026-12-10 20:20:15
+resshift,textprobe,tp_0275,626709461,64,64,0.923,1.32,,,,2026-12-10 20:20:16
+resshift,textprobe,tp_0276,1012105839,64,64,0.969,1.32,,,,2026-12-10 20:20:17
+resshift,textprobe,tp_0277,1263842041,64,64,0.969,1.32,,,,2026-12-10 20:20:18
+resshift,textprobe,tp_0278,1542172520,64,64,0.939,1.32,,,,2026-12-10 20:20:19
+resshift,textprobe,tp_0279,753704958,64,64,0.97,1.32,,,,2026-12-10 20:20:20
+resshift,textprobe,tp_0280,1386757013,64,64,0.833,1.32,,,,2026-12-10 20:20:21
+resshift,textprobe,tp_0281,632228611,64,64,0.885,1.32,,,,2026-12-10 20:20:22
+resshift,textprobe,tp_0282,1017535161,64,64,0.971,1.32,,,,2026-12-10 20:20:23
+resshift,textprobe,tp_0283,1268869679,64,64,0.964,1.32,,,,2026-12-10 20:20:24
+resshift,textprobe,tp_0284,1439039372,64,64,0.932,1.32,,,,2026-12-10 20:20:25
+resshift,textprobe,tp_0285,583192346,64,64,0.968,1.32,,,,2026-12-10 20:20:26
+resshift,textprobe,tp_0286,1003200160,64,64,0.956,1.32,,,,2026-12-10 20:20:27
+resshift,textprobe,tp_0287,1288482358,64,64,0.937,1.32,,,,2026-12-10 20:20:28
+resshift,textprobe,tp_0288,1551086503,64,64,0.976,1.32,,,,2026-12-10 20:20:29
+resshift,textprobe,tp_0289,729056049,64,64,0.963,1.32,,,,2026-12-10 20:20:30
+resshift,textprobe,tp_0290,1270024916,64,64,0.933,1.32,,,,2026-12-10 20:20:31
+resshift,textprobe,tp_0291,1018444354,64,64,0.926,1.32,,,,2026-12-10 20:20:32
+resshift,textprobe,tp_0292,633170936,64,64,0.83,1.32,,,,2026-12-10 20:20:32
+resshift,textprobe,tp_0293,1387944814,64,64,0.944,1.32,,,,2026-12-10 20:20:33
+resshift,textprobe,tp_0294,1289670349,64,64,0.962,1.32,,,,2026-12-10 20:20:34
+resshift,textprobe,tp_0295,1004142171,64,64,0.969,1.32,,,,2026-12-10 20:20:35
+resshift,textprobe,tp_0296,584101857,64,64,0.917,1.32,,,,2026-12-10 20:20:36
+resshift,textprobe,tp_0297,1440194423,64,64,0.961,1.32,,,,2026-12-10 20:20:37
+resshift,textprobe,tp_0298,1164477158,64,64,0.956,1.32,,,,2026-12-10 20:20:38
+resshift,textprobe,tp_0299,846180976,64,64,0.944,1.32,,,,2026-12-10 20:20:39
+resshift,textprobe,tp_0300,464772010,64,64,0.977,1.32,,,,2026-12-10 20:20:40
+resshift,textprobe,tp_0301,1823796028,64,64,0.952,1.32,,,,2026-12-10 20:20:41
+resshift,textprobe,tp_0302,1975368326,64,64,0.933,1.32,,,,2026-12-10 20:20:42
+resshift,textprobe,tp_0303,45779472,64,64,0.802,1.32,,,,2026-12-10 20:20:43
+resshift,textprobe,tp_0304,484319155,64,64,0.942,1.32,,,,2026-12-10 20:20:44
+resshift,textprobe,tp_0305,1809395493,64,64,0.927,1.32,,,,2026-12-10 20:20:45
+resshift,textprobe,tp_0306,1926266527,64,64,0.962,1.32,,,,2026-12-10 20:20:46
+resshift,textprobe,tp_0307,97996297,64,64,0.955,1.32,,,,2026-12-10 20:20:47
+resshift,textprobe,tp_0308,359158680,64,64,0.935,1.32,,,,2026-12-10 20:20:48
+resshift,textprobe,tp_0309,1651467022,64,64,0.963,1.32,,,,2026-12-10 20:20:49
+resshift,textprobe,tp_0310,44624619,64,64,0.961,1.32,,,,2026-12-10 20:20:50
+resshift,textprobe,tp_0311,1974459005,64,64,0.931,1.32,,,,2026-12-10 20:20:51
+resshift,textprobe,tp_0312,1822854087,64,64,0.963,1.32,,,,2026-12-10 20:20:52
+resshift,textprobe,tp_0313,463584081,64,64,0.951,1.32,,,,2026-12-10 20:20:52
+resshift,textprobe,tp_0314,96808690,64,64,0.877,1.32,,,,2026-12-10 20:20:53
+resshift,textprobe,tp_0315,1925324388,64,64,0.866,1.32,,,,2026-12-10 20:20:54
+resshift,textprobe,tp_0316,1808486366,64,64,0.96,1.32,,,,2026-12-10 20:20:55
+resshift,textprobe,tp_0317,483163976,64,64,0.928,1.32,,,,2026-12-10 20:20:56
+resshift,textprobe,tp_0318,208888537,64,64,0.968,1.32,,,,2026-12-10 20:20:57
+resshift,textprobe,tp_0319,2071220815,64,64,0.962,1.32,,,,2026-12-10 20:20:58
+resshift,textprobe,tp_0320,696629544,64,64,0.944,1.32,,,,2026-12-10 20:20:59
+resshift,textprobe,tp_0321,1585613246,64,64,0.973,1.32,,,,2026-12-10 20:21:00
+resshift,textprobe,tp_0322,1200347140,64,64,0.95,1.32,,,,2026-12-10 20:21:01
+resshift,textprobe,tp_0323,814540946,64,64,0.939,1.32,,,,2026-12-10 20:21:02
+resshift,textprobe,tp_0324,786988337,64,64,0.957,1.32,,,,2026-12-10 20:21:03
+resshift,textprobe,tp_0325,1508855207,64,64,0.96,1.32,,,,2026-12-10 20:21:04
+resshift,textprobe,tp_0326,1088822301,64,64,0.758,1.32,,,,2026-12-10 20:21:05
+resshift,textprobe,tp_0327,937503883,64,64,0.964,1.32,,,,2026-12-10 20:21:06
+resshift,textprobe,tp_0328,660484378,64,64,0.958,1.32,,,,2026-12-10 20:21:07
+resshift,textprobe,tp_0329,1348010380,64,64,0.932,1.32,,,,2026-12-10 20:21:08
+resshift,textprobe,tp_0330,815695977,64,64,0.97,1.32,,,,2026-12-10 20:21:08
+resshift,textprobe,tp_0331,1201256703,64,64,0.96,1.32,,,,2026-12-10 20:21:09
+resshift,textprobe,tp_0332,1586555205,64,64,0.935,1.32,,,,2026-12-10 20:21:10
+resshift,textprobe,tp_0333,697817555,64,64,0.973,1.32,,,,2026-12-10 20:21:11
+resshift,textprobe,tp_0334,938691696,64,64,0.966,1.32,,,,2026-12-10 20:21:12
+resshift,textprobe,tp_0335,1089764582,64,64,0.941,1.32,,,,2026-12-10 20:21:13
+resshift,textprobe,tp_0336,1509764444,64,64,0.967,1.32,,,,2026-12-10 20:21:14
+resshift,textprobe,tp_0337,788143562,64,64,0.871,1.32,,,,2026-12-10 20:21:15
+resshift,textprobe,tp_0338,1044709467,64,64,0.842,1.32,,,,2026-12-10 20:21:16
+resshift,textprobe,tp_0339,1229074637,64,64,0.955,1.32,,,,2026-12-10 20:21:17
+resshift,textprobe,tp_0340,2145328814,64,64,0.944,1.32,,,,2026-12-10 20:21:18
+resshift,textprobe,tp_0341,148385336,64,64,0.934,1.32,,,,2026-12-10 20:21:19
+resshift,textprobe,tp_0342,298942338,64,64,0.968,1.32,,,,2026-12-10 20:21:20
+resshift,textprobe,tp_0343,1725320980,64,64,0.963,1.32,,,,2026-12-10 20:21:21
+resshift,textprobe,tp_0344,2024987319,64,64,0.939,1.32,,,,2026-12-10 20:21:22
+resshift,textprobe,tp_0345,263580193,64,64,0.961,1.32,,,,2026-12-10 20:21:23
+resshift,textprobe,tp_0346,381467547,64,64,0.95,1.32,,,,2026-12-10 20:21:24
+resshift,textprobe,tp_0347,1639680781,64,64,0.941,1.32,,,,2026-12-10 20:21:25
+resshift,textprobe,tp_0348,1896126108,64,64,0.97,1.32,,,,2026-12-10 20:21:26
+resshift,textprobe,tp_0349,100902410,64,64,0.779,1.32,,,,2026-12-10 20:21:26
+resshift,textprobe,tp_0350,1724133359,64,64,0.935,1.32,,,,2026-12-10 20:21:27
+resshift,textprobe,tp_0351,298000249,64,64,0.967,1.32,,,,2026-12-10 20:21:28
+resshift,textprobe,tp_0352,147476163,64,64,0.955,1.32,,,,2026-12-10 20:21:29
+resshift,textprobe,tp_0353,2144173653,64,64,0.941,1.32,,,,2026-12-10 20:21:30
+resshift,textprobe,tp_0354,1638525942,64,64,0.958,1.32,,,,2026-12-10 20:21:31
+resshift,textprobe,tp_0355,380558176,64,64,0.949,1.32,,,,2026-12-10 20:21:32
+resshift,textprobe,tp_0356,262638298,64,64,0.937,1.32,,,,2026-12-10 20:21:33
+resshift,textprobe,tp_0357,2023799372,64,64,0.965,1.32,,,,2026-12-10 20:21:34
+resshift,textprobe,tp_0358,1746905053,64,64,0.951,1.32,,,,2026-12-10 20:21:35
+resshift,textprobe,tp_0359,521705291,64,64,0.941,1.32,,,,2026-12-10 20:21:36
+resshift,textprobe,tp_0360,1307147308,64,64,0.872,1.32,,,,2026-12-10 20:21:37
+resshift,textprobe,tp_0361,988695738,64,64,0.884,1.32,,,,2026-12-10 20:21:38
+resshift,textprobe,tp_0362,602348800,64,64,0.935,1.32,,,,2026-12-10 20:21:39
+resshift,textprobe,tp_0363,1423977878,64,64,0.97,1.32,,,,2026-12-10 20:21:40
+resshift,textprobe,tp_0364,1250211893,64,64,0.96,1.32,,,,2026-12-10 20:21:41
+resshift,textprobe,tp_0365,1032030371,64,64,0.941,1.32,,,,2026-12-10 20:21:42
+resshift,textprobe,tp_0366,613079321,64,64,0.961,1.32,,,,2026-12-10 20:21:43
+resshift,textprobe,tp_0367,1401809295,64,64,0.949,1.32,,,,2026-12-10 20:21:44
+resshift,textprobe,tp_0368,1127412766,64,64,0.946,1.32,,,,2026-12-10 20:21:44
+resshift,textprobe,tp_0369,875938952,64,64,0.97,1.32,,,,2026-12-10 20:21:45
+resshift,textprobe,tp_0370,1425165677,64,64,0.959,1.32,,,,2026-12-10 20:21:46
+resshift,textprobe,tp_0371,603291131,64,64,0.933,1.32,,,,2026-12-10 20:21:47
+resshift,textprobe,tp_0372,989604929,64,64,0.795,1.32,,,,2026-12-10 20:21:48
+resshift,textprobe,tp_0373,1308302551,64,64,0.964,1.32,,,,2026-12-10 20:21:49
+resshift,textprobe,tp_0374,1402964340,64,64,0.939,1.32,,,,2026-12-10 20:21:50
+resshift,textprobe,tp_0375,613988834,64,64,0.966,1.32,,,,2026-12-10 20:21:51
+resshift,textprobe,tp_0376,1032972376,64,64,0.957,1.32,,,,2026-12-10 20:21:52
+resshift,textprobe,tp_0377,1251399886,64,64,0.931,1.32,,,,2026-12-10 20:21:53
+resshift,textprobe,tp_0378,1512686943,64,64,0.969,1.32,,,,2026-12-10 20:21:54
+resshift,textprobe,tp_0379,758052297,64,64,0.964,1.32,,,,2026-12-10 20:21:55
+resshift,textprobe,tp_0380,1399476642,64,64,0.943,1.32,,,,2026-12-10 20:21:56
+resshift,textprobe,tp_0381,611148084,64,64,0.962,1.32,,,,2026-12-10 20:21:57
+resshift,textprobe,tp_0382,1029976206,64,64,0.957,1.32,,,,2026-12-10 20:21:58
+resshift,textprobe,tp_0383,1248002072,64,64,0.811,1.32,,,,2026-12-10 20:21:59
+resshift,textprobe,tp_0384,1409783227,64,64,0.923,1.32,,,,2026-12-10 20:22:00
+resshift,textprobe,tp_0385,587244845,64,64,0.958,1.32,,,,2026-12-10 20:22:01
+resshift,textprobe,tp_0386,973730967,64,64,0.929,1.32,,,,2026-12-10 20:22:01
+resshift,textprobe,tp_0387,1292813313,64,64,0.98,1.32,,,,2026-12-10 20:22:02
+resshift,textprobe,tp_0388,1571936656,64,64,0.944,1.32,,,,2026-12-10 20:22:03
+resshift,textprobe,tp_0389,716630278,64,64,0.934,1.32,,,,2026-12-10 20:22:04
+resshift,textprobe,tp_0390,1248944355,64,64,0.979,1.32,,,,2026-12-10 20:22:05
+resshift,textprobe,tp_0391,1031164021,64,64,0.963,1.32,,,,2026-12-10 20:22:06
+resshift,textprobe,tp_0392,612303311,64,64,0.936,1.32,,,,2026-12-10 20:22:07
+resshift,textprobe,tp_0393,1400385881,64,64,0.96,1.32,,,,2026-12-10 20:22:08
+resshift,textprobe,tp_0394,1293722874,64,64,0.94,1.32,,,,2026-12-10 20:22:09
+resshift,textprobe,tp_0395,974885996,64,64,0.745,1.32,,,,2026-12-10 20:22:10
+resshift,textprobe,tp_0396,588432854,64,64,0.962,1.32,,,,2026-12-10 20:22:11
+resshift,textprobe,tp_0397,1410725184,64,64,0.956,1.32,,,,2026-12-10 20:22:12
+resshift,textprobe,tp_0398,1152051409,64,64,0.933,1.32,,,,2026-12-10 20:22:13
+resshift,textprobe,tp_0399,867031111,64,64,0.972,1.32,,,,2026-12-10 20:22:14
+resshift,textprobe,tp_0400,519884079,64,64,0.947,1.32,,,,2026-12-10 20:22:15
+resshift,textprobe,tp_0401,1778122169,64,64,0.926,1.32,,,,2026-12-10 20:22:16
+resshift,textprobe,tp_0402,1894951939,64,64,0.96,1.32,,,,2026-12-10 20:22:17
+resshift,textprobe,tp_0403,133536917,64,64,0.965,1.32,,,,2026-12-10 20:22:18
+resshift,textprobe,tp_0404,428935478,64,64,0.936,1.32,,,,2026-12-10 20:22:19
+resshift,textprobe,tp_0405,1855338912,64,64,0.97,1.32,,,,2026-12-10 20:22:20
+resshift,textprobe,tp_0406,2006935578,64,64,0.842,1.32,,,,2026-12-10 20:22:20
+resshift,textprobe,tp_0407,9984140,64,64,0.9,1.32,,,,2026-12-10 20:22:21
+resshift,textprobe,tp_0408,271009053,64,64,0.963,1.32,,,,2026-12-10 20:22:22
+resshift,textprobe,tp_0409,1730180491,64,64,0.959,1.32,,,,2026-12-10 20:22:23
+resshift,textprobe,tp_0410,132643950,64,64,0.944,1.32,,,,2026-12-10 20:22:24
+resshift,textprobe,tp_0411,1893780728,64,64,0.969,1.32,,,,2026-12-10 20:22:25
+resshift,textprobe,tp_0412,1776917826,64,64,0.955,1.32,,,,2026-12-10 20:22:26
+resshift,textprobe,tp_0413,518958548,64,64,0.931,1.32,,,,2026-12-10 20:22:27
+resshift,textprobe,tp_0414,9058423,64,64,0.975,1.32,,,,2026-12-10 20:22:28
+resshift,textprobe,tp_0415,2005731553,64,64,0.957,1.32,,,,2026-12-10 20:22:29
+resshift,textprobe,tp_0416,1854167387,64,64,0.939,1.32,,,,2026-12-10 20:22:30
+resshift,textprobe,tp_0417,428042701,64,64,0.914,1.32,,,,2026-12-10 20:22:31
+resshift,textprobe,tp_0418,154956892,64,64,0.843,1.32,,,,2026-12-10 20:22:32
+resshift,textprobe,tp_0419,2117813450,64,64,0.932,1.32,,,,2026-12-10 20:22:33
+resshift,textprobe,tp_0420,751480749,64,64,0.972,1.32,,,,2026-12-10 20:22:34
+resshift,textprobe,tp_0421,1540202299,64,64,0.958,1.32,,,,2026-12-10 20:22:35
+resshift,textprobe,tp_0422,1120194177,64,64,0.939,1.32,,,,2026-12-10 20:22:36
+resshift,textprobe,tp_0423,902037015,64,64,0.956,1.32,,,,2026-12-10 20:22:37
+resshift,textprobe,tp_0424,732392372,64,64,0.957,1.32,,,,2026-12-10 20:22:38
+resshift,textprobe,tp_0425,1554012962,64,64,0.945,1.32,,,,2026-12-10 20:22:38
+resshift,textprobe,tp_0426,1168706200,64,64,0.976,1.32,,,,2026-12-10 20:22:39
+resshift,textprobe,tp_0427,850278926,64,64,0.953,1.32,,,,2026-12-10 20:22:40
+resshift,textprobe,tp_0428,571549599,64,64,0.927,1.32,,,,2026-12-10 20:22:41
+resshift,textprobe,tp_0429,1427511049,64,64,0.818,1.32,,,,2026-12-10 20:22:42
+resshift,textprobe,tp_0430,902930156,64,64,0.947,1.32,,,,2026-12-10 20:22:43
+resshift,textprobe,tp_0431,1121365626,64,64,0.94,1.32,,,,2026-12-10 20:22:44
+resshift,textprobe,tp_0432,1541406656,64,64,0.966,1.32,,,,2026-12-10 20:22:45
+resshift,textprobe,tp_0433,752406358,64,64,0.949,1.32,,,,2026-12-10 20:22:46
+resshift,textprobe,tp_0434,851204853,64,64,0.939,1.32,,,,2026-12-10 20:22:47
+resshift,textprobe,tp_0435,1169910371,64,64,0.963,1.32,,,,2026-12-10 20:22:48
+resshift,textprobe,tp_0436,1555184601,64,64,0.955,1.32,,,,2026-12-10 20:22:49
+resshift,textprobe,tp_0437,733285199,64,64,0.947,1.32,,,,2026-12-10 20:22:50
+resshift,textprobe,tp_0438,990516958,64,64,0.964,1.32,,,,2026-12-10 20:22:51
+resshift,textprobe,tp_0439,1275930184,64,64,0.953,1.32,,,,2026-12-10 20:22:52
+resshift,textprobe,tp_0440,2056259627,64,64,0.853,1.32,,,,2026-12-10 20:22:53
+resshift,textprobe,tp_0441,228014269,64,64,0.892,1.32,,,,2026-12-10 20:22:54
+resshift,textprobe,tp_0442,345925895,64,64,0.96,1.32,,,,2026-12-10 20:22:55
+resshift,textprobe,tp_0443,1670994321,64,64,0.947,1.32,,,,2026-12-10 20:22:56
+resshift,textprobe,tp_0444,2113784882,64,64,0.975,1.32,,,,2026-12-10 20:22:56
+resshift,textprobe,tp_0445,184220836,64,64,0.952,1.32,,,,2026-12-10 20:22:57
+resshift,textprobe,tp_0446,334736670,64,64,0.925,1.32,,,,2026-12-10 20:22:58
+resshift,textprobe,tp_0447,1693752712,64,64,0.967,1.32,,,,2026-12-10 20:22:59
+resshift,textprobe,tp_0448,1951105049,64,64,0.953,1.32,,,,2026-12-10 20:23:00
+resshift,textprobe,tp_0449,55357583,64,64,0.941,1.32,,,,2026-12-10 20:23:01
+resshift,textprobe,tp_0450,1670068586,64,64,0.966,1.32,,,,2026-12-10 20:23:02
+resshift,textprobe,tp_0451,344721916,64,64,0.951,1.32,,,,2026-12-10 20:23:03
+resshift,textprobe,tp_0452,226842694,64,64,0.732,1.32,,,,2026-12-10 20:23:04
+resshift,textprobe,tp_0453,2055366864,64,64,0.976,1.32,,,,2026-12-10 20:23:05
+resshift,textprobe,tp_0454,1692859763,64,64,0.955,1.32,,,,2026-12-10 20:23:06
+resshift,textprobe,tp_0455,333565413,64,64,0.932,1.32,,,,2026-12-10 20:23:07
+resshift,textprobe,tp_0456,183016543,64,64,0.966,1.32,,,,2026-12-10 20:23:08
+resshift,textprobe,tp_0457,2112859337,64,64,0.959,1.32,,,,2026-12-10 20:23:09
+resshift,textprobe,tp_0458,1834004824,64,64,0.937,1.32,,,,2026-12-10 20:23:10
+resshift,textprobe,tp_0459,441942478,64,64,0.967,1.32,,,,2026-12-10 20:23:11
+resshift,textprobe,tp_0460,1218865833,64,64,0.951,1.32,,,,2026-12-10 20:23:12
+resshift,textprobe,tp_0461,1067539007,64,64,0.935,1.32,,,,2026-12-10 20:23:13
+resshift,textprobe,tp_0462,648547205,64,64,0.971,1.32,,,,2026-12-10 20:23:14
+resshift,textprobe,tp_0463,1370438419,64,64,0.854,1.32,,,,2026-12-10 20:23:14
+resshift,textprobe,tp_0464,1338748592,64,64,0.865,1.32,,,,2026-12-10 20:23:15
+resshift,textprobe,tp_0465,952933926,64,64,0.964,1.32,,,,2026-12-10 20:23:16
+resshift,textprobe,tp_0466,566611868,64,64,0.964,1.32,,,,2026-12-10 20:23:17
+resshift,textprobe,tp_0467,1455619850,64,64,0.944,1.32,,,,2026-12-10 20:23:18
+resshift,textprobe,tp_0468,1182655131,64,64,0.963,1.32,,,,2026-12-10 20:23:19
+resshift,textprobe,tp_0469,830132749,64,64,0.955,1.32,,,,2026-12-10 20:23:20
+resshift,textprobe,tp_0470,1371364328,64,64,0.927,1.32,,,,2026-12-10 20:23:21
+resshift,textprobe,tp_0471,649751422,64,64,0.96,1.32,,,,2026-12-10 20:23:22
+resshift,textprobe,tp_0472,1068710596,64,64,0.97,1.32,,,,2026-12-10 20:23:23
+resshift,textprobe,tp_0473,1219758674,64,64,0.932,1.32,,,,2026-12-10 20:23:24
+resshift,textprobe,tp_0474,1456513009,64,64,0.962,1.32,,,,2026-12-10 20:23:25
+resshift,textprobe,tp_0475,567783271,64,64,0.8,1.32,,,,2026-12-10 20:23:26
+resshift,textprobe,tp_0476,954138333,64,64,0.938,1.32,,,,2026-12-10 20:23:27
+resshift,textprobe,tp_0477,1339674187,64,64,0.97,1.32,,,,2026-12-10 20:23:28
+resshift,textprobe,tp_0478,1600574426,64,64,0.962,1.32,,,,2026-12-10 20:23:29
+resshift,textprobe,tp_0479,677503820,64,64,0.948,1.32,,,,2026-12-10 20:23:30
+resshift,textprobe,tp_0480,1445283623,64,64,0.953,1.32,,,,2026-12-10 20:23:31
+resshift,textprobe,tp_0481,555906993,64,64,0.96,1.32,,,,2026-12-10 20:23:32
+resshift,textprobe,tp_0482,942351883,64,64,0.944,1.32,,,,2026-12-10 20:23:33
+resshift,textprobe,tp_0483,1328289437,64,64,0.95,1.32,,,,2026-12-10 20:23:33
+resshift,textprobe,tp_0484,1363706686,64,64,0.96,1.32,,,,2026-12-10 20:23:34
+resshift,textprobe,tp_0485,642757544,64,64,0.945,1.32,,,,2026-12-10 20:23:35
+resshift,textprobe,tp_0486,1061610002,64,64,0.83,1.32,,,,2026-12-10 20:23:36
+resshift,textprobe,tp_0487,1212273284,64,64,0.91,1.32,,,,2026-12-10 20:23:37
+resshift,textprobe,tp_0488,1493094165,64,64,0.941,1.32,,,,2026-12-10 20:23:38
+resshift,textprobe,tp_0489,804913027,64,64,0.976,1.32,,,,2026-12-10 20:23:39
+resshift,textprobe,tp_0490,1329493606,64,64,0.958,1.32,,,,2026-12-10 20:23:40
+resshift,textprobe,tp_0491,943277808,64,64,0.928,1.32,,,,2026-12-10 20:23:41
+resshift,textprobe,tp_0492,556799818,64,64,0.967,1.32,,,,2026-12-10 20:23:42
+resshift,textprobe,tp_0493,1446455260,64,64,0.952,1.32,,,,2026-12-10 20:23:43
+resshift,textprobe,tp_0494,1213444735,64,64,0.935,1.32,,,,2026-12-10 20:23:44
+resshift,textprobe,tp_0495,1062503145,64,64,0.964,1.32,,,,2026-12-10 20:23:45
+resshift,textprobe,tp_0496,643683155,64,64,0.962,1.32,,,,2026-12-10 20:23:46
+resshift,textprobe,tp_0497,1364911045,64,64,0.886,1.32,,,,2026-12-10 20:23:47
+resshift,textprobe,tp_0498,1105591892,64,64,0.705,1.32,,,,2026-12-10 20:23:47
+resshift,textprobe,tp_0499,920833730,64,64,0.765,1.32,,,,2026-12-10 20:23:48
+resshift,textprobe,tp_0500,524199704,64,64,0.765,1.32,,,,2026-12-10 20:23:49
+resshift,textprobe,tp_0501,1748604814,64,64,0.774,1.32,,,,2026-12-10 20:23:50
+resshift,textprobe,tp_0502,1899021876,64,64,0.754,1.32,,,,2026-12-10 20:23:51
+resshift,textprobe,tp_0503,104330914,64,64,0.758,1.32,,,,2026-12-10 20:23:51
+resshift,textprobe,tp_0504,408118017,64,64,0.769,1.32,,,,2026-12-10 20:23:52
+resshift,textprobe,tp_0505,1867797399,64,64,0.749,1.32,,,,2026-12-10 20:23:53
+resshift,textprobe,tp_0506,1985806893,64,64,0.746,1.32,,,,2026-12-10 20:23:54
+resshift,textprobe,tp_0507,22688443,64,64,0.773,1.32,,,,2026-12-10 20:23:54
+resshift,textprobe,tp_0508,300232490,64,64,0.752,1.32,,,,2026-12-10 20:23:55
+resshift,textprobe,tp_0509,1726095292,64,64,0.571,1.32,,,,2026-12-10 20:23:56
+resshift,textprobe,tp_0510,103126617,64,64,0.721,1.32,,,,2026-12-10 20:23:56
+resshift,textprobe,tp_0511,1898096335,64,64,0.76,1.32,,,,2026-12-10 20:23:57
+resshift,textprobe,tp_0512,1747711861,64,64,0.768,1.32,,,,2026-12-10 20:23:58
+resshift,textprobe,tp_0513,523028451,64,64,0.785,1.32,,,,2026-12-10 20:23:59
+resshift,textprobe,tp_0514,21516864,64,64,0.768,1.32,,,,2026-12-10 20:24:00
+resshift,textprobe,tp_0515,1984914134,64,64,0.772,1.32,,,,2026-12-10 20:24:00
+resshift,textprobe,tp_0516,1866871660,64,64,0.785,1.32,,,,2026-12-10 20:24:01
+resshift,textprobe,tp_0517,406914042,64,64,0.829,1.32,,,,2026-12-10 20:24:02
+resshift,textprobe,tp_0518,150871659,64,64,0.878,1.32,,,,2026-12-10 20:24:03
+resshift,textprobe,tp_0519,2147036925,64,64,0.9,1.32,,,,2026-12-10 20:24:04
+resshift,textprobe,tp_0520,755549594,64,64,0.813,1.32,,,,2026-12-10 20:24:05
+resshift,textprobe,tp_0521,1510995212,64,64,0.743,1.32,,,,2026-12-10 20:24:05
+resshift,textprobe,tp_0522,1124508854,64,64,0.873,1.32,,,,2026-12-10 20:24:06
+resshift,textprobe,tp_0523,872518688,64,64,0.868,1.32,,,,2026-12-10 20:24:07
+resshift,textprobe,tp_0524,711262595,64,64,0.877,1.32,,,,2026-12-10 20:24:08
+resshift,textprobe,tp_0525,1566716181,64,64,0.893,1.32,,,,2026-12-10 20:24:09
+resshift,textprobe,tp_0526,1147887791,64,64,0.862,1.32,,,,2026-12-10 20:24:10
+resshift,textprobe,tp_0527,862736441,64,64,0.892,1.32,,,,2026-12-10 20:24:11
+resshift,textprobe,tp_0528,601050536,64,64,0.901,1.32,,,,2026-12-10 20:24:12
+resshift,textprobe,tp_0529,1423211838,64,64,0.863,1.32,,,,2026-12-10 20:24:12
+resshift,textprobe,tp_0530,873723099,64,64,0.883,1.32,,,,2026-12-10 20:24:13
+resshift,textprobe,tp_0531,1125434445,64,64,0.891,1.32,,,,2026-12-10 20:24:14
+resshift,textprobe,tp_0532,1511888375,64,64,0.712,1.32,,,,2026-12-10 20:24:15
+resshift,textprobe,tp_0533,756720993,64,64,0.851,1.32,,,,2026-12-10 20:24:16
+resshift,textprobe,tp_0534,863908034,64,64,0.893,1.32,,,,2026-12-10 20:24:17
+resshift,textprobe,tp_0535,1148780628,64,64,0.859,1.32,,,,2026-12-10 20:24:18
+resshift,textprobe,tp_0536,1567642094,64,64,0.886,1.32,,,,2026-12-10 20:24:18
+resshift,textprobe,tp_0537,712466808,64,64,0.897,1.32,,,,2026-12-10 20:24:19
+resshift,textprobe,tp_0538,986217705,64,64,0.859,1.32,,,,2026-12-10 20:24:20
+resshift,textprobe,tp_0539,1305431167,64,64,0.883,1.32,,,,2026-12-10 20:24:21
+resshift,textprobe,tp_0540,2068996636,64,64,0.888,1.32,,,,2026-12-10 20:24:22
+resshift,textprobe,tp_0541,206918282,64,64,0.864,1.32,,,,2026-12-10 20:24:23
+resshift,textprobe,tp_0542,358351664,64,64,0.892,1.32,,,,2026-12-10 20:24:24
+resshift,textprobe,tp_0543,1650144166,64,64,0.847,1.32,,,,2026-12-10 20:24:25
+resshift,textprobe,tp_0544,2084546053,64,64,0.733,1.32,,,,2026-12-10 20:24:25
+resshift,textprobe,tp_0545,188257939,64,64,0.881,1.32,,,,2026-12-10 20:24:26
+resshift,textprobe,tp_0546,305252137,64,64,0.89,1.32,,,,2026-12-10 20:24:27
+resshift,textprobe,tp_0547,1698101183,64,64,0.866,1.32,,,,2026-12-10 20:24:28
+resshift,textprobe,tp_0548,1971972654,64,64,0.878,1.32,,,,2026-12-10 20:24:29
+resshift,textprobe,tp_0549,42916536,64,64,0.895,1.32,,,,2026-12-10 20:24:30
+resshift,textprobe,tp_0550,1648972637,64,64,0.866,1.32,,,,2026-12-10 20:24:31
+resshift,textprobe,tp_0551,357458891,64,64,0.876,1.32,,,,2026-12-10 20:24:32
+resshift,textprobe,tp_0552,205992561,64,64,0.898,1.32,,,,2026-12-10 20:24:33
+resshift,textprobe,tp_0553,2067792615,64,64,0.854,1.32,,,,2026-12-10 20:24:33
+resshift,textprobe,tp_0554,1696896836,64,64,0.876,1.32,,,,2026-12-10 20:24:34
+resshift,textprobe,tp_0555,304326610,64,64,0.756,1.32,,,,2026-12-10 20:24:35
+resshift,textprobe,tp_0556,187364968,64,64,0.831,1.32,,,,2026-12-10 20:24:36
+resshift,textprobe,tp_0557,2083374846,64,64,0.884,1.32,,,,2026-12-10 20:24:37
+resshift,textprobe,tp_0558,1821563759,64,64,0.893,1.32,,,,2026-12-10 20:24:38
+resshift,textprobe,tp_0559,462810105,64,64,0.87,1.32,,,,2026-12-10 20:24:39
+resshift,textprobe,tp_0560,1231290526,64,64,0.889,1.32,,,,2026-12-10 20:24:39
+resshift,textprobe,tp_0561,1046687752,64,64,0.894,1.32,,,,2026-12-10 20:24:40
+resshift,textprobe,tp_0562,661283250,64,64,0.863,1.32,,,,2026-12-10 20:24:41
+resshift,textprobe,tp_0563,1349341476,64,64,0.887,1.32,,,,2026-12-10 20:24:42
+resshift,textprobe,tp_0564,1309262983,64,64,0.895,1.32,,,,2026-12-10 20:24:43
+resshift,textprobe,tp_0565,957281297,64,64,0.866,1.32,,,,2026-12-10 20:24:44
+resshift,textprobe,tp_0566,537372075,64,64,0.819,1.32,,,,2026-12-10 20:24:45
+resshift,textprobe,tp_0567,1459655997,64,64,0.783,1.32,,,,2026-12-10 20:24:46
+resshift,textprobe,tp_0568,1203734700,64,64,0.859,1.32,,,,2026-12-10 20:24:46
+resshift,textprobe,tp_0569,817412154,64,64,0.883,1.32,,,,2026-12-10 20:24:47
+resshift,textprobe,tp_0570,1350513119,64,64,0.893,1.32,,,,2026-12-10 20:24:48
+resshift,textprobe,tp_0571,662176073,64,64,0.868,1.32,,,,2026-12-10 20:24:49
+resshift,textprobe,tp_0572,1047613683,64,64,0.881,1.32,,,,2026-12-10 20:24:50
+resshift,textprobe,tp_0573,1232494693,64,64,0.892,1.32,,,,2026-12-10 20:24:51
+resshift,textprobe,tp_0574,1460860358,64,64,0.865,1.32,,,,2026-12-10 20:24:52
+resshift,textprobe,tp_0575,538297680,64,64,0.883,1.32,,,,2026-12-10 20:24:53
+resshift,textprobe,tp_0576,958174442,64,64,0.899,1.32,,,,2026-12-10 20:24:54
+resshift,textprobe,tp_0577,1310434428,64,64,0.86,1.32,,,,2026-12-10 20:24:54
+resshift,textprobe,tp_0578,1587853805,64,64,0.682,1.32,,,,2026-12-10 20:24:55
+resshift,textprobe,tp_0579,698583419,64,64,0.888,1.32,,,,2026-12-10 20:24:56
+resshift,textprobe,tp_0580,1474768144,64,64,0.863,1.32,,,,2026-12-10 20:24:57
+resshift,textprobe,tp_0581,551558534,64,64,0.89,1.32,,,,2026-12-10 20:24:58
+resshift,textprobe,tp_0582,971590716,64,64,0.899,1.32,,,,2026-12-10 20:24:59
+resshift,textprobe,tp_0583,1324252330,64,64,0.856,1.32,,,,2026-12-10 20:25:00
+resshift,textprobe,tp_0584,1351280905,64,64,0.879,1.32,,,,2026-12-10 20:25:00
+resshift,textprobe,tp_0585,663607711,64,64,0.89,1.32,,,,2026-12-10 20:25:01
+resshift,textprobe,tp_0586,1048872997,64,64,0.861,1.32,,,,2026-12-10 20:25:02
+resshift,textprobe,tp_0587,1233369267,64,64,0.889,1.32,,,,2026-12-10 20:25:03
+resshift,textprobe,tp_0588,1497146658,64,64,0.895,1.32,,,,2026-12-10 20:25:04
+resshift,textprobe,tp_0589,775656884,64,64,0.776,1.32,,,,2026-12-10 20:25:05
+resshift,textprobe,tp_0590,1325145169,64,64,0.786,1.32,,,,2026-12-10 20:25:06
+resshift,textprobe,tp_0591,972762311,64,64,0.895,1.32,,,,2026-12-10 20:25:06
+resshift,textprobe,tp_0592,552762749,64,64,0.849,1.32,,,,2026-12-10 20:25:07
+resshift,textprobe,tp_0593,1475694059,64,64,0.874,1.32,,,,2026-12-10 20:25:08
+resshift,textprobe,tp_0594,1234294856,64,64,0.895,1.32,,,,2026-12-10 20:25:09
+resshift,textprobe,tp_0595,1050077406,64,64,0.873,1.32,,,,2026-12-10 20:25:10
+resshift,textprobe,tp_0596,664779108,64,64,0.886,1.32,,,,2026-12-10 20:25:11
+resshift,textprobe,tp_0597,1352174066,64,64,0.887,1.32,,,,2026-12-10 20:25:12
+resshift,textprobe,tp_0598,1076335715,64,64,0.863,1.32,,,,2026-12-10 20:25:13
+resshift,textprobe,tp_0599,924886261,64,64,0.877,1.32,,,,2026-12-10 20:25:14
+resshift,urban100,img_001,631745852,128,128,0.866,2.64,,,,2026-12-10 20:06:40
+resshift,urban100,img_002,1018100870,128,128,0.887,2.64,,,,2026-12-10 20:06:40
+resshift,urban100,img_003,1269419024,128,128,0.904,2.64,,,,2026-12-10 20:06:41
+resshift,urban100,img_004,1439521203,128,128,0.689,2.64,,,,2026-12-10 20:06:42
+resshift,urban100,img_005,583690533,128,128,0.816,2.64,,,,2026-12-10 20:06:43
+resshift,urban100,img_006,1002649759,128,128,0.896,2.64,,,,2026-12-10 20:06:44
+resshift,urban100,img_007,1287915529,128,128,0.887,2.64,,,,2026-12-10 20:06:45
+resshift,urban100,img_008,1551570328,128,128,0.894,2.64,,,,2026-12-10 20:06:46
+resshift,urban100,img_009,729556238,128,128,0.864,2.64,,,,2026-12-10 20:06:47
+resshift,urban100,img_010,1270590699,128,128,0.905,2.64,,,,2026-12-10 20:06:48
+resshift,urban100,img_011,1018993789,128,128,0.899,2.64,,,,2026-12-10 20:06:48
+resshift,urban100,img_012,632671687,128,128,0.849,2.64,,,,2026-12-10 20:06:49
+resshift,urban100,img_013,1387461969,128,128,0.899,2.64,,,,2026-12-10 20:06:50
+resshift,urban100,img_014,1289119986,128,128,0.857,2.64,,,,2026-12-10 20:06:51
+resshift,urban100,img_015,1003575396,128,128,0.896,2.64,,,,2026-12-10 20:06:52
+resshift,urban100,img_016,584583646,128,128,0.718,2.64,,,,2026-12-10 20:06:53
+resshift,urban100,img_017,1440692552,128,128,0.815,2.64,,,,2026-12-10 20:06:54
+resshift,urban100,img_018,1163928793,128,128,0.904,2.64,,,,2026-12-10 20:06:55
+resshift,urban100,img_019,845616207,128,128,0.853,2.64,,,,2026-12-10 20:06:56
+resshift,urban100,img_020,1620508456,128,128,0.891,2.64,,,,2026-12-10 20:06:56
+resshift,urban100,img_021,395431870,128,128,0.902,2.64,,,,2026-12-10 20:06:57
+resshift,urban100,img_022,244882948,128,128,0.861,2.64,,,,2026-12-10 20:06:58
+resshift,urban100,img_023,2040508050,128,128,0.887,2.64,,,,2026-12-10 20:06:59
+resshift,urban100,img_024,1744517937,128,128,0.88,2.64,,,,2026-12-10 20:07:00
+resshift,urban100,img_025,284953511,128,128,0.905,2.64,,,,2026-12-10 20:07:01
+resshift,urban100,img_026,167074333,128,128,0.89,2.64,,,,2026-12-10 20:07:02
+resshift,urban100,img_027,2129816203,128,128,0.864,2.64,,,,2026-12-10 20:07:03
+resshift,urban100,img_028,1850570522,128,128,0.682,2.64,,,,2026-12-10 20:07:04
+resshift,urban100,img_029,424298380,128,128,0.886,2.64,,,,2026-12-10 20:07:05
+resshift,urban100,img_030,2039336553,128,128,0.903,2.64,,,,2026-12-10 20:07:05
+resshift,urban100,img_031,243990271,128,128,0.896,2.64,,,,2026-12-10 20:07:06
+resshift,urban100,img_032,394506053,128,128,0.858,2.64,,,,2026-12-10 20:07:07
+resshift,urban100,img_033,1619304403,128,128,0.905,2.64,,,,2026-12-10 20:07:08
+resshift,urban100,img_034,2128611952,128,128,0.867,2.64,,,,2026-12-10 20:07:09
+resshift,urban100,img_035,166148838,128,128,0.892,2.64,,,,2026-12-10 20:07:10
+resshift,urban100,img_036,284060508,128,128,0.895,2.64,,,,2026-12-10 20:07:11
+resshift,urban100,img_037,1743346634,128,128,0.867,2.64,,,,2026-12-10 20:07:12
+resshift,urban100,img_038,2002142811,128,128,0.898,2.64,,,,2026-12-10 20:07:13
+resshift,urban100,img_039,5338829,128,128,0.848,2.64,,,,2026-12-10 20:07:14
+resshift,urban100,img_040,919361710,128,128,0.685,2.64,,,,2026-12-10 20:07:14
+resshift,urban100,img_041,1103849528,128,128,1.086,2.64,,,,2026-12-10 20:09:10
+resshift,urban100,img_042,1489123714,128,128,1.114,2.64,,,,2026-12-10 20:09:11
+resshift,urban100,img_043,801442068,128,128,1.129,2.64,,,,2026-12-10 20:09:12
+resshift,urban100,img_044,832674999,128,128,1.085,2.64,,,,2026-12-10 20:09:13
+resshift,urban100,img_045,1185328161,128,128,1.114,2.64,,,,2026-12-10 20:09:15
+resshift,urban100,img_046,1605369243,128,128,1.088,2.64,,,,2026-12-10 20:09:16
+resshift,urban100,img_047,682151181,128,128,1.125,2.64,,,,2026-12-10 20:09:17
+resshift,urban100,img_048,941084828,128,128,0.961,2.64,,,,2026-12-10 20:09:18
+resshift,urban100,img_049,1326505994,128,128,1.074,2.64,,,,2026-12-10 20:09:19
+resshift,urban100,img_050,802646511,128,128,1.123,2.64,,,,2026-12-10 20:09:20
+resshift,urban100,img_051,1490049401,128,128,1.058,2.64,,,,2026-12-10 20:09:21
+resshift,urban100,img_052,1104742595,128,128,1.08,2.64,,,,2026-12-10 20:09:22
+resshift,urban100,img_053,920533077,128,128,1.124,2.64,,,,2026-12-10 20:09:24
+resshift,urban100,img_054,683322870,128,128,1.053,2.64,,,,2026-12-10 20:09:25
+resshift,urban100,img_055,1606262112,128,128,1.081,2.64,,,,2026-12-10 20:09:26
+resshift,urban100,img_056,1186254042,128,128,1.093,2.64,,,,2026-12-10 20:09:27
+resshift,urban100,img_057,833879116,128,128,1.075,2.64,,,,2026-12-10 20:09:28
+resshift,urban100,img_058,554492381,128,128,1.107,2.64,,,,2026-12-10 20:09:29
+resshift,urban100,img_059,1443615051,128,128,0.986,2.64,,,,2026-12-10 20:09:30
+resshift,urban100,img_060,83507756,128,128,0.986,2.64,,,,2026-12-10 20:09:31
+resshift,urban100,img_061,1945963194,128,128,1.094,2.64,,,,2026-12-10 20:09:32
+resshift,urban100,img_062,1794398976,128,128,1.06,2.64,,,,2026-12-10 20:09:33
+resshift,urban100,img_063,502492054,128,128,1.113,2.64,,,,2026-12-10 20:09:35
+resshift,urban100,img_064,60292661,128,128,1.045,2.64,,,,2026-12-10 20:09:36
+resshift,urban100,img_065,1955647139,128,128,1.121,2.64,,,,2026-12-10 20:09:37
+resshift,urban100,img_066,1838784281,128,128,1.128,2.64,,,,2026-12-10 20:09:38
+resshift,urban100,img_067,446607247,128,128,1.079,2.64,,,,2026-12-10 20:09:39
+resshift,urban100,img_068,169980446,128,128,1.135,2.64,,,,2026-12-10 20:09:40
+resshift,urban100,img_069,2099675784,128,128,1.095,2.64,,,,2026-12-10 20:09:41
+resshift,urban100,img_070,501287789,128,128,1.085,2.64,,,,2026-12-10 20:09:42
+resshift,urban100,img_071,1793473531,128,128,0.976,2.64,,,,2026-12-10 20:09:43
+resshift,urban100,img_072,1945070145,128,128,1.011,2.64,,,,2026-12-10 20:09:44
+resshift,urban100,img_073,82336471,128,128,1.108,2.64,,,,2026-12-10 20:09:46
+resshift,urban100,img_074,445435764,128,128,1.069,2.64,,,,2026-12-10 20:09:47
+resshift,urban100,img_075,1837891554,128,128,1.116,2.64,,,,2026-12-10 20:09:48
+resshift,urban100,img_076,1954721368,128,128,1.112,2.64,,,,2026-12-10 20:09:49
+resshift,urban100,img_077,59088590,128,128,1.081,2.64,,,,2026-12-10 20:09:50
+resshift,urban100,img_078,322601823,128,128,1.136,2.64,,,,2026-12-10 20:09:51
+resshift,urban100,img_079,1681765321,128,128,1.101,2.64,,,,2026-12-10 20:09:52
+resshift,urban100,img_080,444143522,128,128,1.114,2.64,,,,2026-12-10 20:09:54
+resshift,urban100,img_081,1836984116,128,128,1.119,2.64,,,,2026-12-10 20:09:55
+resshift,urban100,img_082,1953986190,128,128,1.072,2.64,,,,2026-12-10 20:09:56
+resshift,urban100,img_083,57689624,128,128,0.965,2.64,,,,2026-12-10 20:09:57
+resshift,urban100,img_084,487904187,128,128,1.132,2.64,,,,2026-12-10 20:09:58
+resshift,urban100,img_085,1779688237,128,128,1.086,2.64,,,,2026-12-10 20:09:59
+resshift,urban100,img_086,1931129495,128,128,1.113,2.64,,,,2026-12-10 20:10:00
+resshift,urban100,img_087,69042689,128,128,1.09,2.64,,,,2026-12-10 20:10:01
+resshift,urban100,img_088,346202000,128,128,1.143,2.64,,,,2026-12-10 20:10:03
+resshift,urban100,img_089,1671802630,128,128,1.118,2.64,,,,2026-12-10 20:10:04
+resshift,urban100,img_090,56764131,128,128,1.089,2.64,,,,2026-12-10 20:10:05
+resshift,urban100,img_091,1952781941,128,128,1.127,2.64,,,,2026-12-10 20:10:06
+resshift,urban100,img_092,1835812815,128,128,1.077,2.64,,,,2026-12-10 20:10:07
+resshift,urban100,img_093,443250521,128,128,1.147,2.64,,,,2026-12-10 20:10:08
+resshift,urban100,img_094,68150010,128,128,1.121,2.64,,,,2026-12-10 20:10:09
+resshift,urban100,img_095,1929957996,128,128,0.848,2.64,,,,2026-12-10 20:10:10
+resshift,urban100,img_096,1778484182,128,128,1.121,2.64,,,,2026-12-10 20:10:11
+resshift,urban100,img_097,486978368,128,128,1.09,2.64,,,,2026-12-10 20:10:13
+resshift,urban100,img_098,230272721,128,128,1.106,2.64,,,,2026-12-10 20:10:14
+resshift,urban100,img_099,2059312711,128,128,1.124,2.64,,,,2026-12-10 20:10:15
+resshift,urban100,img_100,1398994845,128,128,1.088,2.64,,,,2026-12-10 20:10:16
+sd_x4,bsd100,101085,1914032033,120,80,5.21,2.96,,a photo,,2026-12-10 20:13:32
+sd_x4,bsd100,101087,471576205,120,80,4.893,2.96,,a photo,,2026-12-10 20:13:36
+sd_x4,bsd100,102061,2035190232,120,80,4.998,2.96,,a photo,,2026-12-10 20:13:41
+sd_x4,bsd100,103070,804188010,80,120,4.753,2.96,,a photo,,2026-12-10 20:13:46
+sd_x4,bsd100,105025,127447164,80,120,4.917,2.96,,a photo,,2026-12-10 20:13:51
+sd_x4,bsd100,106024,1646931716,80,120,4.833,2.96,,a photo,,2026-12-10 20:13:56
+sd_x4,bsd100,108005,1204029987,80,120,5.071,2.96,,a photo,,2026-12-10 20:14:01
+sd_x4,bsd100,108070,2028955755,80,120,5.254,2.96,,a photo,,2026-12-10 20:14:06
+sd_x4,bsd100,108082,293148040,80,120,5.692,2.96,,a photo,,2026-12-10 20:14:12
+sd_x4,bsd100,109053,1802255414,80,120,5.862,2.96,,a photo,,2026-12-10 20:14:18
+sd_x4,bsd100,119082,346381149,80,120,5.9,2.96,,a photo,,2026-12-10 20:14:24
+sd_x4,bsd100,12084,302119903,80,120,6.013,2.96,,a photo,,2026-12-10 20:14:30
+sd_x4,bsd100,123074,1380153363,80,120,7.26,2.96,,a photo,,2026-12-10 20:14:37
+sd_x4,bsd100,126007,869617500,80,120,9.49,2.96,,a photo,,2026-12-10 20:14:47
+sd_x4,bsd100,130026,1861184292,80,120,9.537,2.96,,a photo,,2026-12-10 20:14:56
+sd_x4,bsd100,134035,1637850248,80,120,5.939,2.96,,a photo,,2026-12-10 20:15:02
+sd_x4,bsd100,14037,1301752946,80,120,5.044,2.96,,a photo,,2026-12-10 20:15:07
+sd_x4,bsd100,143090,1156408356,80,120,4.855,2.96,,a photo,,2026-12-10 20:15:12
+sd_x4,bsd100,145086,301903756,80,120,5.029,2.96,,a photo,,2026-12-10 20:15:17
+sd_x4,bsd100,147091,1015596005,80,120,4.893,2.96,,a photo,,2026-12-10 20:15:22
+sd_x4,bsd100,148026,427532251,120,80,5.154,2.96,,a photo,,2026-12-10 20:15:27
+sd_x4,bsd100,148089,1932225216,80,120,4.9,2.96,,a photo,,2026-12-10 20:15:32
+sd_x4,bsd100,156065,966874598,80,120,5.159,2.96,,a photo,,2026-12-10 20:15:37
+sd_x4,bsd100,157055,707813696,80,120,4.925,2.96,,a photo,,2026-12-10 20:15:42
+sd_x4,bsd100,159008,1227464331,80,120,5.119,2.96,,a photo,,2026-12-10 20:15:47
+sd_x4,bsd100,160068,635112535,80,120,4.922,2.96,,a photo,,2026-12-10 20:15:52
+sd_x4,bsd100,16077,66200061,80,120,5.178,2.96,,a photo,,2026-12-10 20:15:58
+sd_x4,bsd100,163085,1465709194,80,120,5.232,2.96,,a photo,,2026-12-10 20:16:03
+sd_x4,bsd100,167062,1490673136,80,120,5.365,2.96,,a photo,,2026-12-10 20:16:08
+sd_x4,bsd100,167083,828227816,120,80,5.328,2.96,,a photo,,2026-12-10 20:16:14
+sd_x4,bsd100,170057,589917109,80,120,5.442,2.96,,a photo,,2026-12-10 20:16:19
+sd_x4,bsd100,175032,851953806,120,80,5.399,2.96,,a photo,,2026-12-10 20:16:24
+sd_x4,bsd100,175043,176254687,80,120,5.458,2.96,,a photo,,2026-12-10 20:16:30
+sd_x4,bsd100,182053,203288822,80,120,5.193,2.96,,a photo,,2026-12-10 20:16:35
+sd_x4,bsd100,189080,2008766464,120,80,5.415,2.96,,a photo,,2026-12-10 20:16:41
+sd_x4,bsd100,19021,1334141147,80,120,5.247,2.96,,a photo,,2026-12-10 20:16:46
+sd_x4,bsd100,196073,204024979,80,120,5.405,2.96,,a photo,,2026-12-10 20:16:51
+sd_x4,bsd100,197017,1705125993,80,120,5.298,2.96,,a photo,,2026-12-10 20:16:57
+sd_x4,bsd100,208001,1178451092,120,80,5.455,2.96,,a photo,,2026-12-10 20:17:02
+sd_x4,bsd100,210088,267161447,120,80,5.344,2.96,,a photo,,2026-12-10 20:17:07
+sd_x4,div2k_val,0801,1972348252,128,128,6.599,2.96,,a photo,,2026-12-10 20:21:43
+sd_x4,div2k_val,0802,1820783846,128,128,6.587,2.96,,a photo,,2026-12-10 20:21:49
+sd_x4,div2k_val,0803,461489264,128,128,6.723,2.96,,a photo,,2026-12-10 20:21:56
+sd_x4,div2k_val,0804,98914771,128,128,6.595,2.96,,a photo,,2026-12-10 20:22:03
+sd_x4,div2k_val,0805,1927438661,128,128,6.691,2.96,,a photo,,2026-12-10 20:22:09
+sd_x4,div2k_val,0806,1810575615,128,128,6.795,2.96,,a photo,,2026-12-10 20:22:16
+sd_x4,div2k_val,0807,485228649,128,128,6.605,2.96,,a photo,,2026-12-10 20:22:23
+sd_x4,div2k_val,0808,206773752,128,128,6.702,2.96,,a photo,,2026-12-10 20:22:29
+sd_x4,div2k_val,0809,2069114222,128,128,6.615,2.96,,a photo,,2026-12-10 20:22:36
+sd_x4,div2k_val,0810,462660747,128,128,6.638,2.96,,a photo,,2026-12-10 20:22:43
+sd_x4,div2k_val,0811,1821676573,128,128,6.745,2.96,,a photo,,2026-12-10 20:22:50
+sd_x4,div2k_val,0812,1973274023,128,128,6.598,2.96,,a photo,,2026-12-10 20:22:56
+sd_x4,div2k_val,0813,43709745,128,128,6.775,2.96,,a photo,,2026-12-10 20:23:03
+sd_x4,div2k_val,0814,486432914,128,128,6.589,2.96,,a photo,,2026-12-10 20:23:10
+sd_x4,div2k_val,0815,1811501060,128,128,6.629,2.96,,a photo,,2026-12-10 20:23:16
+sd_x4,div2k_val,0816,1928331710,128,128,6.819,2.96,,a photo,,2026-12-10 20:23:23
+sd_x4,div2k_val,0817,100086056,128,128,6.579,2.96,,a photo,,2026-12-10 20:23:30
+sd_x4,div2k_val,0818,357051577,128,128,6.634,2.96,,a photo,,2026-12-10 20:23:36
+sd_x4,div2k_val,0819,1649351727,128,128,6.724,2.96,,a photo,,2026-12-10 20:23:43
+sd_x4,div2k_val,0820,817821512,128,128,6.035,2.96,,a photo,,2026-12-10 20:23:49
+sd_x4,div2k_val,0821,1203357662,128,128,5.434,2.96,,a photo,,2026-12-10 20:23:55
+sd_x4,div2k_val,0822,1588631140,128,128,5.136,2.96,,a photo,,2026-12-10 20:24:00
+sd_x4,div2k_val,0823,699901682,128,128,5.799,2.96,,a photo,,2026-12-10 20:24:06
+sd_x4,div2k_val,0824,936588113,128,128,6.247,2.96,,a photo,,2026-12-10 20:24:12
+sd_x4,div2k_val,0825,1087636423,128,128,6.014,2.96,,a photo,,2026-12-10 20:24:18
+sd_x4,div2k_val,0826,1507676797,128,128,6.236,2.96,,a photo,,2026-12-10 20:24:24
+sd_x4,div2k_val,0827,786064107,128,128,6.056,2.96,,a photo,,2026-12-10 20:24:30
+sd_x4,div2k_val,0828,1046839162,128,128,6.005,2.96,,a photo,,2026-12-10 20:24:36
+sd_x4,div2k_val,0829,1231179756,128,128,6.222,2.96,,a photo,,2026-12-10 20:24:43
+sd_x4,div2k_val,0830,698729993,128,128,6.054,2.96,,a photo,,2026-12-10 20:24:49
+sd_x4,div2k_val,0831,1587738271,128,128,6.111,2.96,,a photo,,2026-12-10 20:24:55
+sd_x4,div2k_val,0832,1202431781,128,128,6.281,2.96,,a photo,,2026-12-10 20:25:01
+sd_x4,div2k_val,0833,816617395,128,128,6.003,2.96,,a photo,,2026-12-10 20:25:07
+sd_x4,div2k_val,0834,784859664,128,128,6.242,2.96,,a photo,,2026-12-10 20:25:13
+sd_x4,div2k_val,0835,1506751110,128,128,5.6,2.96,,a photo,,2026-12-10 20:25:19
+sd_x4,div2k_val,0836,1086743356,128,128,5.705,2.96,,a photo,,2026-12-10 20:25:25
+sd_x4,div2k_val,0837,935416746,128,128,5.773,2.96,,a photo,,2026-12-10 20:25:31
+sd_x4,div2k_val,0838,662588987,128,128,5.621,2.96,,a photo,,2026-12-10 20:25:36
+sd_x4,div2k_val,0839,1350139565,128,128,6.164,2.96,,a photo,,2026-12-10 20:25:43
+sd_x4,div2k_val,0840,1726238926,128,128,6.667,2.96,,a photo,,2026-12-10 20:25:49
+sd_x4,set14,baboon,1248319917,120,125,6.287,2.96,,a photo,,2026-12-10 20:12:14
+sd_x4,set14,barbara,1048132039,128,128,6.484,2.96,,a photo,,2026-12-10 20:12:20
+sd_x4,set14,bridge,1769475999,128,128,6.062,2.96,,a photo,,2026-12-10 20:12:26
+sd_x4,set14,coastguard,1656903909,72,88,4.476,2.96,,a photo,,2026-12-10 20:12:31
+sd_x4,set14,comic,1535026602,90,62,4.379,2.96,,a photo,,2026-12-10 20:12:35
+sd_x4,set14,face,85228391,69,69,4.044,2.96,,a photo,,2026-12-10 20:12:39
+sd_x4,set14,flowers,2108629760,90,125,5.581,2.96,,a photo,,2026-12-10 20:12:45
+sd_x4,set14,foreman,362930554,72,88,4.154,2.96,,a photo,,2026-12-10 20:12:49
+sd_x4,set14,lenna,362453933,128,128,6.367,2.96,,a photo,,2026-12-10 20:12:55
+sd_x4,set14,man,1772263384,128,128,6.07,2.96,,a photo,,2026-12-10 20:13:01
+sd_x4,set14,monarch,1912306606,128,128,6.208,2.96,,a photo,,2026-12-10 20:13:08
+sd_x4,set14,pepper,1920799585,128,128,6.184,2.96,,a photo,,2026-12-10 20:13:14
+sd_x4,set14,ppt3,1779026484,128,128,6.332,2.96,,a photo,,2026-12-10 20:13:20
+sd_x4,set14,zebra,358047158,97,128,5.961,2.96,,a photo,,2026-12-10 20:13:26
+sd_x4,set5,baby,124551486,128,128,6.978,2.96,,a photo,,2026-12-10 20:11:50
+sd_x4,set5,bird,549170702,72,72,4.425,2.96,,a photo,,2026-12-10 20:11:54
+sd_x4,set5,butterfly,1150767900,64,64,4.271,2.96,,a photo,,2026-12-10 20:11:59
+sd_x4,set5,head,670299804,70,70,4.197,2.96,,a photo,,2026-12-10 20:12:03
+sd_x4,set5,woman,2021024349,86,57,4.531,2.96,,a photo,,2026-12-10 20:12:07
+sd_x4,textprobe,tp_0000,435512819,64,64,6.444,2.06,,a photo,,2026-12-10 20:14:15
+sd_x4,textprobe,tp_0001,1861375333,64,64,4.964,2.06,,a photo,,2026-12-10 20:14:20
+sd_x4,textprobe,tp_0002,2012939487,64,64,5.126,2.06,,a photo,,2026-12-10 20:14:25
+sd_x4,textprobe,tp_0003,16528457,64,64,5.3,2.06,,a photo,,2026-12-10 20:14:30
+sd_x4,textprobe,tp_0004,513319402,64,64,6.247,2.07,,a photo,,2026-12-10 20:14:37
+sd_x4,textprobe,tp_0005,1772065148,64,64,8.203,2.07,,a photo,,2026-12-10 20:14:45
+sd_x4,textprobe,tp_0006,1888927942,64,64,8.176,2.07,,a photo,,2026-12-10 20:14:53
+sd_x4,textprobe,tp_0007,127004752,64,64,5.787,2.06,,a photo,,2026-12-10 20:25:45
+sd_x4,textprobe,tp_0008,388951489,64,64,4.41,2.06,,a photo,,2026-12-10 20:25:50
+sd_x4,textprobe,tp_0009,1613356375,64,64,3.317,2.06,,a photo,,2026-12-10 20:25:53
+sd_x4,textprobe,tp_0010,15619250,64,64,3.833,2.06,,a photo,,2026-12-10 20:25:57
+sd_x4,textprobe,tp_0011,2011784228,64,64,3.823,2.07,,a photo,,2026-12-10 20:26:01
+sd_x4,textprobe,tp_0012,1860187550,64,64,3.612,2.07,,a photo,,2026-12-10 20:26:05
+sd_x4,textprobe,tp_0013,434570504,64,64,3.844,2.07,,a photo,,2026-12-10 20:26:08
+sd_x4,textprobe,tp_0014,126062763,64,64,3.654,2.07,,a photo,,2026-12-10 20:26:12
+sd_x4,textprobe,tp_0015,1887739965,64,64,4.604,2.07,,a photo,,2026-12-10 20:26:17
+sd_x4,textprobe,tp_0016,1770910087,64,64,4.377,2.07,,a photo,,2026-12-10 20:26:21
+sd_x4,textprobe,tp_0017,512409873,64,64,4.483,2.07,,a photo,,2026-12-10 20:26:26
+sd_x4,textprobe,tp_0018,238410880,64,64,4.518,2.07,,a photo,,2026-12-10 20:26:30
+sd_x4,textprobe,tp_0019,2033380374,64,64,4.329,2.07,,a photo,,2026-12-10 20:26:34
+sd_x4,textprobe,tp_0020,734201713,64,64,4.599,2.07,,a photo,,2026-12-10 20:26:39
+sd_x4,textprobe,tp_0021,1556363239,64,64,4.499,2.07,,a photo,,2026-12-10 20:26:44
+sd_x4,textprobe,tp_0022,1171088989,64,64,4.66,2.07,,a photo,,2026-12-10 20:26:48
+sd_x4,textprobe,tp_0023,852121291,64,64,4.464,2.07,,a photo,,2026-12-10 20:26:53
+sd_x4,textprobe,tp_0024,749650792,64,64,4.57,2.07,,a photo,,2026-12-10 20:26:57
+sd_x4,textprobe,tp_0025,1537864702,64,64,4.439,2.07,,a photo,,2026-12-10 20:27:02
+sd_x4,textprobe,tp_0026,1117823556,64,64,4.45,2.07,,a photo,,2026-12-10 20:27:06
+sd_x4,textprobe,tp_0027,900174546,64,64,4.494,2.07,,a photo,,2026-12-10 20:27:11
+sd_x4,textprobe,tp_0028,622366531,64,64,4.366,2.07,,a photo,,2026-12-10 20:27:15
+sd_x4,textprobe,tp_0029,1377812437,64,64,4.645,2.07,,a photo,,2026-12-10 20:27:20
+sd_x4,textprobe,tp_0030,853030448,64,64,4.511,2.07,,a photo,,2026-12-10 20:27:24
+sd_x4,textprobe,tp_0031,1172244134,64,64,4.661,2.07,,a photo,,2026-12-10 20:27:29
+sd_x4,textprobe,tp_0032,1557550876,64,64,4.503,2.07,,a photo,,2026-12-10 20:27:33
+sd_x4,textprobe,tp_0033,735143818,64,64,4.673,2.07,,a photo,,2026-12-10 20:27:38
+sd_x4,textprobe,tp_0034,901116457,64,64,4.636,2.07,,a photo,,2026-12-10 20:27:43
+sd_x4,textprobe,tp_0035,1119011519,64,64,3.678,2.07,,a photo,,2026-12-10 20:27:46
+sd_x4,textprobe,tp_0036,1539019525,64,64,3.463,2.07,,a photo,,2026-12-10 20:27:50
+sd_x4,urban100,img_001,631745852,128,128,6.728,2.96,,a photo,,2026-12-10 20:17:14
+sd_x4,urban100,img_002,1018100870,128,128,6.548,2.96,,a photo,,2026-12-10 20:17:21
+sd_x4,urban100,img_003,1269419024,128,128,6.599,2.96,,a photo,,2026-12-10 20:17:27
+sd_x4,urban100,img_004,1439521203,128,128,6.738,2.96,,a photo,,2026-12-10 20:17:34
+sd_x4,urban100,img_005,583690533,128,128,6.664,2.96,,a photo,,2026-12-10 20:17:41
+sd_x4,urban100,img_006,1002649759,128,128,6.792,2.96,,a photo,,2026-12-10 20:17:48
+sd_x4,urban100,img_007,1287915529,128,128,6.522,2.96,,a photo,,2026-12-10 20:17:54
+sd_x4,urban100,img_008,1551570328,128,128,6.698,2.96,,a photo,,2026-12-10 20:18:01
+sd_x4,urban100,img_009,729556238,128,128,6.863,2.96,,a photo,,2026-12-10 20:18:08
+sd_x4,urban100,img_010,1270590699,128,128,6.604,2.96,,a photo,,2026-12-10 20:18:15
+sd_x4,urban100,img_011,1018993789,128,128,6.75,2.96,,a photo,,2026-12-10 20:18:21
+sd_x4,urban100,img_012,632671687,128,128,6.73,2.96,,a photo,,2026-12-10 20:18:28
+sd_x4,urban100,img_013,1387461969,128,128,6.623,2.96,,a photo,,2026-12-10 20:18:35
+sd_x4,urban100,img_014,1289119986,128,128,6.812,2.96,,a photo,,2026-12-10 20:18:42
+sd_x4,urban100,img_015,1003575396,128,128,6.607,2.96,,a photo,,2026-12-10 20:18:48
+sd_x4,urban100,img_016,584583646,128,128,6.758,2.96,,a photo,,2026-12-10 20:18:55
+sd_x4,urban100,img_017,1440692552,128,128,6.739,2.96,,a photo,,2026-12-10 20:19:02
+sd_x4,urban100,img_018,1163928793,128,128,6.603,2.96,,a photo,,2026-12-10 20:19:08
+sd_x4,urban100,img_019,845616207,128,128,6.759,2.96,,a photo,,2026-12-10 20:19:15
+sd_x4,urban100,img_020,1620508456,128,128,6.574,2.96,,a photo,,2026-12-10 20:19:22
+sd_x4,urban100,img_021,395431870,128,128,6.606,2.96,,a photo,,2026-12-10 20:19:28
+sd_x4,urban100,img_022,244882948,128,128,6.791,2.96,,a photo,,2026-12-10 20:19:35
+sd_x4,urban100,img_023,2040508050,128,128,6.575,2.96,,a photo,,2026-12-10 20:19:42
+sd_x4,urban100,img_024,1744517937,128,128,6.67,2.96,,a photo,,2026-12-10 20:19:49
+sd_x4,urban100,img_025,284953511,128,128,6.777,2.96,,a photo,,2026-12-10 20:19:55
+sd_x4,urban100,img_026,167074333,128,128,6.589,2.96,,a photo,,2026-12-10 20:20:02
+sd_x4,urban100,img_027,2129816203,128,128,6.755,2.96,,a photo,,2026-12-10 20:20:09
+sd_x4,urban100,img_028,1850570522,128,128,6.557,2.96,,a photo,,2026-12-10 20:20:15
+sd_x4,urban100,img_029,424298380,128,128,6.568,2.96,,a photo,,2026-12-10 20:20:22
+sd_x4,urban100,img_030,2039336553,128,128,6.744,2.96,,a photo,,2026-12-10 20:20:29
+sd_x4,urban100,img_031,243990271,128,128,6.618,2.96,,a photo,,2026-12-10 20:20:35
+sd_x4,urban100,img_032,394506053,128,128,6.749,2.96,,a photo,,2026-12-10 20:20:42
+sd_x4,urban100,img_033,1619304403,128,128,6.726,2.96,,a photo,,2026-12-10 20:20:49
+sd_x4,urban100,img_034,2128611952,128,128,6.565,2.96,,a photo,,2026-12-10 20:20:56
+sd_x4,urban100,img_035,166148838,128,128,6.754,2.96,,a photo,,2026-12-10 20:21:02
+sd_x4,urban100,img_036,284060508,128,128,6.544,2.96,,a photo,,2026-12-10 20:21:09
+sd_x4,urban100,img_037,1743346634,128,128,6.548,2.96,,a photo,,2026-12-10 20:21:15
+sd_x4,urban100,img_038,2002142811,128,128,6.887,2.96,,a photo,,2026-12-10 20:21:22
+sd_x4,urban100,img_039,5338829,128,128,6.615,2.96,,a photo,,2026-12-10 20:21:29
+sd_x4,urban100,img_040,919361710,128,128,6.79,2.96,,a photo,,2026-12-10 20:21:36
+sd_x4_s2,bsd100,101085,392833884,120,80,6.054,2.96,,a photo,,2026-12-10 20:10:36
+sd_x4_s2,bsd100,101087,1029956567,120,80,5.763,2.96,,a photo,,2026-12-10 20:10:41
+sd_x4_s2,bsd100,102061,382736631,120,80,5.994,2.96,,a photo,,2026-12-10 20:10:47
+sd_x4_s2,bsd100,103070,897277334,80,120,5.779,2.96,,a photo,,2026-12-10 20:10:53
+sd_x4_s2,bsd100,105025,697636846,80,120,5.972,2.96,,a photo,,2026-12-10 20:10:59
+sd_x4_s2,bsd100,106024,549546518,80,120,5.815,2.96,,a photo,,2026-12-10 20:11:05
+sd_x4_s2,bsd100,108005,847390030,80,120,5.989,2.96,,a photo,,2026-12-10 20:11:11
+sd_x4_s2,bsd100,108070,930875756,80,120,5.78,2.96,,a photo,,2026-12-10 20:11:17
+sd_x4_s2,bsd100,108082,522540598,80,120,6.001,2.96,,a photo,,2026-12-10 20:11:23
+sd_x4_s2,bsd100,109053,2038365782,80,120,4.974,2.96,,a photo,,2026-12-10 20:11:28
+sd_x4_s2,bsd100,119082,1979211036,80,120,4.138,2.96,,a photo,,2026-12-10 20:11:32
+sd_x4_s2,bsd100,12084,1760905580,80,120,4.258,2.96,,a photo,,2026-12-10 20:11:36
+sd_x4_s2,bsd100,123074,2017250748,80,120,4.04,2.96,,a photo,,2026-12-10 20:11:40
+sd_x4_s2,bsd100,126007,177312229,80,120,4.669,2.96,,a photo,,2026-12-10 20:11:45
+sd_x4_s2,bsd100,130026,1737986116,80,120,5.303,2.96,,a photo,,2026-12-10 20:11:50
+sd_x4_s2,bsd100,134035,1007497737,80,120,5.291,2.96,,a photo,,2026-12-10 20:11:56
+sd_x4_s2,bsd100,14037,1849746089,80,120,5.171,2.96,,a photo,,2026-12-10 20:12:01
+sd_x4_s2,bsd100,143090,235007245,80,120,5.511,2.96,,a photo,,2026-12-10 20:12:06
+sd_x4_s2,bsd100,145086,1977265755,80,120,5.533,2.96,,a photo,,2026-12-10 20:12:12
+sd_x4_s2,bsd100,147091,1123200635,80,120,5.711,2.96,,a photo,,2026-12-10 20:12:18
+sd_x4_s2,bsd100,148026,1589499706,120,80,5.67,2.96,,a photo,,2026-12-10 20:12:23
+sd_x4_s2,bsd100,148089,1282334669,80,120,5.235,2.96,,a photo,,2026-12-10 20:12:29
+sd_x4_s2,bsd100,156065,622699991,80,120,5.337,2.96,,a photo,,2026-12-10 20:12:34
+sd_x4_s2,bsd100,157055,1154143411,80,120,5.114,2.96,,a photo,,2026-12-10 20:12:39
+sd_x4_s2,bsd100,159008,780138563,80,120,5.47,2.96,,a photo,,2026-12-10 20:12:45
+sd_x4_s2,bsd100,160068,975720403,80,120,5.166,2.96,,a photo,,2026-12-10 20:12:50
+sd_x4_s2,bsd100,16077,207574336,80,120,5.557,2.96,,a photo,,2026-12-10 20:12:55
+sd_x4_s2,bsd100,163085,1184510962,80,120,5.37,2.96,,a photo,,2026-12-10 20:13:01
+sd_x4_s2,bsd100,167062,271749433,80,120,5.569,2.96,,a photo,,2026-12-10 20:13:06
+sd_x4_s2,bsd100,167083,398346301,120,80,5.563,2.96,,a photo,,2026-12-10 20:13:12
+sd_x4_s2,bsd100,170057,1765877195,80,120,5.341,2.96,,a photo,,2026-12-10 20:13:17
+sd_x4_s2,bsd100,175032,65474558,120,80,5.512,2.96,,a photo,,2026-12-10 20:13:23
+sd_x4_s2,bsd100,175043,159102091,80,120,5.215,2.96,,a photo,,2026-12-10 20:13:28
+sd_x4_s2,bsd100,182053,681357593,80,120,5.43,2.96,,a photo,,2026-12-10 20:13:33
+sd_x4_s2,bsd100,189080,1086230204,120,80,5.212,2.96,,a photo,,2026-12-10 20:13:39
+sd_x4_s2,bsd100,19021,396162309,80,120,5.383,2.96,,a photo,,2026-12-10 20:13:44
+sd_x4_s2,bsd100,196073,1790559988,80,120,5.167,2.96,,a photo,,2026-12-10 20:13:49
+sd_x4_s2,bsd100,197017,1290579895,80,120,5.456,2.96,,a photo,,2026-12-10 20:13:55
+sd_x4_s2,bsd100,208001,74288860,120,80,5.254,2.96,,a photo,,2026-12-10 20:14:00
+sd_x4_s2,bsd100,210088,911262830,120,80,5.736,2.96,,a photo,,2026-12-10 20:14:06
+sd_x4_s2,div2k_val,0801,633221679,128,128,7.091,2.96,,a photo,,2026-12-10 20:19:06
+sd_x4_s2,div2k_val,0802,923508161,128,128,7.252,2.96,,a photo,,2026-12-10 20:19:13
+sd_x4_s2,div2k_val,0803,263715492,128,128,7.093,2.96,,a photo,,2026-12-10 20:19:20
+sd_x4_s2,div2k_val,0804,308331037,128,128,7.089,2.96,,a photo,,2026-12-10 20:19:28
+sd_x4_s2,div2k_val,0805,719103352,128,128,7.302,2.96,,a photo,,2026-12-10 20:19:35
+sd_x4_s2,div2k_val,0806,946408086,128,128,7.079,2.96,,a photo,,2026-12-10 20:19:42
+sd_x4_s2,div2k_val,0807,13987315,128,128,7.141,2.96,,a photo,,2026-12-10 20:19:49
+sd_x4_s2,div2k_val,0808,1488354725,128,128,7.245,2.96,,a photo,,2026-12-10 20:19:57
+sd_x4_s2,div2k_val,0809,1611274944,128,128,7.147,2.96,,a photo,,2026-12-10 20:20:04
+sd_x4_s2,div2k_val,0810,543325434,128,128,7.088,2.96,,a photo,,2026-12-10 20:20:11
+sd_x4_s2,div2k_val,0811,417209247,128,128,7.31,2.96,,a photo,,2026-12-10 20:20:18
+sd_x4_s2,div2k_val,0812,174830705,128,128,7.103,2.96,,a photo,,2026-12-10 20:20:25
+sd_x4_s2,div2k_val,0813,853005076,128,128,7.145,2.96,,a photo,,2026-12-10 20:20:32
+sd_x4_s2,div2k_val,0814,788589485,128,128,7.273,2.96,,a photo,,2026-12-10 20:20:40
+sd_x4_s2,div2k_val,0815,398232776,128,128,7.081,2.96,,a photo,,2026-12-10 20:20:47
+sd_x4_s2,div2k_val,0816,84484902,128,128,7.114,2.96,,a photo,,2026-12-10 20:20:54
+sd_x4_s2,div2k_val,0817,1035289667,128,128,7.276,2.96,,a photo,,2026-12-10 20:21:01
+sd_x4_s2,div2k_val,0818,1708545045,128,128,7.107,2.96,,a photo,,2026-12-10 20:21:08
+sd_x4_s2,div2k_val,0819,1567241072,128,128,7.078,2.96,,a photo,,2026-12-10 20:21:16
+sd_x4_s2,div2k_val,0820,1740768810,128,128,7.286,2.96,,a photo,,2026-12-10 20:21:23
+sd_x4_s2,div2k_val,0821,1602117967,128,128,7.092,2.96,,a photo,,2026-12-10 20:21:30
+sd_x4_s2,div2k_val,0822,1305202337,128,128,7.146,2.96,,a photo,,2026-12-10 20:21:37
+sd_x4_s2,div2k_val,0823,1970776516,128,128,7.283,2.96,,a photo,,2026-12-10 20:21:45
+sd_x4_s2,div2k_val,0824,1755353469,128,128,7.111,2.96,,a photo,,2026-12-10 20:21:52
+sd_x4_s2,div2k_val,0825,1344075288,128,128,7.119,2.96,,a photo,,2026-12-10 20:21:59
+sd_x4_s2,div2k_val,0826,1118394870,128,128,7.305,2.96,,a photo,,2026-12-10 20:22:06
+sd_x4_s2,div2k_val,0827,2048212627,128,128,7.044,2.96,,a photo,,2026-12-10 20:22:13
+sd_x4_s2,div2k_val,0828,578170565,128,128,7.156,2.96,,a photo,,2026-12-10 20:22:20
+sd_x4_s2,div2k_val,0829,449464736,128,128,7.242,2.96,,a photo,,2026-12-10 20:22:28
+sd_x4_s2,div2k_val,0830,1520578458,128,128,7.12,2.96,,a photo,,2026-12-10 20:22:35
+sd_x4_s2,div2k_val,0831,1646151935,128,128,7.158,2.96,,a photo,,2026-12-10 20:22:42
+sd_x4_s2,div2k_val,0832,1890314001,128,128,7.236,2.96,,a photo,,2026-12-10 20:22:49
+sd_x4_s2,div2k_val,0833,1209499764,128,128,7.155,2.96,,a photo,,2026-12-10 20:22:56
+sd_x4_s2,div2k_val,0834,1438693581,128,128,7.135,2.96,,a photo,,2026-12-10 20:23:04
+sd_x4_s2,div2k_val,0835,1836900264,128,128,7.269,2.96,,a photo,,2026-12-10 20:23:11
+sd_x4_s2,div2k_val,0836,2143907910,128,128,7.07,2.96,,a photo,,2026-12-10 20:23:18
+sd_x4_s2,div2k_val,0837,1198855971,128,128,7.206,2.96,,a photo,,2026-12-10 20:23:25
+sd_x4_s2,div2k_val,0838,521537397,128,128,7.215,2.96,,a photo,,2026-12-10 20:23:33
+sd_x4_s2,div2k_val,0839,665477136,128,128,7.148,2.96,,a photo,,2026-12-10 20:23:40
+sd_x4_s2,div2k_val,0840,1753412490,128,128,7.162,2.96,,a photo,,2026-12-10 20:23:47
+sd_x4_s2,set14,baboon,1021540295,120,125,6.849,2.96,,a photo,,2026-12-10 20:09:06
+sd_x4_s2,set14,barbara,1574106954,128,128,7.332,2.96,,a photo,,2026-12-10 20:09:13
+sd_x4_s2,set14,bridge,1097214454,128,128,7.215,2.96,,a photo,,2026-12-10 20:09:21
+sd_x4_s2,set14,coastguard,1179538810,72,88,4.969,2.96,,a photo,,2026-12-10 20:09:26
+sd_x4_s2,set14,comic,1582170089,90,62,4.889,2.96,,a photo,,2026-12-10 20:09:30
+sd_x4_s2,set14,face,1978047091,69,69,4.742,2.96,,a photo,,2026-12-10 20:09:35
+sd_x4_s2,set14,flowers,380631798,90,125,6.198,2.96,,a photo,,2026-12-10 20:09:41
+sd_x4_s2,set14,foreman,1371377491,72,88,4.792,2.96,,a photo,,2026-12-10 20:09:46
+sd_x4_s2,set14,lenna,1033950270,128,128,7.351,2.96,,a photo,,2026-12-10 20:09:54
+sd_x4_s2,set14,man,1798146411,128,128,7.221,2.96,,a photo,,2026-12-10 20:10:01
+sd_x4_s2,set14,monarch,1529727009,128,128,7.341,2.96,,a photo,,2026-12-10 20:10:08
+sd_x4_s2,set14,pepper,1747050213,128,128,7.139,2.96,,a photo,,2026-12-10 20:10:15
+sd_x4_s2,set14,ppt3,96794965,128,128,7.345,2.96,,a photo,,2026-12-10 20:10:23
+sd_x4_s2,set14,zebra,1436964458,97,128,6.657,2.96,,a photo,,2026-12-10 20:10:29
+sd_x4_s2,set5,baby,637960183,128,128,8.199,2.96,,a photo,,2026-12-10 20:08:40
+sd_x4_s2,set5,bird,147252570,72,72,4.902,2.96,,a photo,,2026-12-10 20:08:45
+sd_x4_s2,set5,butterfly,78537011,64,64,4.796,2.96,,a photo,,2026-12-10 20:08:50
+sd_x4_s2,set5,head,2083821373,70,70,4.559,2.96,,a photo,,2026-12-10 20:08:54
+sd_x4_s2,set5,woman,1688621860,86,57,4.89,2.96,,a photo,,2026-12-10 20:08:59
+sd_x4_s2,urban100,img_001,268819373,128,128,7.328,2.96,,a photo,,2026-12-10 20:14:13
+sd_x4_s2,urban100,img_002,45118531,128,128,7.675,2.96,,a photo,,2026-12-10 20:14:21
+sd_x4_s2,urban100,img_003,973869862,128,128,7.966,2.96,,a photo,,2026-12-10 20:14:29
+sd_x4_s2,urban100,img_004,668674975,128,128,9.379,2.96,,a photo,,2026-12-10 20:14:38
+sd_x4_s2,urban100,img_005,526863610,128,128,12.598,2.96,,a photo,,2026-12-10 20:14:51
+sd_x4_s2,urban100,img_006,231924500,128,128,10.194,2.96,,a photo,,2026-12-10 20:15:01
+sd_x4_s2,urban100,img_007,896435313,128,128,6.394,2.96,,a photo,,2026-12-10 20:15:07
+sd_x4_s2,urban100,img_008,1829606439,128,128,6.481,2.96,,a photo,,2026-12-10 20:15:14
+sd_x4_s2,urban100,img_009,1437725506,128,128,6.654,2.96,,a photo,,2026-12-10 20:15:21
+sd_x4_s2,urban100,img_010,366581112,128,128,6.437,2.96,,a photo,,2026-12-10 20:15:27
+sd_x4_s2,urban100,img_011,761655837,128,128,6.475,2.96,,a photo,,2026-12-10 20:15:34
+sd_x4_s2,urban100,img_012,1070620147,128,128,6.619,2.96,,a photo,,2026-12-10 20:15:40
+sd_x4_s2,urban100,img_013,124533398,128,128,6.596,2.96,,a photo,,2026-12-10 20:15:47
+sd_x4_s2,urban100,img_014,448463407,128,128,6.522,2.96,,a photo,,2026-12-10 20:15:54
+sd_x4_s2,urban100,img_015,570910026,128,128,6.974,2.96,,a photo,,2026-12-10 20:16:01
+sd_x4_s2,urban100,img_016,817023652,128,128,6.925,2.96,,a photo,,2026-12-10 20:16:07
+sd_x4_s2,urban100,img_017,135179713,128,128,6.941,2.96,,a photo,,2026-12-10 20:16:14
+sd_x4_s2,urban100,img_018,1349369239,128,128,7.13,2.96,,a photo,,2026-12-10 20:16:22
+sd_x4_s2,urban100,img_019,1758583538,128,128,6.966,2.96,,a photo,,2026-12-10 20:16:29
+sd_x4_s2,urban100,img_020,1383722920,128,128,6.954,2.96,,a photo,,2026-12-10 20:16:36
+sd_x4_s2,urban100,img_021,1791330509,128,128,7.169,2.96,,a photo,,2026-12-10 20:16:43
+sd_x4_s2,urban100,img_022,2020615971,128,128,6.978,2.96,,a photo,,2026-12-10 20:16:50
+sd_x4_s2,urban100,img_023,1087127622,128,128,6.96,2.96,,a photo,,2026-12-10 20:16:57
+sd_x4_s2,urban100,img_024,1562081535,128,128,7.154,2.96,,a photo,,2026-12-10 20:17:04
+sd_x4_s2,urban100,img_025,1705451418,128,128,6.984,2.96,,a photo,,2026-12-10 20:17:11
+sd_x4_s2,urban100,img_026,1997713524,128,128,7.124,2.96,,a photo,,2026-12-10 20:17:18
+sd_x4_s2,urban100,img_027,1336858385,128,128,7.281,2.96,,a photo,,2026-12-10 20:17:25
+sd_x4_s2,urban100,img_028,399361863,128,128,7.136,2.96,,a photo,,2026-12-10 20:17:33
+sd_x4_s2,urban100,img_029,795975714,128,128,7.078,2.96,,a photo,,2026-12-10 20:17:40
+sd_x4_s2,urban100,img_030,1863960088,128,128,7.31,2.96,,a photo,,2026-12-10 20:17:47
+sd_x4_s2,urban100,img_031,1470472573,128,128,7.036,2.96,,a photo,,2026-12-10 20:17:54
+sd_x4_s2,urban100,img_032,1158680211,128,128,7.091,2.96,,a photo,,2026-12-10 20:18:01
+sd_x4_s2,urban100,img_033,2108451318,128,128,7.239,2.96,,a photo,,2026-12-10 20:18:09
+sd_x4_s2,urban100,img_034,1618694479,128,128,7.116,2.96,,a photo,,2026-12-10 20:18:16
+sd_x4_s2,urban100,img_035,1489450538,128,128,7.078,2.96,,a photo,,2026-12-10 20:18:23
+sd_x4_s2,urban100,img_036,1249024452,128,128,7.277,2.96,,a photo,,2026-12-10 20:18:30
+sd_x4_s2,urban100,img_037,1926168225,128,128,7.092,2.96,,a photo,,2026-12-10 20:18:37
+sd_x4_s2,urban100,img_038,716041975,128,128,7.121,2.96,,a photo,,2026-12-10 20:18:44
+sd_x4_s2,urban100,img_039,303139218,128,128,7.267,2.96,,a photo,,2026-12-10 20:18:52
+sd_x4_s2,urban100,img_040,1564023304,128,128,7.218,2.96,,a photo,,2026-12-10 20:18:59
+seesr,bsd100,101085,1914032033,120,80,10.622,5.65,"face, sculpture, stand, statue","face, sculpture, stand, statue, ,clean, high-resolution, 8k",True,2026-12-10 20:05:59
+seesr,bsd100,101087,471576205,120,80,11.115,5.65,"dress, spear, man, pole, stand, water, woman, yellow","dress, spear, man, pole, stand, water, woman, yellow, ,clean, high-resolution, 8k",True,2026-12-10 20:06:10
+seesr,bsd100,102061,2035190232,120,80,10.71,5.65,"building, castle, lake, moat, palace, pond, residence, surround, water","building, castle, lake, moat, palace, pond, residence, surround, water, ,clean, high-resolution, 8k",True,2026-12-10 20:06:21
+seesr,bsd100,103070,804188010,80,120,10.649,5.65,"bird, couple, floor, nest, stone, seabird, sit, stand","bird, couple, floor, nest, stone, seabird, sit, stand, ,clean, high-resolution, 8k",True,2026-12-10 20:06:31
+seesr,bsd100,105025,127447164,80,120,10.635,5.65,"animal, bear, boulder, break, brown, lay, stone, sleep, tree","animal, bear, boulder, break, brown, lay, stone, sleep, tree, ,clean, high-resolution, 8k",True,2026-12-10 20:06:42
+seesr,bsd100,106024,1646931716,80,120,10.604,5.65,"beak, sea, penguin, stone, stand","beak, sea, penguin, stone, stand, ,clean, high-resolution, 8k",True,2026-12-10 20:06:53
+seesr,bsd100,108005,1204029987,80,120,10.615,5.65,"animal, area, bengal tiger, forest, habitat, stone, stand, tiger, tree, walk, wood","animal, area, bengal tiger, forest, habitat, stone, stand, tiger, tree, walk, wood, ,clean, high-resolution, 8k",True,2026-12-10 20:07:03
+seesr,bsd100,108070,2028955755,80,120,10.592,5.65,"animal, bengal tiger, grass, habitat, lay, lush, tiger","animal, bengal tiger, grass, habitat, lay, lush, tiger, ,clean, high-resolution, 8k",True,2026-12-10 20:07:14
+seesr,bsd100,108082,293148040,80,120,10.66,5.65,"animal, bengal tiger, floor, forest, lay, relax, tiger, tree, wood","animal, bengal tiger, floor, forest, lay, relax, tiger, tree, wood, ,clean, high-resolution, 8k",True,2026-12-10 20:07:25
+seesr,bsd100,109053,1802255414,80,120,10.636,5.65,"animal, dog, forest, stand, tree, walk, wood","animal, dog, forest, stand, tree, walk, wood, ,clean, high-resolution, 8k",True,2026-12-10 20:07:35
+seesr,bsd100,119082,346381149,80,120,10.635,5.65,"bow tie, briefcase, building, business suit, car, cocktail dress, man, palm tree, sedan, stand, suit, tie","bow tie, briefcase, building, business suit, car, cocktail dress, man, palm tree, sedan, stand, suit, tie, ,clean, high-resolution, 8k",True,2026-12-10 20:07:46
+seesr,bsd100,12084,302119903,80,120,9.856,5.65,"close-up, coral, coral reef, sea, red, reef","close-up, coral, coral reef, sea, red, reef, ,clean, high-resolution, 8k",True,2026-12-10 20:07:56
+seesr,bsd100,123074,1380153363,80,120,9.389,5.65,"chipmunk, ground squirrel, stone, sit, squirrel","chipmunk, ground squirrel, stone, sit, squirrel, ,clean, high-resolution, 8k",True,2026-12-10 20:08:05
+seesr,bsd100,126007,869617500,80,120,10.108,5.65,"clock, bell tower, building, church, church tower, mountain, peak, tower, sky, spire","clock, bell tower, building, church, church tower, mountain, peak, tower, sky, spire, ,clean, high-resolution, 8k",True,2026-12-10 20:08:15
+seesr,bsd100,130026,1861184292,80,120,10.745,5.65,"animal, floor, lay, sun, tree","animal, floor, lay, sun, tree, ,clean, high-resolution, 8k",True,2026-12-10 20:08:26
+seesr,bsd100,134035,1637850248,80,120,11.861,5.65,"branch, leopard, sit, stand, tree, tree branch","branch, leopard, sit, stand, tree, tree branch, ,clean, high-resolution, 8k",True,2026-12-10 20:08:38
+seesr,bsd100,14037,1301752946,80,120,12.82,5.65,"cliff, person, ledge, man, mountain, peak, stone, sky, stand","cliff, person, ledge, man, mountain, peak, stone, sky, stand, ,clean, high-resolution, 8k",True,2026-12-10 20:08:51
+seesr,bsd100,143090,1156408356,80,120,13.053,5.65,"calm, castle, island, lake, sea, reflection, rock formation, shoreline, sky, twilight, water","calm, castle, island, lake, sea, reflection, rock formation, shoreline, sky, twilight, water, ,clean, high-resolution, 8k",True,2026-12-10 20:09:04
+seesr,bsd100,145086,301903756,80,120,13.358,5.65,"catch, flag, person, man, red, sky, stand","catch, flag, person, man, red, sky, stand, ,clean, high-resolution, 8k",True,2026-12-10 20:09:17
+seesr,bsd100,147091,1015596005,80,120,12.965,5.65,"blue, cloudy, green, hill, hillside, lush, sky, tree","blue, cloudy, green, hill, hillside, lush, sky, tree, ,clean, high-resolution, 8k",True,2026-12-10 20:09:30
+seesr,bsd100,148026,427532251,120,80,13.082,5.65,"building, lush, surround, tree","building, lush, surround, tree, ,clean, high-resolution, 8k",True,2026-12-10 20:09:43
+seesr,bsd100,148089,1932225216,80,120,13.175,5.65,"arch, archway, building, car, city, city street, person, road, urban, walk","arch, archway, building, car, city, city street, person, road, urban, walk, ,clean, high-resolution, 8k",True,2026-12-10 20:09:57
+seesr,bsd100,156065,966874598,80,120,13.328,5.65,"coral, coral reef, diver, hide, person, man, sea, reef, snorkel, swim, underwater","coral, coral reef, diver, hide, person, man, sea, reef, snorkel, swim, underwater, ,clean, high-resolution, 8k",True,2026-12-10 20:10:10
+seesr,bsd100,157055,707813696,80,120,13.325,5.65,"catch, conversation, couple, dress, man, stand, talk, woman","catch, conversation, couple, dress, man, stand, talk, woman, ,clean, high-resolution, 8k",True,2026-12-10 20:10:23
+seesr,bsd100,159008,1227464331,80,120,13.136,5.65,"animal, bush, couple, cub, den, floor, fox, log, tree","animal, bush, couple, cub, den, floor, fox, log, tree, ,clean, high-resolution, 8k",True,2026-12-10 20:10:36
+seesr,bsd100,160068,635112535,80,120,13.053,5.65,"branch, break, limb, log, relax, sit, tree, tree branch","branch, break, limb, log, relax, sit, tree, tree branch, ,clean, high-resolution, 8k",True,2026-12-10 20:10:49
+seesr,bsd100,16077,66200061,80,120,13.069,5.65,"stand, water","stand, water, ,clean, high-resolution, 8k",True,2026-12-10 20:11:03
+seesr,bsd100,163085,1465709194,80,120,13.006,5.65,"bird, floor, grass, hay, nest, sit, straw","bird, floor, grass, hay, nest, sit, straw, ,clean, high-resolution, 8k",True,2026-12-10 20:11:16
+seesr,bsd100,167062,1490673136,80,120,12.298,5.65,"animal, blanket, gray, hill, hillside, snow, snowy, tree, walk","animal, blanket, gray, hill, hillside, snow, snowy, tree, walk, ,clean, high-resolution, 8k",True,2026-12-10 20:11:28
+seesr,bsd100,167083,828227816,120,80,9.557,5.65,"blanket, climber, lake, mountain, mountain lake, snowy","blanket, climber, lake, mountain, mountain lake, snowy, ,clean, high-resolution, 8k",True,2026-12-10 20:11:37
+seesr,bsd100,170057,589917109,80,120,10.497,5.65,"field, grass, hillside, person, man, walk","field, grass, hillside, person, man, walk, ,clean, high-resolution, 8k",True,2026-12-10 20:11:48
+seesr,bsd100,175032,851953806,120,80,11.608,5.65,"floor, grass, snake","floor, grass, snake, ,clean, high-resolution, 8k",True,2026-12-10 20:12:00
+seesr,bsd100,175043,176254687,80,120,12.18,5.65,"floor, green, stone, snake, tail, worm","floor, green, stone, snake, tail, worm, ,clean, high-resolution, 8k",True,2026-12-10 20:12:12
+seesr,bsd100,182053,203288822,80,120,12.438,5.65,"blanket, bridge, dam, passenger train, railroad, railroad bridge, snow, snowy, span, train, train track, travel, viaduct, water, winter","blanket, bridge, dam, passenger train, railroad, railroad bridge, snow, snowy, span, train, train track, travel, viaduct, water, winter, ,clean, high-resolution, 8k",True,2026-12-10 20:12:24
+seesr,bsd100,189080,2008766464,120,80,11.796,5.65,"face, hat, head, man, red, smile, wear","face, hat, head, man, red, smile, wear, ,clean, high-resolution, 8k",True,2026-12-10 20:12:36
+seesr,bsd100,19021,1334141147,80,120,11.849,5.65,"cactus, daisy, desert, flower, green, plant, vegetation, white","cactus, daisy, desert, flower, green, plant, vegetation, white, ,clean, high-resolution, 8k",True,2026-12-10 20:12:48
+seesr,bsd100,196073,204024979,80,120,12.085,5.65,"sand, snake","sand, snake, ,clean, high-resolution, 8k",True,2026-12-10 20:13:00
+seesr,bsd100,197017,1705125993,80,120,12.181,5.65,"brown, couple, field, horse, grass, grassy, graze, green, lush, open, pasture, sky, stand","brown, couple, field, horse, grass, grassy, graze, green, lush, open, pasture, sky, stand, ,clean, high-resolution, 8k",True,2026-12-10 20:13:12
+seesr,bsd100,208001,1178451092,120,80,12.087,5.65,"fern, floor, forest, forest floor, fungi, green, grow, moss, mushroom, plant, vegetation, white","fern, floor, forest, forest floor, fungi, green, grow, moss, mushroom, plant, vegetation, white, ,clean, high-resolution, 8k",True,2026-12-10 20:13:24
+seesr,bsd100,210088,267161447,120,80,11.876,5.65,"anemone, close-up, joker, clown fish, coral, coral reef, fish, green, hide, sea, red, reef","anemone, close-up, joker, clown fish, coral, coral reef, fish, green, hide, sea, red, reef, ,clean, high-resolution, 8k",True,2026-12-10 20:13:36
+seesr,div2k_val,0801,1972348252,128,128,10.81,5.65,"beak, penguin, stone, stand","beak, penguin, stone, stand, ,clean, high-resolution, 8k",False,2026-12-10 20:21:04
+seesr,div2k_val,0802,1820783846,128,128,10.863,5.65,"citrus fruit, fruit, green, lemon, lime, tangerine","citrus fruit, fruit, green, lemon, lime, tangerine, ,clean, high-resolution, 8k",False,2026-12-10 20:21:15
+seesr,div2k_val,0803,461489264,128,128,10.831,5.65,"close-up, flower, green, greenery, plant, red, stem","close-up, flower, green, greenery, plant, red, stem, ,clean, high-resolution, 8k",False,2026-12-10 20:21:26
+seesr,div2k_val,0804,98914771,128,128,10.772,5.65,"cowboy hat, jeans, man, plaid, rodeo, shirt, stand, wear","cowboy hat, jeans, man, plaid, rodeo, shirt, stand, wear, ,clean, high-resolution, 8k",False,2026-12-10 20:21:37
+seesr,div2k_val,0805,1927438661,128,128,10.843,5.65,"animal, close-up, eye, gray, nose, stare, white, wolf","animal, close-up, eye, gray, nose, stare, white, wolf, ,clean, high-resolution, 8k",False,2026-12-10 20:21:48
+seesr,div2k_val,0806,1810575615,128,128,10.769,5.65,"beach, coast, sea, palm tree, sand, sky, tropic, water","beach, coast, sea, palm tree, sand, sky, tropic, water, ,clean, high-resolution, 8k",False,2026-12-10 20:21:59
+seesr,div2k_val,0807,485228649,128,128,10.845,5.65,"blue, boat, calm, lagoon, lake, sea, surround, turquoise, vessel, water","blue, boat, calm, lagoon, lake, sea, surround, turquoise, vessel, water, ,clean, high-resolution, 8k",False,2026-12-10 20:22:09
+seesr,div2k_val,0808,206773752,128,128,10.821,5.65,"shed, barn, boat house, building, dock, house exterior, hut, lake, mountain, red, water","shed, barn, boat house, building, dock, house exterior, hut, lake, mountain, red, water, ,clean, high-resolution, 8k",False,2026-12-10 20:22:20
+seesr,div2k_val,0809,2069114222,128,128,10.794,5.65,"animal, close-up, grass, lick, lion, man, mane, mouth","animal, close-up, grass, lick, lion, man, mane, mouth, ,clean, high-resolution, 8k",False,2026-12-10 20:22:31
+seesr,div2k_val,0810,462660747,128,128,10.825,5.65,"animal, close-up","animal, close-up, ,clean, high-resolution, 8k",False,2026-12-10 20:22:42
+seesr,div2k_val,0811,1821676573,128,128,10.758,5.65,"blue, hill, hillside, person, man, mountain biker, ride, terrain, walk","blue, hill, hillside, person, man, mountain biker, ride, terrain, walk, ,clean, high-resolution, 8k",False,2026-12-10 20:22:53
+seesr,div2k_val,0812,1973274023,128,128,10.821,5.65,"bronze statue, building, pillar, commander, man, sculpture, stand, statue","bronze statue, building, pillar, commander, man, sculpture, stand, statue, ,clean, high-resolution, 8k",False,2026-12-10 20:23:04
+seesr,div2k_val,0813,43709745,128,128,10.838,5.65,"chair, man, patient, sit, soldier, stool, uniform, wheelchair","chair, man, patient, sit, soldier, stool, uniform, wheelchair, ,clean, high-resolution, 8k",False,2026-12-10 20:23:15
+seesr,div2k_val,0814,486432914,128,128,10.808,5.65,"building, city, city skyline, city view, illuminate, night, night view, tower, rise building, skyline, skyscraper","building, city, city skyline, city view, illuminate, night, night view, tower, rise building, skyline, skyscraper, ,clean, high-resolution, 8k",False,2026-12-10 20:23:25
+seesr,div2k_val,0815,1811501060,128,128,10.773,5.65,"close-up, floor, fungi, grass, mushroom, yellow","close-up, floor, fungi, grass, mushroom, yellow, ,clean, high-resolution, 8k",False,2026-12-10 20:23:36
+seesr,div2k_val,0816,1928331710,128,128,10.73,5.65,"carve, pillar, relief, stone, sculpture, stone carving","carve, pillar, relief, stone, sculpture, stone carving, ,clean, high-resolution, 8k",False,2026-12-10 20:23:47
+seesr,div2k_val,0817,100086056,128,128,8.679,5.65,close-up,"close-up, ,clean, high-resolution, 8k",False,2026-12-10 20:23:56
+seesr,div2k_val,0818,357051577,128,128,9.186,5.65,"building, sculpture, temple, worship","building, sculpture, temple, worship, ,clean, high-resolution, 8k",False,2026-12-10 20:24:05
+seesr,div2k_val,0819,1649351727,128,128,9.985,5.65,"army, camouflage, catch, gun, machine gun, man, rifle, shotgun, soldier, weapon","army, camouflage, catch, gun, machine gun, man, rifle, shotgun, soldier, weapon, ,clean, high-resolution, 8k",False,2026-12-10 20:24:15
+seesr,div2k_val,0820,817821512,128,128,10.029,5.65,"passenger train, rail, railroad, railway station, silver, station, subway, track, train, train track","passenger train, rail, railroad, railway station, silver, station, subway, track, train, train track, ,clean, high-resolution, 8k",False,2026-12-10 20:24:25
+seesr,div2k_val,0821,1203357662,128,128,9.998,5.65,"ceiling, pattern, sky, yellow","ceiling, pattern, sky, yellow, ,clean, high-resolution, 8k",False,2026-12-10 20:24:35
+seesr,div2k_val,0822,1588631140,128,128,9.951,5.65,"basket, fill, mushroom","basket, fill, mushroom, ,clean, high-resolution, 8k",False,2026-12-10 20:24:45
+seesr,div2k_val,0823,699901682,128,128,9.921,5.65,"beautiful, blue, building, church, city, coast, hill, hillside, island, sea, town, water, white","beautiful, blue, building, church, city, coast, hill, hillside, island, sea, town, water, white, ,clean, high-resolution, 8k",False,2026-12-10 20:24:55
+seesr,div2k_val,0824,936588113,128,128,10.009,5.65,"boat, steering wheel, tire, wagon wheel, wheel","boat, steering wheel, tire, wagon wheel, wheel, ,clean, high-resolution, 8k",False,2026-12-10 20:25:05
+seesr,div2k_val,0825,1087636423,128,128,9.943,5.65,"band, drum, drummer, person, instrument, man, marching band, music, perform, play, shirt, stair, white","band, drum, drummer, person, instrument, man, marching band, music, perform, play, shirt, stair, white, ,clean, high-resolution, 8k",False,2026-12-10 20:25:15
+seesr,div2k_val,0826,1507676797,128,128,9.28,5.65,"building, ceiling, pillar, temple, worship, writing","building, ceiling, pillar, temple, worship, writing, ,clean, high-resolution, 8k",False,2026-12-10 20:25:24
+seesr,div2k_val,0827,786064107,128,128,9.321,5.65,"car, city street, drive, highway, license plate, road","car, city street, drive, highway, license plate, road, ,clean, high-resolution, 8k",False,2026-12-10 20:25:34
+seesr,div2k_val,0828,1046839162,128,128,9.839,5.65,"night, sky","night, sky, ,clean, high-resolution, 8k",False,2026-12-10 20:25:43
+seesr,div2k_val,0829,1231179756,128,128,9.298,5.65,"brown, bug, butterfly, close-up, leaf, green, insect, moth, wing, yellow","brown, bug, butterfly, close-up, leaf, green, insect, moth, wing, yellow, ,clean, high-resolution, 8k",False,2026-12-10 20:25:53
+seesr,div2k_val,0830,698729993,128,128,8.804,5.65,"building, castle, lake, moat, palace, residence, water","building, castle, lake, moat, palace, residence, water, ,clean, high-resolution, 8k",False,2026-12-10 20:26:02
+seesr,div2k_val,0831,1587738271,128,128,8.782,5.65,"lamp, canopy, ceiling, hang, market, stall","lamp, canopy, ceiling, hang, market, stall, ,clean, high-resolution, 8k",False,2026-12-10 20:26:10
+seesr,div2k_val,0832,1202431781,128,128,10.119,5.65,"man, shake, wrestle","man, shake, wrestle, ,clean, high-resolution, 8k",False,2026-12-10 20:26:21
+seesr,div2k_val,0833,816617395,128,128,10.166,5.65,"table, plate, food, peak, platter, sit, stack","table, plate, food, peak, platter, sit, stack, ,clean, high-resolution, 8k",False,2026-12-10 20:26:31
+seesr,div2k_val,0834,784859664,128,128,10.313,5.65,"building, flower","building, flower, ,clean, high-resolution, 8k",False,2026-12-10 20:26:41
+seesr,div2k_val,0835,1506751110,128,128,10.501,5.65,"blanket, frozen, ice, icicle, snow, waterfall, winter","blanket, frozen, ice, icicle, snow, waterfall, winter, ,clean, high-resolution, 8k",False,2026-12-10 20:26:52
+seesr,div2k_val,0836,1086743356,128,128,10.287,5.65,"building, color, draw, house, shutter","building, color, draw, house, shutter, ,clean, high-resolution, 8k",False,2026-12-10 20:27:02
+seesr,div2k_val,0837,935416746,128,128,10.305,5.65,"bulletin board, condiment, food, market, stool, store, tray","bulletin board, condiment, food, market, stool, store, tray, ,clean, high-resolution, 8k",False,2026-12-10 20:27:12
+seesr,div2k_val,0838,662588987,128,128,10.446,5.65,"close-up, eye, face, mouth, nose, woman, wrinkle","close-up, eye, face, mouth, nose, woman, wrinkle, ,clean, high-resolution, 8k",False,2026-12-10 20:27:23
+seesr,div2k_val,0839,1350139565,128,128,10.441,5.65,"close-up, fungi, mushroom","close-up, fungi, mushroom, ,clean, high-resolution, 8k",False,2026-12-10 20:27:33
+seesr,div2k_val,0840,1726238926,128,128,10.502,5.65,"close-up, fern, leaf, green, plant, vegetation","close-up, fern, leaf, green, plant, vegetation, ,clean, high-resolution, 8k",False,2026-12-10 20:27:44
+seesr,set14,baboon,1248319917,120,125,7.558,5.65,"animal, blue, close-up, eye, face, monkey, red, stare","animal, blue, close-up, eye, face, monkey, red, stare, ,clean, high-resolution, 8k",True,2026-12-10 20:04:05
+seesr,set14,barbara,1048132039,128,128,7.303,5.65,"blanket, cloth, table, floor, girl, scarf, shawl, sit, stool, tablecloth, toy, wear, woman","blanket, cloth, table, floor, girl, scarf, shawl, sit, stool, tablecloth, toy, wear, woman, ,clean, high-resolution, 8k",False,2026-12-10 20:04:12
+seesr,set14,bridge,1769475999,128,128,7.239,5.65,"bridge, creek, cross, river, water, waterway, white","bridge, creek, cross, river, water, waterway, white, ,clean, high-resolution, 8k",False,2026-12-10 20:04:19
+seesr,set14,coastguard,1656903909,72,88,8.228,5.65,"boat, calm, person, motorboat, lake, man, sea, ride, speedboat, vessel, water","boat, calm, person, motorboat, lake, man, sea, ride, speedboat, vessel, water, ,clean, high-resolution, 8k",True,2026-12-10 20:04:28
+seesr,set14,comic,1535026602,90,62,8.871,5.65,"boy, child, wear","boy, child, wear, ,clean, high-resolution, 8k",True,2026-12-10 20:04:37
+seesr,set14,face,85228391,69,69,7.238,5.65,"close-up, face, girl, hair, stare, woman","close-up, face, girl, hair, stare, woman, ,clean, high-resolution, 8k",True,2026-12-10 20:04:44
+seesr,set14,flowers,2108629760,90,125,8.741,5.65,"bouquet, clear, fill, floral arrangement, flower, glass vase, vase","bouquet, clear, fill, floral arrangement, flower, glass vase, vase, ,clean, high-resolution, 8k",True,2026-12-10 20:04:53
+seesr,set14,foreman,362930554,72,88,8.205,5.65,"building, hat, man, pink, selfie, wear, white, yellow","building, hat, man, pink, selfie, wear, white, yellow, ,clean, high-resolution, 8k",True,2026-12-10 20:05:01
+seesr,set14,lenna,362453933,128,128,8.065,5.65,"beautiful, cowboy hat, dress, feather, girl, hat, pose, stand, straw hat, sun hat, wear, woman","beautiful, cowboy hat, dress, feather, girl, hat, pose, stand, straw hat, sun hat, wear, woman, ,clean, high-resolution, 8k",False,2026-12-10 20:05:09
+seesr,set14,man,1772263384,128,128,7.481,5.65,"costume, pigtail, dress, floor, food, headdress, person, man, pirate, sit, sun hat, wear","costume, pigtail, dress, floor, food, headdress, person, man, pirate, sit, sun hat, wear, ,clean, high-resolution, 8k",False,2026-12-10 20:05:16
+seesr,set14,monarch,1912306606,128,128,7.546,5.65,"butterfly, flower, monarch, nectar, perch, pink, yellow","butterfly, flower, monarch, nectar, perch, pink, yellow, ,clean, high-resolution, 8k",False,2026-12-10 20:05:24
+seesr,set14,pepper,1920799585,128,128,7.566,5.65,"bell pepper, food, fruit, green, onion, pepper, red, tomato, vegetable","bell pepper, food, fruit, green, onion, pepper, red, tomato, vegetable, ,clean, high-resolution, 8k",False,2026-12-10 20:05:32
+seesr,set14,ppt3,1779026484,128,128,7.677,5.65,"flyer, earth, pen, pencil, poster","flyer, earth, pen, pencil, poster, ,clean, high-resolution, 8k",False,2026-12-10 20:05:39
+seesr,set14,zebra,358047158,97,128,9.046,5.65,"bend, field, grass, grassy, graze, green, lush, stand, zebra","bend, field, grass, grassy, graze, green, lush, stand, zebra, ,clean, high-resolution, 8k",True,2026-12-10 20:05:48
+seesr,set5,baby,124551486,128,128,8.187,5.65,"baby, child, eye, green, hat, knit, scarf, stare, wear","baby, child, eye, green, hat, knit, scarf, stare, wear, ,clean, high-resolution, 8k",False,2026-12-10 20:03:26
+seesr,set5,bird,549170702,72,72,7.249,5.65,"beak, bill, bird, branch, parrot, perch, sit, toucan, tree, tree branch, tropic, yellow","beak, bill, bird, branch, parrot, perch, sit, toucan, tree, tree branch, tropic, yellow, ,clean, high-resolution, 8k",True,2026-12-10 20:03:33
+seesr,set5,butterfly,1150767900,64,64,7.289,5.65,"butterfly, flower, monarch, nectar, perch, pink","butterfly, flower, monarch, nectar, perch, pink, ,clean, high-resolution, 8k",True,2026-12-10 20:03:41
+seesr,set5,head,670299804,70,70,7.468,5.65,"child, close-up, face, girl, hair, stare","child, close-up, face, girl, hair, stare, ,clean, high-resolution, 8k",True,2026-12-10 20:03:48
+seesr,set5,woman,2021024349,86,57,9.076,5.65,"headscarf, cosmetic, crochet, head, wear, woman","headscarf, cosmetic, crochet, head, wear, woman, ,clean, high-resolution, 8k",True,2026-12-10 20:03:57
+seesr,textprobe,tp_0000,435512819,64,64,20.121,5.65,sign,"sign, ,clean, high-resolution, 8k",True,2026-12-10 20:14:56
+seesr,textprobe,tp_0001,1861375333,64,64,19.504,5.65,"writing, yellow","writing, yellow, ,clean, high-resolution, 8k",True,2026-12-10 20:14:52
+seesr,urban100,img_001,631745852,128,128,9.755,5.65,"building, office building, rise building, window","building, office building, rise building, window, ,clean, high-resolution, 8k",False,2026-12-10 20:13:46
+seesr,urban100,img_002,1018100870,128,128,9.888,5.65,"building, ceiling","building, ceiling, ,clean, high-resolution, 8k",False,2026-12-10 20:13:56
+seesr,urban100,img_003,1269419024,128,128,10.221,5.65,"balustrade, building, catch, rail, sculpture, stair, stand, statue","balustrade, building, catch, rail, sculpture, stair, stand, statue, ,clean, high-resolution, 8k",False,2026-12-10 20:14:06
+seesr,urban100,img_004,1439521203,128,128,11.522,5.65,"building, ceiling, subway","building, ceiling, subway, ,clean, high-resolution, 8k",False,2026-12-10 20:14:18
+seesr,urban100,img_005,583690533,128,128,11.852,5.65,"blue, building, modern, office building, rise building, sky, skyscraper","blue, building, modern, office building, rise building, sky, skyscraper, ,clean, high-resolution, 8k",False,2026-12-10 20:14:30
+seesr,urban100,img_006,1002649759,128,128,15.914,5.65,"building, ceiling, red","building, ceiling, red, ,clean, high-resolution, 8k",False,2026-12-10 20:14:46
+seesr,urban100,img_007,1287915529,128,128,15.878,5.65,"dress, girl, heel, pose, railroad, railroad bridge, red, sandal, shoe, stand, train bridge, train track, wear, white, woman","dress, girl, heel, pose, railroad, railroad bridge, red, sandal, shoe, stand, train bridge, train track, wear, white, woman, ,clean, high-resolution, 8k",False,2026-12-10 20:15:01
+seesr,urban100,img_008,1551570328,128,128,9.929,5.65,"atrium, building, ceiling, pillar, corridor, escalator, floor, hall, person, mall, skylight","atrium, building, ceiling, pillar, corridor, escalator, floor, hall, person, mall, skylight, ,clean, high-resolution, 8k",False,2026-12-10 20:15:11
+seesr,urban100,img_009,729556238,128,128,9.863,5.65,"balustrade, boot, catch, dress, girl, pink, red, shape, stair, stand, umbrella, woman","balustrade, boot, catch, dress, girl, pink, red, shape, stair, stand, umbrella, woman, ,clean, high-resolution, 8k",False,2026-12-10 20:15:21
+seesr,urban100,img_010,1270590699,128,128,9.905,5.65,"building, modern, office building, rise building, sky, window","building, modern, office building, rise building, sky, window, ,clean, high-resolution, 8k",False,2026-12-10 20:15:31
+seesr,urban100,img_011,1018993789,128,128,9.829,5.65,"black, building, office building, rise building, sky, white","black, building, office building, rise building, sky, white, ,clean, high-resolution, 8k",False,2026-12-10 20:15:41
+seesr,urban100,img_012,632671687,128,128,10.076,5.65,"building, city, city skyline, city view, office building, tower, rise building, sky, skyscraper","building, city, city skyline, city view, office building, tower, rise building, sky, skyscraper, ,clean, high-resolution, 8k",False,2026-12-10 20:15:51
+seesr,urban100,img_013,1387461969,128,128,10.318,5.65,"building, office building, sky, window","building, office building, sky, window, ,clean, high-resolution, 8k",False,2026-12-10 20:16:02
+seesr,urban100,img_014,1289119986,128,128,10.629,5.65,"clock, building, office building, peak, tower, sky","clock, building, office building, peak, tower, sky, ,clean, high-resolution, 8k",False,2026-12-10 20:16:12
+seesr,urban100,img_015,1003575396,128,128,10.552,5.65,"building, illuminate, night, night view, office building, rise building, sky","building, illuminate, night, night view, office building, rise building, sky, ,clean, high-resolution, 8k",False,2026-12-10 20:16:23
+seesr,urban100,img_016,584583646,128,128,10.572,5.65,"blue, building, office building, sky","blue, building, office building, sky, ,clean, high-resolution, 8k",False,2026-12-10 20:16:33
+seesr,urban100,img_017,1440692552,128,128,10.599,5.65,"building, pillar, sky","building, pillar, sky, ,clean, high-resolution, 8k",False,2026-12-10 20:16:44
+seesr,urban100,img_018,1163928793,128,128,10.606,5.65,"wall, building","wall, building, ,clean, high-resolution, 8k",False,2026-12-10 20:16:55
+seesr,urban100,img_019,845616207,128,128,10.644,5.65,"building, cloud, cloudy, office building, tower, rise building, sky, skyscraper","building, cloud, cloudy, office building, tower, rise building, sky, skyscraper, ,clean, high-resolution, 8k",False,2026-12-10 20:17:05
+seesr,urban100,img_020,1620508456,128,128,10.796,5.65,"building, city, tower, red, rise building, skyscraper","building, city, tower, red, rise building, skyscraper, ,clean, high-resolution, 8k",False,2026-12-10 20:17:16
+seesr,urban100,img_021,395431870,128,128,10.821,5.65,"black, floor, tile, white","black, floor, tile, white, ,clean, high-resolution, 8k",False,2026-12-10 20:17:27
+seesr,urban100,img_022,244882948,128,128,10.86,5.65,"clock, bell tower, building, illuminate, night, night view, palace, tower, spire","clock, bell tower, building, illuminate, night, night view, palace, tower, spire, ,clean, high-resolution, 8k",False,2026-12-10 20:17:38
+seesr,urban100,img_023,2040508050,128,128,10.937,5.65,"building, cloud, cloudy, glass building, office building, reflect, reflection, sky, window","building, cloud, cloudy, glass building, office building, reflect, reflection, sky, window, ,clean, high-resolution, 8k",False,2026-12-10 20:17:49
+seesr,urban100,img_024,1744517937,128,128,10.869,5.65,"bicycle, biker, boardwalk, bridge, path, person, man, overpass, pedestrian bridge, rail, ride","bicycle, biker, boardwalk, bridge, path, person, man, overpass, pedestrian bridge, rail, ride, ,clean, high-resolution, 8k",False,2026-12-10 20:18:00
+seesr,urban100,img_025,284953511,128,128,10.846,5.65,"building, office building, window","building, office building, window, ,clean, high-resolution, 8k",False,2026-12-10 20:18:11
+seesr,urban100,img_026,167074333,128,128,10.872,5.65,"building, glass building, modern, office building, sky, window","building, glass building, modern, office building, sky, window, ,clean, high-resolution, 8k",False,2026-12-10 20:18:22
+seesr,urban100,img_027,2129816203,128,128,10.82,5.65,"building, cloudy, concrete, sky","building, cloudy, concrete, sky, ,clean, high-resolution, 8k",False,2026-12-10 20:18:32
+seesr,urban100,img_028,1850570522,128,128,10.791,5.65,"black, boardwalk, dress, floor, person, sea, stand, walk, white, woman","black, boardwalk, dress, floor, person, sea, stand, walk, white, woman, ,clean, high-resolution, 8k",False,2026-12-10 20:18:43
+seesr,urban100,img_029,424298380,128,128,10.886,5.65,"building, glass building, modern, office building, reflect, reflection, sky","building, glass building, modern, office building, reflect, reflection, sky, ,clean, high-resolution, 8k",False,2026-12-10 20:18:54
+seesr,urban100,img_030,2039336553,128,128,10.957,5.65,"building, glass building, modern, office building, rise building, sky, skyscraper, window","building, glass building, modern, office building, rise building, sky, skyscraper, window, ,clean, high-resolution, 8k",False,2026-12-10 20:19:05
+seesr,urban100,img_031,243990271,128,128,10.889,5.65,"building, lamp, christmas light, city, light, illuminate, night, night view, tower, skyscraper","building, lamp, christmas light, city, light, illuminate, night, night view, tower, skyscraper, ,clean, high-resolution, 8k",False,2026-12-10 20:19:16
+seesr,urban100,img_032,394506053,128,128,10.827,5.65,"boardwalk, coat, dock, path, person, rail, sun, walk, woman","boardwalk, coat, dock, path, person, rail, sun, walk, woman, ,clean, high-resolution, 8k",False,2026-12-10 20:19:27
+seesr,urban100,img_033,1619304403,128,128,10.787,5.65,"building, city, office building, tower, rise building, sky, skyscraper","building, city, office building, tower, rise building, sky, skyscraper, ,clean, high-resolution, 8k",False,2026-12-10 20:19:38
+seesr,urban100,img_034,2128611952,128,128,10.801,5.65,"brick building, building, red, sky, window","brick building, building, red, sky, window, ,clean, high-resolution, 8k",False,2026-12-10 20:19:49
+seesr,urban100,img_035,166148838,128,128,10.753,5.65,"blue, building, cloud, cloudy, glass building, modern, office building, reflect, reflection, rise building, sky, window","blue, building, cloud, cloudy, glass building, modern, office building, reflect, reflection, rise building, sky, window, ,clean, high-resolution, 8k",False,2026-12-10 20:19:59
+seesr,urban100,img_036,284060508,128,128,10.83,5.65,"building, office building, white, window","building, office building, white, window, ,clean, high-resolution, 8k",False,2026-12-10 20:20:10
+seesr,urban100,img_037,1743346634,128,128,10.825,5.65,"bride, groom, couple, man, newlywed, pose, railroad, sit, train track, wedding, wedding couple, wedding photo, woman","bride, groom, couple, man, newlywed, pose, railroad, sit, train track, wedding, wedding couple, wedding photo, woman, ,clean, high-resolution, 8k",False,2026-12-10 20:20:21
+seesr,urban100,img_038,2002142811,128,128,10.802,5.65,"alley, brick building, wall, building, corridor, path, narrow, pavement, red, side","alley, brick building, wall, building, corridor, path, narrow, pavement, red, side, ,clean, high-resolution, 8k",False,2026-12-10 20:20:32
+seesr,urban100,img_039,5338829,128,128,10.793,5.65,"building, glass building, modern, office building, tower, rise building, sky, skyscraper","building, glass building, modern, office building, tower, rise building, sky, skyscraper, ,clean, high-resolution, 8k",False,2026-12-10 20:20:43
+seesr,urban100,img_040,919361710,128,128,10.812,5.65,"blind, building","blind, building, ,clean, high-resolution, 8k",False,2026-12-10 20:20:54

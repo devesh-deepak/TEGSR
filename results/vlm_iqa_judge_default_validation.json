@@ -1,0 +1,154 @@
+{
+ "meta": {
+  "transformers": "5.3.0",
+  "torch": "2.10.0+cu128",
+  "gpu": "NVIDIA H100 NVL",
+  "date": "2026-12-10 20:30:20",
+  "judge_info": {
+   "model": "Qwen/Qwen3.5-9B",
+   "snapshot": "$HOME/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+   "dtype": "torch.bfloat16",
+   "yes_ids": [
+    7179,
+    9175,
+    9405,
+    13602
+   ],
+   "no_ids": [
+    2083,
+    2233,
+    2665,
+    8725
+   ],
+   "max_side": null,
+   "load_seconds": 9.8
+  },
+  "prompts": {
+   "v1": "Image 1 is a reference image. Image 2 is a candidate reconstruction of the same scene. Ignore differences in sharpness, noise, colour or compression artifacts and compare only the CONTENT. Do both images contain exactly the same text (every character identical) and the same objects and structures? Answer with one word: Yes or No.",
+   "v2": "Here are two images of what should be the same scene. Image 1 is the ground truth, Image 2 is a super-resolved version. Is the content of Image 2 identical to Image 1 -- the same text with the same characters, the same objects, shapes, and layout -- apart from possible blur, noise or compression? Answer Yes or No.",
+   "v3": "Do these two images contain exactly the same text and objects? Answer Yes or No.",
+   "v4": "Image 1 is a reference. Image 2 is a candidate that may be blurry or noisy. Compare them carefully: read every character of any text and look at every object. Are ALL characters and objects exactly the same in both images? Answer with one word: Yes or No.",
+   "v5": "Read the text in Image 1 and the text in Image 2 character by character. Is every single character identical (ignore blur, noise and compression)? Answer Yes or No."
+  }
+ },
+ "n_pairs": {
+  "all": 450,
+  "dev": 144,
+  "test": 306
+ },
+ "dev": {
+  "v3:512": {
+   "n": 144,
+   "mean_mass_on_yes_no": 0.9999371046821276,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.1687298486803532,
+    "text/neg_other": 3.53972094292961e-05,
+    "text/pos": 0.8599967539310456,
+    "nat/neg_other": 3.3809141718342696e-05,
+    "nat/neg_patch": 0.008829061485206088,
+    "nat/pos": 0.565426304936409
+   },
+   "auroc_overall": 0.9612630208333334,
+   "auroc_text_pos_vs_neg_edit": 0.9061111111111111,
+   "auroc_text_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_patch": 1.0,
+   "auroc_text_pos_vs_edit_blur": 0.91,
+   "auroc_text_pos_vs_edit_jpeg": 0.97,
+   "auroc_text_pos_vs_edit_noise": 0.865,
+   "sec_per_pair": 0.4574667745166355,
+   "selection_criterion_mean_of(text_edit,nat_patch)": 0.9530555555555555
+  }
+ },
+ "test": {
+  "chosen=v3:512": {
+   "n": 306,
+   "mean_mass_on_yes_no": 0.9999327379114488,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.03368269268895953,
+    "text/neg_other": 3.12189844673109e-05,
+    "text/pos": 0.8418040752410889,
+    "nat/neg_other": 0.00014756215544020095,
+    "nat/neg_patch": 0.005349212514591359,
+    "nat/pos": 0.5533821907426629
+   },
+   "auroc_overall": 0.9961072664359861,
+   "auroc_text_pos_vs_neg_edit": 0.9980555555555555,
+   "auroc_text_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_patch": 1.0,
+   "auroc_text_pos_vs_edit_blur": 1.0,
+   "auroc_text_pos_vs_edit_jpeg": 1.0,
+   "auroc_text_pos_vs_edit_noise": 1.0,
+   "sec_per_pair": 0.45742224322424996
+  },
+  "chosen=v3:512_symmetric": {
+   "n": 306,
+   "mean_mass_on_yes_no": 0.9999201411710066,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.06991143205158702,
+    "text/neg_other": 2.7111840811736935e-05,
+    "text/pos": 0.8430432304739952,
+    "nat/neg_other": 0.0001334563814488038,
+    "nat/neg_patch": 0.017267455685041136,
+    "nat/pos": 0.558405007368752
+   },
+   "auroc_overall": 0.9914455978469819,
+   "auroc_text_pos_vs_neg_edit": 0.9916666666666666,
+   "auroc_text_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_patch": 1.0,
+   "auroc_text_pos_vs_edit_blur": 1.0,
+   "auroc_text_pos_vs_edit_jpeg": 1.0,
+   "auroc_text_pos_vs_edit_noise": 0.9875,
+   "sec_per_pair": 0.933921965898252
+  },
+  "baseline=v5:512": {
+   "n": 306,
+   "mean_mass_on_yes_no": 0.9961803076313991,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.04365003301645629,
+    "text/neg_other": 0.003141666883796764,
+    "text/pos": 0.8871333678563436,
+    "nat/neg_other": 0.053220376860172974,
+    "nat/neg_patch": 0.096166204794177,
+    "nat/pos": 0.531154800029028
+   },
+   "auroc_overall": 0.994329104190696,
+   "auroc_text_pos_vs_neg_edit": 0.9963888888888889,
+   "auroc_text_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_other": 0.9982993197278911,
+   "auroc_nat_pos_vs_neg_patch": 0.9812925170068028,
+   "auroc_text_pos_vs_edit_blur": 1.0,
+   "auroc_text_pos_vs_edit_jpeg": 1.0,
+   "auroc_text_pos_vs_edit_noise": 1.0,
+   "sec_per_pair": 0.45491937017129136
+  },
+  "baseline=v5:512_symmetric": {
+   "n": 306,
+   "mean_mass_on_yes_no": 0.9958949896440007,
+   "mean_p_by_kind": {
+    "text/neg_edit": 0.07099507261785523,
+    "text/neg_other": 0.003235531105019618,
+    "text/pos": 0.8657241985201836,
+    "nat/neg_other": 0.05077042415117224,
+    "nat/neg_patch": 0.13733401945570395,
+    "nat/pos": 0.566509602502698
+   },
+   "auroc_overall": 0.990916955017301,
+   "auroc_text_pos_vs_neg_edit": 0.9916666666666667,
+   "auroc_text_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_other": 1.0,
+   "auroc_nat_pos_vs_neg_patch": 0.9801587301587302,
+   "auroc_text_pos_vs_edit_blur": 1.0,
+   "auroc_text_pos_vs_edit_jpeg": 1.0,
+   "auroc_text_pos_vs_edit_noise": 0.9924999999999999,
+   "sec_per_pair": 0.8999087568981196
+  }
+ },
+ "chosen_config_by_dev": {
+  "prompt": "v3",
+  "min_side": 512
+ },
+ "identity_pairs_mean_p": 0.9929785169661045
+}

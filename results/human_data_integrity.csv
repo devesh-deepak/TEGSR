@@ -1,0 +1,13 @@
+dataset,component,expected,listed,found,decoded_ok,failed,size_min,size_max,notes
+sriqa_bench,SR+GT images,1100,1100,1100,1100,0,512x512,512x512,
+sriqa_bench,LR images,100,100,100,100,0,128x128,128x128,
+sriqa_bench,pair labels (rows),55000,54996,54996,54996,4,,,"4 label files are empty in the release; 3,126 rows are 'Similar'"
+pipal,SR-related distorted (types 0-3),12400,12400,12400,12400,0,288x288,288x288,288x288 BMP expected
+pipal,reference crops,200,200,200,200,0,288x288,288x288,288x288 BMP expected
+rqi,SR outputs,2051,2051,2051,2051,0,600x800,3000x2400,
+rqi,GT images,293,293,293,293,0,600x800,3000x2400,DRealSR GT = x4 test HR centre-cropped (W/2 x H/2)
+rqi,GT size == SR size,2051,2051,2051,2051,0,,,pixel alignment is a separate issue (see results/human_rqi_gt_shift*.csv)
+disrqad,SR images (subset),2722,2722,2722,2722,0,288x264,1024x800,
+disrqad,LR images (subset),2455,2455,2455,2455,0,72x70,512x400,
+disrqad,SR size == LR size x SR scale,2722,2722,2722,2722,0,,,
+ma2017,SR images,1620,1620,1620,1620,0,318x318,480x480,480x320 expected

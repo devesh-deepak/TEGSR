@@ -1,0 +1,200 @@
+[
+ {
+  "models": "ldm_sr",
+  "component": "unet (UNet2DModel, 113.6M)",
+  "path": "$HOME/.cache/huggingface/hub/models--CompVis--ldm-super-resolution-4x-openimages/snapshots/0b55ddf931a8e3a1b426b3a50ddcf325ff84f668/unet/diffusion_pytorch_model.bin",
+  "url": "https://huggingface.co/CompVis/ldm-super-resolution-4x-openimages/blob/main/unet/diffusion_pytorch_model.bin",
+  "revision": "0b55ddf931a8e3a1b426b3a50ddcf325ff84f668",
+  "licence": "apache-2.0 (HF model-card tag)",
+  "note": "",
+  "bytes": 454611821,
+  "sha256": "932989fbccc2aa77e143bb8e3f5db46b650c1a7bb0003b5d541d417e18c6f3b3"
+ },
+ {
+  "models": "ldm_sr",
+  "component": "vqvae (VQModel f=4, 55.3M)",
+  "path": "$HOME/.cache/huggingface/hub/models--CompVis--ldm-super-resolution-4x-openimages/snapshots/0b55ddf931a8e3a1b426b3a50ddcf325ff84f668/vqvae/diffusion_pytorch_model.bin",
+  "url": "https://huggingface.co/CompVis/ldm-super-resolution-4x-openimages/blob/main/vqvae/diffusion_pytorch_model.bin",
+  "revision": "0b55ddf931a8e3a1b426b3a50ddcf325ff84f668",
+  "licence": "apache-2.0 (HF model-card tag)",
+  "note": "",
+  "bytes": 221369383,
+  "sha256": "c58407fc41070ccb9ab63f4ddfb1d13a3e607881033541e41232e41c66b877c9"
+ },
+ {
+  "models": "sd_x4",
+  "component": "unet (473.4M)",
+  "path": "$SRQ_SCR/work/sr_diffusion/weights/sd_x4/unet/diffusion_pytorch_model.fp16.safetensors",
+  "url": "https://huggingface.co/stabilityai/stable-diffusion-x4-upscaler/blob/main/unet/diffusion_pytorch_model.fp16.safetensors",
+  "revision": "572c99286543a273bfd17fac263db5a77be12c4c",
+  "licence": "CreativeML Open RAIL++-M (HF tag openrail++)",
+  "note": "fp16 variant files",
+  "bytes": 946878752,
+  "sha256": "473c61882010d657c0c3aa27f62ee85d4b8cd3b40a4877b19a05d05bb4df20bb"
+ },
+ {
+  "models": "sd_x4",
+  "component": "vae (55.3M)",
+  "path": "$SRQ_SCR/work/sr_diffusion/weights/sd_x4/vae/diffusion_pytorch_model.fp16.safetensors",
+  "url": "https://huggingface.co/stabilityai/stable-diffusion-x4-upscaler/blob/main/vae/diffusion_pytorch_model.fp16.safetensors",
+  "revision": "572c99286543a273bfd17fac263db5a77be12c4c",
+  "licence": "CreativeML Open RAIL++-M (HF tag openrail++)",
+  "note": "fp16 variant files",
+  "bytes": 110674374,
+  "sha256": "68e6ec66e1d85ad6f5d017b1489626b36677522cdb568191ef9d5a2ee1df308d"
+ },
+ {
+  "models": "sd_x4",
+  "component": "text encoder OpenCLIP-ViT-H (340.4M)",
+  "path": "$SRQ_SCR/work/sr_diffusion/weights/sd_x4/text_encoder/model.fp16.safetensors",
+  "url": "https://huggingface.co/stabilityai/stable-diffusion-x4-upscaler/blob/main/text_encoder/model.fp16.safetensors",
+  "revision": "572c99286543a273bfd17fac263db5a77be12c4c",
+  "licence": "CreativeML Open RAIL++-M (HF tag openrail++)",
+  "note": "fp16 variant files",
+  "bytes": 680821096,
+  "sha256": "681c555376658c81dc273f2d737a2aeb23ddb6d1d8e5b3a7064636d359a22668"
+ },
+ {
+  "models": "seesr",
+  "component": "SeeSR UNet (1126.8M)",
+  "path": "$HOME/.cache/huggingface/hub/models--CSWRY--SeeSR/snapshots/7bc487abbaeb6efb60565ec54755bbe149c57042/seesr/unet/diffusion_pytorch_model.safetensors",
+  "url": "https://huggingface.co/CSWRY/SeeSR/blob/main/seesr/unet/diffusion_pytorch_model.safetensors",
+  "revision": "7bc487abbaeb6efb60565ec54755bbe149c57042",
+  "licence": "apache-2.0 (HF tag)",
+  "note": "",
+  "bytes": 4507181640,
+  "sha256": "333c18193c5a7084d825070f8ffc838ac1fb1693ee7c6709ab5c6e501d4e8512"
+ },
+ {
+  "models": "seesr",
+  "component": "SeeSR ControlNet (489.0M)",
+  "path": "$HOME/.cache/huggingface/hub/models--CSWRY--SeeSR/snapshots/7bc487abbaeb6efb60565ec54755bbe149c57042/seesr/controlnet/diffusion_pytorch_model.safetensors",
+  "url": "https://huggingface.co/CSWRY/SeeSR/blob/main/seesr/controlnet/diffusion_pytorch_model.safetensors",
+  "revision": "7bc487abbaeb6efb60565ec54755bbe149c57042",
+  "licence": "apache-2.0 (HF tag)",
+  "note": "",
+  "bytes": 1956191184,
+  "sha256": "4f1b33d1607af0c26e6c460beb0ea348933801c2576eb9f58c61f74afbc02a77"
+ },
+ {
+  "models": "seesr",
+  "component": "DAPE LoRA (1.8M)",
+  "path": "$HOME/.cache/huggingface/hub/models--CSWRY--SeeSR/snapshots/7bc487abbaeb6efb60565ec54755bbe149c57042/DAPE.pth",
+  "url": "https://huggingface.co/CSWRY/SeeSR/blob/main/DAPE.pth",
+  "revision": "7bc487abbaeb6efb60565ec54755bbe149c57042",
+  "licence": "apache-2.0 (HF tag)",
+  "note": "",
+  "bytes": 7194489,
+  "sha256": "a7028be2edcbe9ab0bd1c4ab6f2a2a86f4b44d32261a4faa50ae10fdd9b2feba"
+ },
+ {
+  "models": "seesr",
+  "component": "SD-2-base text encoder (340.4M)",
+  "path": "$HOME/.cache/huggingface/hub/models--Manojb--stable-diffusion-2-base/snapshots/64bf7b4f10eee35494b38d55c06c0c78cf8b44d0/text_encoder/model.safetensors",
+  "url": "https://huggingface.co/Manojb/stable-diffusion-2-base/blob/main/text_encoder/model.safetensors",
+  "revision": "64bf7b4f10eee35494b38d55c06c0c78cf8b44d0",
+  "licence": "openrail++ (HF tag of the mirror)",
+  "note": "third-party mirror of stabilityai/stable-diffusion-2-base (original repo not reachable: 401); identity with the original UNVERIFIED",
+  "bytes": 1361597018,
+  "sha256": "cce6febb0b6d876ee5eb24af35e27e764eb4f9b1d0b7c026c8c3333d4cfc916c"
+ },
+ {
+  "models": "seesr",
+  "component": "SD-2-base VAE (83.7M)",
+  "path": "$HOME/.cache/huggingface/hub/models--Manojb--stable-diffusion-2-base/snapshots/64bf7b4f10eee35494b38d55c06c0c78cf8b44d0/vae/diffusion_pytorch_model.safetensors",
+  "url": "https://huggingface.co/Manojb/stable-diffusion-2-base/blob/main/vae/diffusion_pytorch_model.safetensors",
+  "revision": "64bf7b4f10eee35494b38d55c06c0c78cf8b44d0",
+  "licence": "openrail++ (HF tag of the mirror)",
+  "note": "third-party mirror of stabilityai/stable-diffusion-2-base (original repo not reachable: 401); identity with the original UNVERIFIED",
+  "bytes": 334643276,
+  "sha256": "a1d993488569e928462932c8c38a0760b874d166399b14414135bd9c42df5815"
+ },
+ {
+  "models": "seesr,osediff",
+  "component": "RAM swin-L (508.9M)",
+  "path": "$HOME/.cache/huggingface/hub/models--xinyu1205--recognize_anything_model/snapshots/ebc52dc741e86466202a5ab8ab22eae6e7d48bf1/ram_swin_large_14m.pth",
+  "url": "https://huggingface.co/xinyu1205/recognize_anything_model/blob/main/ram_swin_large_14m.pth",
+  "revision": "ebc52dc741e86466202a5ab8ab22eae6e7d48bf1",
+  "licence": "mit (HF tag)",
+  "note": "",
+  "bytes": 5625634877,
+  "sha256": "15c729c793af28b9d107c69f85836a1356d76ea830d4714699fb62e55fcc08ed"
+ },
+ {
+  "models": "osediff",
+  "component": "osediff.pkl (LoRA r=4 UNet+VAE enc., 5.0M)",
+  "path": "$SRQ_SCR/work/sr_diffusion/ext/OSEDiff/preset/models/osediff.pkl",
+  "url": "https://github.com/cswry/OSEDiff/blob/cdd3b7b04850fa9bb7faf8f2187edd279cc96507/preset/models/osediff.pkl",
+  "revision": "cdd3b7b",
+  "licence": "Apache-2.0 (repo LICENCE)",
+  "note": "shipped inside the GitHub repo",
+  "bytes": 20072053,
+  "sha256": "94821389ce33e2bd314e6e782547b26fcff248715993ad9c754c06f7e6c27804"
+ },
+ {
+  "models": "osediff",
+  "component": "DAPE.pth (LoRA, 1.8M)",
+  "path": "$SRQ_SCR/work/sr_diffusion/ext/OSEDiff/preset/models/DAPE.pth",
+  "url": "https://github.com/cswry/OSEDiff/blob/cdd3b7b04850fa9bb7faf8f2187edd279cc96507/preset/models/DAPE.pth",
+  "revision": "cdd3b7b",
+  "licence": "Apache-2.0 (repo LICENCE)",
+  "note": "",
+  "bytes": 7194489,
+  "sha256": "a7028be2edcbe9ab0bd1c4ab6f2a2a86f4b44d32261a4faa50ae10fdd9b2feba"
+ },
+ {
+  "models": "osediff",
+  "component": "SD-2.1-base UNet (865.9M)",
+  "path": "$HOME/.cache/huggingface/hub/models--Manojb--stable-diffusion-2-1-base/snapshots/0094d483a120f3f33dafbd187ea4aa60d10de75c/unet/diffusion_pytorch_model.safetensors",
+  "url": "https://huggingface.co/Manojb/stable-diffusion-2-1-base/blob/main/unet/diffusion_pytorch_model.safetensors",
+  "revision": "0094d483a120f3f33dafbd187ea4aa60d10de75c",
+  "licence": "openrail++ (HF tag of the mirror)",
+  "note": "third-party mirror of stabilityai/stable-diffusion-2-1-base (original repo not reachable: 401); identity with the original UNVERIFIED here",
+  "bytes": 3463726498,
+  "sha256": "6dfae3e5f7d459b50f4b0850ead945972c75bb0e1897628933e169eb43974214"
+ },
+ {
+  "models": "osediff",
+  "component": "SD-2.1-base VAE (83.7M)",
+  "path": "$HOME/.cache/huggingface/hub/models--Manojb--stable-diffusion-2-1-base/snapshots/0094d483a120f3f33dafbd187ea4aa60d10de75c/vae/diffusion_pytorch_model.safetensors",
+  "url": "https://huggingface.co/Manojb/stable-diffusion-2-1-base/blob/main/vae/diffusion_pytorch_model.safetensors",
+  "revision": "0094d483a120f3f33dafbd187ea4aa60d10de75c",
+  "licence": "openrail++ (HF tag of the mirror)",
+  "note": "third-party mirror of stabilityai/stable-diffusion-2-1-base (original repo not reachable: 401); identity with the original UNVERIFIED here",
+  "bytes": 334643276,
+  "sha256": "a1d993488569e928462932c8c38a0760b874d166399b14414135bd9c42df5815"
+ },
+ {
+  "models": "osediff",
+  "component": "SD-2.1-base text encoder (340.4M)",
+  "path": "$HOME/.cache/huggingface/hub/models--Manojb--stable-diffusion-2-1-base/snapshots/0094d483a120f3f33dafbd187ea4aa60d10de75c/text_encoder/model.safetensors",
+  "url": "https://huggingface.co/Manojb/stable-diffusion-2-1-base/blob/main/text_encoder/model.safetensors",
+  "revision": "0094d483a120f3f33dafbd187ea4aa60d10de75c",
+  "licence": "openrail++ (HF tag of the mirror)",
+  "note": "third-party mirror of stabilityai/stable-diffusion-2-1-base (original repo not reachable: 401); identity with the original UNVERIFIED here",
+  "bytes": 1361597018,
+  "sha256": "cce6febb0b6d876ee5eb24af35e27e764eb4f9b1d0b7c026c8c3333d4cfc916c"
+ },
+ {
+  "models": "resshift",
+  "component": "resshift_bicsrx4_s4.pth (UNetModelSwin 118.6M)",
+  "path": "$SRQ_SCR/work/sr_diffusion/weights/resshift/resshift_bicsrx4_s4.pth",
+  "url": "https://github.com/zsyOAOA/ResShift/releases/download/v2.0/resshift_bicsrx4_s4.pth",
+  "revision": "release v2.0",
+  "licence": "S-Lab License 1.0 (non-commercial; repo LICENSE)",
+  "note": "",
+  "bytes": 477917058,
+  "sha256": "b160efec2440b6ee858230cae5587eb1987e1dc17181e7caf6d2067fc8f656bd"
+ },
+ {
+  "models": "resshift",
+  "component": "autoencoder_vq_f4.pth (VQ-f4, 55.3M)",
+  "path": "$SRQ_SCR/work/sr_diffusion/weights/resshift/autoencoder_vq_f4.pth",
+  "url": "https://github.com/zsyOAOA/ResShift/releases/download/v2.0/autoencoder_vq_f4.pth",
+  "revision": "release v2.0",
+  "licence": "S-Lab License 1.0 (non-commercial; repo LICENSE)",
+  "note": "",
+  "bytes": 221364711,
+  "sha256": "e967eaa2c380152811c53e312990d6967a8a957c4f7590f19490ec72110b2889"
+ }
+]

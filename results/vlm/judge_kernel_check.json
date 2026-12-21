@@ -1,0 +1,11 @@
+{
+ "n": 200,
+ "seconds_torch_kernels": 80.7,
+ "kernels_check": "torch-fallback",
+ "max_abs_dp": 0.086498761680603,
+ "mean_abs_dp": 0.011869439595675157,
+ "pearson": 0.9980884519393515,
+ "spearman": 0.997645629474322,
+ "decision_flip_rate_at_0.5": 0.01,
+ "note": "reference values = production run (fla Triton kernels); recomputed here with the pure-torch kernels used for the validation runs"
+}

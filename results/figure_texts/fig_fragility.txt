@@ -1,0 +1,54 @@
+0.58
+0.42
+<0.001
+14 other models never win
+winner differs from the / equal-weight winner in / 42% of the draws
+Probability of winning
+0
+0.25
+0.5
+0.75
+1
+ESRGAN
+SeeSR
+ResShift
+Rank under random weights (1 = best)
+1
+3
+5
+7
+9
+11
+13
+15
+17
+ESRGAN
+SeeSR
+OSEDiff
+ResShift
+LDM-SR
+BSRGAN
+SwinIR-GAN
+Real-ESRGAN
+HAT-L
+SD-x4
+SwinIR-M
+Swin2SR
+RRDB-PSNR
+EDSR
+Real-ESRNet
+BSRNet
+Bicubic
+(a)
+Who wins the composite?
+NTIRE-style score, random term weights
+(b)
+How far does each rank move?
+bar = range of ranks over all weight draws, marker = rank under equal weights
+D4
+Composite fragility
+winner under the published (equal) weights
+Regression (MSE/L1)
+GAN
+Diffusion
+Interpolation

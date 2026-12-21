@@ -1,0 +1,52 @@
+Ground truth
+Output selected by the metric
+Output selected by PSNR-Y
+Oracle (lowest CER)
+tp_0040 “PUSH”
+selector: NIQE
+BSRGAN
+OCR “11904”, CER 1.25
+HAT-L
+OCR “PUSH”, CER 0.00
+HAT-L
+OCR “PUSH”, CER 0.00
+tp_0236 “PULL”
+selector: BRISQUE
+SD-x4
+OCR “—”, CER 1.00
+RRDB-PSNR
+OCR “PULL”, CER 0.00
+Bicubic
+OCR “PULL”, CER 0.00
+tp_0594 “BKSPZHOQ”
+selector: MUSIQ
+BSRGAN
+OCR “[35578030]”, CER 1.25
+HAT-L
+OCR “BKSPZHOQ”, CER 0.00
+HAT-L
+OCR “BKSPZHOQ”, CER 0.00
+tp_0097 “PUZA”
+selector: QualiCLIP
+SD-x4
+OCR “—”, CER 1.00
+HAT-L
+OCR “PUZA”, CER 0.00
+Bicubic
+OCR “PUZA”, CER 0.00
+tp_0263 “GWAMI”
+selector: ARNIQA
+SD-x4
+OCR “—”, CER 1.00
+HAT-L
+OCR “GWAMI”, CER 0.00
+HAT-L
+OCR “GWAMI”, CER 0.00
+tp_0002 “CAFE”
+selector: CLIP-IQA+
+Real-ESRGAN
+OCR “@I[”, CER 1.00
+HAT-L
+OCR “CAFE”, CER 0.00
+EDSR
+OCR “CAFE”, CER 0.00

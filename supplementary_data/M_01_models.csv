@@ -1,0 +1,18 @@
+model,model_name,family,degradation,in_benchmark,in_text_probe,in_flaw_experiment,second_seed,pool_matched_gen4,pool_generative9,pool_matched10,pool_all17,architecture,params_M,training_data,training_loss,licence
+bicubic,Bicubic,interpolation,not learned,True,True,True,False,False,False,True,True,"bicubic interpolation (torch bicubic_up, a=-0.75, no antialias)",0.0,-,-,-
+edsr,EDSR,regression,matched,True,True,True,False,False,False,True,True,"EDSR (32 res-blocks, 256 ch, res_scale 0.1)",43.09,DIV2K train (800),L1 only,MIT (sanghyun-son/EDSR-PyTorch)
+rrdb_psnr,RRDB-PSNR,regression,matched,True,True,False,False,False,False,True,True,"RRDBNet (23 RRDB, 64 ch, gc 32)",16.698,DF2K (DIV2K+Flickr2K),L1 only (PSNR-oriented),Apache-2.0 (xinntao/ESRGAN)
+swinir_cls,SwinIR-M,regression,matched,True,True,True,False,False,False,True,True,"SwinIR-M (6 RSTB x 6 STL, 180 ch, window 8)",11.9,"DF2K (DIV2K+Flickr2K), 64-px patches",L1 only,Apache-2.0 (JingyunLiang/SwinIR)
+swin2sr_cls,Swin2SR,regression,matched,True,True,False,False,False,False,True,True,"Swin2SR classical x4 (6 RSTB x 6 layers, 180 ch, window 8)",12.239,"DF2K (DIV2K+Flickr2K), 64-px patches",L1 only,Apache-2.0 (HF model card caidas/swin2SR-classical-sr-x4-64)
+hat_l,HAT-L,regression,matched,True,True,True,False,False,False,True,True,"HAT-L (12 RHAG x 6 HAB, 180 ch, window 16)",40.847,"ImageNet pre-training, then DF2K fine-tuning",L1 only,Apache-2.0 (XPixelGroup/HAT)
+bsrnet,BSRNet,regression,mismatched,True,True,False,False,False,False,False,True,"RRDBNet (23 RRDB, 64 ch, gc 32)",16.698,"DIV2K+Flickr2K+WED+FFHQ(first 2000), BSRGAN degradation model",L1 only,Apache-2.0 (cszn/BSRGAN); KAIR release host is MIT
+realesrnet,Real-ESRNet,regression,mismatched,True,True,False,False,False,False,False,True,"RRDBNet (23 RRDB, 64 ch, gc 32)",16.698,"DF2K + OST, high-order synthetic degradations",L1 only (init. from official ESRGAN),BSD-3-Clause (xinntao/Real-ESRGAN)
+esrgan,ESRGAN,gan,matched,True,True,True,False,True,True,True,True,"RRDBNet (23 RRDB, 64 ch, gc 32)",16.698,DF2K + OST,L1 + VGG19 perceptual (pre-activation) + relativistic GAN,Apache-2.0 (xinntao/ESRGAN)
+bsrgan,BSRGAN,gan,mismatched,True,True,False,False,False,True,False,True,"RRDBNet (23 RRDB, 64 ch, gc 32)",16.698,"DIV2K+Flickr2K+WED+FFHQ(first 2000), BSRGAN degradation model",L1 + VGG perceptual + GAN,Apache-2.0 (cszn/BSRGAN); KAIR release host is MIT
+realesrgan,Real-ESRGAN,gan,mismatched,True,True,True,False,False,True,False,True,"RRDBNet (23 RRDB, 64 ch, gc 32) + U-Net D",16.698,"DF2K + OST, high-order synthetic degradations","L1 + VGG19 perceptual + GAN (U-Net D, init. from RealESRNet)",BSD-3-Clause (xinntao/Real-ESRGAN)
+swinir_gan,SwinIR-GAN,gan,mismatched,True,True,True,False,False,True,False,True,"SwinIR-M (nearest+conv upsampler, window 8)",11.716,"DIV2K+Flickr2K+OST (DFO), BSRGAN degradation model",L1 + perceptual + GAN,Apache-2.0 (JingyunLiang/SwinIR)
+ldm_sr,LDM-SR,diffusion,matched,True,True,True,True,True,True,True,True,,,,,
+sd_x4,SD-x4,diffusion,matched,True,True,True,True,True,True,True,True,,,,,
+resshift,ResShift,diffusion,matched,True,True,False,True,True,True,True,True,,,,,
+osediff,OSEDiff,diffusion,mismatched,True,True,False,True,False,True,False,True,,,,,
+seesr,SeeSR,diffusion,mismatched,True,True,True,True,False,True,False,True,,,,,

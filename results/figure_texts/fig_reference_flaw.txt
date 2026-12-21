@@ -1,0 +1,100 @@
+1.00
+.96
+1.00
+1.00
+.78
+.24
+.64
+1.00
+.96
+1.00
+.96
+.69
+.29
+.69
+1.00
+1.00
+1.00
+1.00
+.96
+.51
+.96
+1.00
+.82
+.87
+.82
+.42
+−.69
+.02
+.56
+−.02
+.78
+.56
+.42
+−.64
+−.24
+1.00
+1.00
+1.00
+1.00
+.91
+−.07
+.56
+JPEG / q70
+JPEG / q30
+noise / σ4
+noise / σ8
+blur / σ0.6
+blur / σ1.5
+mixed
+PSNR
+SSIM
+MS-SSIM
+LPIPS
+DISTS
+TOPIQ-FR
+Kendall τ, clean vs. flawed reference
+−1
+0
+1
+0 by construction, / NR scores ignore / the reference
+Cross-family reversal rate
+0
+20%
+40%
+60%
+PSNR
+SSIM
+LPIPS
+DISTS
+NTIRE-25 / composite
+Fidelity block / of NTIRE-25
+NR block of / NTIRE-25
+mixed
+blur σ0.6
+noise σ8
+JPEG q30
+noise floor
+45%
+40%
+14%
+6%
+GT is not best-rated
+0
+20%
+40%
+RQI DRealSR / 93 contents
+SRIQA-Bench / 100 contents
+RQI RealSR / 100 contents
+RQI DIV2K / 100 contents
+D2
+Reference-flaw sensitivity
+(a)
+Ranking under a flawed reference
+10 models, 139 images, 1 = ranking unchanged
+(b)
+Reversals between families
+share of cross-family model-pair orders that flip, / bicubic pairs excluded; whiskers: 95 % intervals, / dashed and band: seed noise floor, 18 diffusion pairs
+(c)
+Human evidence
+share of contents in which a / rated SR output beats the GT

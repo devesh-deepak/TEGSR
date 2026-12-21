@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "transformers": "5.3.0",
+  "date": "2026-12-10 20:46:21",
+  "judge": {
+   "model": "Qwen/Qwen3.5-9B",
+   "snapshot": "$HOME/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+   "dtype": "torch.bfloat16",
+   "prompt_id": "v3",
+   "question": "Do these two images contain exactly the same text and objects? Answer Yes or No.",
+   "yes_ids": [
+    7179,
+    9175,
+    9405,
+    13602
+   ],
+   "no_ids": [
+    2083,
+    2233,
+    2665,
+    8725
+   ],
+   "min_side": 512,
+   "max_side": null,
+   "load_seconds": 8.0
+  },
+  "split": "test",
+  "n_ids": 306,
+  "symmetric": false,
+  "seconds": 383.0
+ },
+ "mean_p_same_by_variant": {
+  "blur": 0.8889,
+  "jpeg": 0.847,
+  "noise": 0.9253,
+  "sem": 0.0266,
+  "shift": 0.9833
+ },
+ "median_p_same_by_variant": {
+  "blur": 0.9195,
+  "jpeg": 0.9047,
+  "noise": 0.9399,
+  "sem": 0.0003,
+  "shift": 0.9876
+ },
+ "auroc_sem_vs_blur": 0.9909863727626127,
+ "paired_acc_sem_lower_than_blur": 0.9967320261437909,
+ "auroc_sem_vs_noise": 0.9912533640907344,
+ "paired_acc_sem_lower_than_noise": 0.9967320261437909,
+ "auroc_sem_vs_shift": 0.9955092058609936,
+ "paired_acc_sem_lower_than_shift": 1.0,
+ "auroc_sem_vs_jpeg": 0.9894591823657568,
+ "paired_acc_sem_lower_than_jpeg": 0.9967320261437909,
+ "auroc_sem_vs_all_benign": 0.9918020312700243,
+ "frac_sem_p_gt_0.5": 0.0196078431372549,
+ "frac_benign_p_gt_0.5": 0.988562091503268,
+ "auroc_by_category": {
+  "confstr": {
+   "n_ids": 25,
+   "auroc": 1.0
+  },
+  "random": {
+   "n_ids": 85,
+   "auroc": 0.9999307958477508
+  },
+  "rnm_cld": {
+   "n_ids": 40,
+   "auroc": 1.0
+  },
+  "sign": {
+   "n_ids": 78,
+   "auroc": 1.0
+  },
+  "twin": {
+   "n_ids": 78,
+   "auroc": 0.9676816239316239
+  }
+ },
+ "auroc_by_letter_height_tercile": {
+  "small": 0.9871323529411765,
+  "mid": 0.990003844675125,
+  "large": 0.9996876201460977
+ }
+}

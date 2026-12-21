@@ -1,0 +1,7 @@
+# Packages added to the shared venv (date | package==version | agent | reason)
+Thursday 10 December 2026 07:54:20 PM IST | easyocr==1.7.2, python-bidi==0.6.12, pyclipper==1.4.0 | hallucination-probe | secondary OCR engine (installed --no-deps)
+2026-12-10 20:04:38 | transformers==5.3.0, huggingface_hub==1.33.0 (separate venv revision/.venv_vlm, --no-deps, torch etc. via .pth from user site) | vlm_iqa | Qwen3.5-based LMMs (Q-ReAlign-Pro-9B, Qwen3.5-9B) need transformers>=5.2 (main venv has 4.56)
+2026-12-10 20:04:38 | transformers==4.36.1, tokenizers==0.15.2 (scratch venv $SCR/work/vlm_iqa/venv_ref, NOT the shared venv) | vlm_iqa | numerical oracle: run the unmodified official Q-Align remote code on the pinned stack from the model card
+2026-12-10 20:26:03 | opencv-python-headless==4.11.0.86 (revision/.venv_vlm only, --no-deps) | vlm_iqa | user-site cv2 is built for numpy 1.x; same wheel as the main venv so validation degradations are identical
+2026-12-10 20:34:38 | rapidocr-onnxruntime==1.4.4, onnxruntime==1.32.0 (--no-deps) | hallucination-probe | third OCR engine (PaddleOCR PP-OCRv4 models, CTC, language-model free) for the text probe
+2026-12-11 03:42:49 | fla-core==0.6.1 (revision/.venv_vlm only, --no-deps; Triton kernels for Qwen3.5 Gated-DeltaNet, ~1.4x faster judge) | vlm_iqa | production judge runs (VLM_IQA_DISABLE_FLA=1 restores the pure-torch path used for the validation runs)

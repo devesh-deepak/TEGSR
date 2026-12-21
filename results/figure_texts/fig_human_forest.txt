@@ -1,0 +1,71 @@
+← disagrees
+agrees →
+SRCC (95% CI)
+−0.4
+0
+0.4
+0.8
+FSIM
+MS-SSIM
+SSIM
+PSNR
+PieAPP
+DISTS
+TOPIQ-FR
+LPIPS
+LPIPS-VGG
+TOPIQ-FR-PIPAL
+CLIP-sim
+DINO-sim
+DINO-dense
+DINO-sim(LR)
+LR-cons.
+CLIP-IQA+
+TOPIQ-NR
+MANIQA
+LIQE
+CLIP-IQA
+MUSIQ
+MANIQA-PIPAL
+QualiCLIP
+ARNIQA
+BRISQUE
+NIQE
+Q-Align
+VLM-judge
+NTIRE-25 score
+NTIRE-25 NR part
+← disagrees
+agrees →
+no reference images, / full-reference metrics / not applicable
+SRCC (95% CI)
+−0.4
+0
+0.4
+0.8
+← disagrees
+agrees →
+†
+†
+SRCC (95% CI)
+−0.4
+0
+0.4
+0.8
+(a)
+SRIQA-Bench
+1,000 images, 100 contents
+(b)
+DISRQAD
+2,722 images, 1,400 contents
+(c)
+PIPAL
+3,968 images, 64 contents
+D1
+Human agreement
+Pixel / structural FR
+Deep FR / embedding similarity
+No-reference (NR)
+VLM-based (Q-Align, VLM judge)
+Composite (NTIRE-25)
+hollow marker with †: weights fitted on this dataset

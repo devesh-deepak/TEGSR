@@ -1,0 +1,8 @@
+flaw,operation,parameters,quantised_to_8_bit,applied_to
+jpeg70,"JPEG round trip, PIL, 4:2:0 chroma subsampling",quality 70,True,clean HR reference only; the SR models keep receiving the LR image of the clean HR image
+jpeg30,"JPEG round trip, PIL, 4:2:0 chroma subsampling",quality 30,True,clean HR reference only; the SR models keep receiving the LR image of the clean HR image
+noise4,"additive i.i.d. Gaussian noise, seeded by flaw and image id",sigma 4 on the 0-255 scale,True,clean HR reference only; the SR models keep receiving the LR image of the clean HR image
+noise8,"additive i.i.d. Gaussian noise, seeded by flaw and image id",sigma 8 on the 0-255 scale,True,clean HR reference only; the SR models keep receiving the LR image of the clean HR image
+blur0.6,isotropic Gaussian blur,sigma 0.6 px,True,clean HR reference only; the SR models keep receiving the LR image of the clean HR image
+blur1.5,isotropic Gaussian blur,sigma 1.5 px,True,clean HR reference only; the SR models keep receiving the LR image of the clean HR image
+mix,"Gaussian blur, then Gaussian noise, then JPEG round trip","blur sigma 0.8 px, noise sigma 3, JPEG quality 60",True,clean HR reference only; the SR models keep receiving the LR image of the clean HR image

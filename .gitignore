@@ -1,0 +1,36 @@
+__pycache__/
+*.pyc
+.venv/
+
+# large regenerable intermediates (benchmark images, SR outputs, human-rated data); only the small provenance files are kept
+workdir/*
+!workdir/data/
+workdir/data/*
+!workdir/data/MANIFEST.csv
+!workdir/data/PROVENANCE.json
+!workdir/data/textprobe/
+workdir/data/textprobe/*
+!workdir/data/textprobe/labels.csv
+!workdir/data/textprobe/specs.jsonl
+!workdir/data/textprobe/textprobe_meta.json
+!workdir/data/textprobe/MANIFEST.csv
+
+# the LaTeX sources of the article are not part of this repository
+*.tex
+*.bib
+*.bst
+*.sty
+*.cls
+*.bbl
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+paper_tables/
+results/tables/
+
+# per-image human opinion scores of PIPAL are not redistributed (written by vlm_iqa_pipal_baselines.py and vlm_iqa_validate.py)
+results/vlm_iqa_qalign_pipal_smoke.csv
+results/vlm_iqa_qrealign_pipal_smoke.csv

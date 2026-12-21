@@ -1,0 +1,2 @@
+rows_compared,max_abs_diff_SSI_and_bounds,note
+2340,0.0,published SSI intervals already use B = 5000 (seed 20261210); the recomputation reproduces them exactly
