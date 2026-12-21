@@ -33,10 +33,6 @@ python -I an_digest.py            # docs/results_digest.md
 
 Scripts are run with `python -I` from `code/`. The full pipeline (SR models, metrics, OCR and vision-language scorers) needs a GPU, the datasets and the environments in `requirements_main.txt`, `requirements_vlm.txt` and `requirements_round4.txt`. Large intermediates are written to `workdir/` or to the folder set by `SRQ_SCR`.
 
-## Not included
-
-* The LaTeX sources of the article.
-* Benchmark images, SR outputs, model weights and the human opinion scores of the rated datasets, because their licences do not allow redistribution. Their sources are listed in the Supplementary Material of the article. `code/make_supplementary_data.py` needs these opinion scores and the article source to rerun its checks, so the package it wrote is provided in `supplementary_data/`.
 
 ## Licence
 
